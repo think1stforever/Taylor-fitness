@@ -1,0 +1,743 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgv1-5dfe96ddc7e84ad792b17491f127dcc1",
+    "name": "Commerce Fitness",
+    "address": "Commerce Fitness, 2204 Live Oak St, Commerce, TX 75428-2405, United States",
+    "lat": 33.24957,
+    "lon": -95.91219,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19033661516",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-afd42b83ca0100a508dc997157da0c96",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2212 Live Oak St, Commerce, TX 75428, United States",
+    "lat": 33.24743,
+    "lon": -95.91333,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038868811",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgv1-7d72c3221838021e0095ba1cac6b08fb",
+    "name": "Jerry D. Morris Recreation Center",
+    "address": "Jerry D. Morris Recreation Center, 2600 W Neal St, Commerce, TX 75428-4311, United States",
+    "lat": 33.23766,
+    "lon": -95.90911,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Recreation Center",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "550-5510-0206",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 06:00 - 24:00",
+            "Fri: 06:00 - 21:00",
+            "Sat: 09:00 - 21:00",
+            "Sun: 10:00 - 22:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034683181",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-c8b4f0c655b80633c8fd5484162887a0",
+    "name": "Tamuc Campus Recreation",
+    "address": "Tamuc Campus Recreation, 2600 W Neal St, Commerce, TX 75428-4311, United States",
+    "lat": 33.23766,
+    "lon": -95.90911,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19034683181",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgv1-fd6634e32493efdc4b4738a2285f7d1e",
+    "name": "Commerce Fitness",
+    "address": "Commerce Fitness, 2532 Mangum St, Commerce, TX 75428, United States",
+    "lat": 33.23531,
+    "lon": -95.89336,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19033661516",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840ca131-956be9e48837a7840eebd7b68a71761a",
+    "name": "Crossfit Tough",
+    "address": "Crossfit Tough, 2903 Lee St, Greenville, TX 75401-4110, United States",
+    "lat": 33.13961,
+    "lon": -96.11015,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19034560848",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgsm-d86d34eea8a34227963a409ffdbfca37",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 5101 Wesley St, Greenville, TX 75402-6315, United States",
+    "lat": 33.1185,
+    "lon": -96.10792,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 05:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19033032800",
+      "email": "greenville.tx@unitedpf.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-9c30675b2dec0bfbd5c6f81998b4fe8d",
+    "name": "The Core",
+    "address": "The Core, 2705 Mockingbird Ln, Greenville, TX 75402-7349, United States",
+    "lat": 33.10381,
+    "lon": -96.10892,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 19:30",
+            "Sat: 09:00 - 11:00",
+            "Sun: 14:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T140000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034567866",
+      "email": "info@corefit4life.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgsk-5d27b2ac3cce43c583bb12c20d671adf",
+    "name": "Crossfit Mockingbird",
+    "address": "Crossfit Mockingbird, 2705 Mockingbird Ln, Greenville, TX 75402-7349, United States",
+    "lat": 33.10381,
+    "lon": -96.10892,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19034535767",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-b2789f4a91b109c64f083f1efdc60713",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 4800 Joe Ramsey Blvd E, Greenville, TX 75401-7841, United States",
+    "lat": 33.12612,
+    "lon": -96.12914,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034555500",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgez-2618cf5d6fad70a95e21f36ffc14a6d7",
+    "name": "River Ranch Fitness",
+    "address": "River Ranch Fitness, 5929 US Highway 69 S, Lone Oak, TX 75453-4119, United States",
+    "lat": 33.02622,
+    "lon": -95.9829,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15012869702",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-9604db8bd0d70cacb73e7728c39815c7",
+    "name": "Camp X Fitness",
+    "address": "Camp X Fitness, 9701 Wesley St, Greenville, TX 75402-3745, United States",
+    "lat": 33.07696,
+    "lon": -96.1085,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed, Fri: 05:30 - 06:30",
+            "Tue, Thu: 09:30 - 10:30",
+            "Sat: 08:00 - 09:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T093000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034550400",
+      "email": "info@campxfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-c511b37096f10f7d11b35cde88e83c55",
+    "name": "Downtown Fitness Tech",
+    "address": "Downtown Fitness Tech, 230 Main St, Sulphur Springs, TX 75482-2707, United States",
+    "lat": 33.13739,
+    "lon": -95.60275,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 10:00 - 19:00",
+            "Fri: 10:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19039195052",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-8538ffa49cd5019936b7713bf2364266",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 400 Gilmer St, Sulphur Springs, TX 75482-4000, United States",
+    "lat": 33.13348,
+    "lon": -95.60112,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038486100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-e846d0fb76250d23661f9f9437f9f745",
+    "name": "24 Hour Gym",
+    "address": "24 Hour Gym, 101 Radio Rd, Sulphur Springs, TX 75482, United States",
+    "lat": 33.12305,
+    "lon": -95.59603,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034393600",
+      "email": "myss24hourgym@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vuh2-b23e8ea4988f405b9575f59531642d18",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1185 S Broadway St, Sulphur Springs, TX 75482-4839, United States",
+    "lat": 33.11981,
+    "lon": -95.59683,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038853434",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgsm-2f93dd5220e54739a340d502c62dd8cc",
+    "name": "YMCA",
+    "address": "YMCA, 1915 Stanford St, Greenville, TX 75401-5908, United States",
+    "lat": 33.12471,
+    "lon": -96.10051,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 21:00",
+            "Sat: 08:00 - 17:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034555405",
+      "email": "fulfillment@ymca.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

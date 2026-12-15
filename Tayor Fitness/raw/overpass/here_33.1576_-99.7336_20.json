@@ -1,0 +1,98 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-9a61f59dd74f07deb178328b32b5eab3",
+    "name": "Better Bodies Gym & Fitness",
+    "address": "Better Bodies Gym & Fitness, 512 N 1st St, Haskell, TX 79521-5708, United States",
+    "lat": 33.15777,
+    "lon": -99.73478,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19402421456",
+      "email": "ecbetterbodies@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-b3580f1f49b006e82caad1a30f3431a2",
+    "name": "Your Time Fitness",
+    "address": "Your Time Fitness, 125 E McHarg St, Stamford, TX 79553-4601, United States",
+    "lat": 32.9456,
+    "lon": -99.80184,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13257732170",
+      "email": "ytfitnessstamford@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,1655 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu3p-95ecf5aa1b264d458df740a833a33989",
+    "name": "Training Pit at Gym 101",
+    "address": "Training Pit at Gym 101, 500 E Allison Ave, Gladewater, TX 75647-2214, United States",
+    "lat": 32.53735,
+    "lon": -94.9381,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19038455436",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu3p-8516bf57c79788383881ab6da78de1c2",
+    "name": "Gym 101 Fitness Center",
+    "address": "Gym 101 Fitness Center, 500 E Allison Ave, Gladewater, TX 75647-2214, United States",
+    "lat": 32.53735,
+    "lon": -94.9381,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 20:00",
+            "Sat: 10:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038455436",
+      "email": "gym101fitness@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84007407-229d36fac049f44a24fdd9c5cdbf6802",
+    "name": "Gym 101 Fitness Center",
+    "address": "Gym 101 Fitness Center, 500 E Allison Ave, Gladewater, TX 75647-2214, United States",
+    "lat": 32.53735,
+    "lon": -94.9381,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 20:00",
+            "Sat: 10:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038455436",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu3p-17f6d5524d694922be176acb8adc9a0d",
+    "name": "Gladewater Youth Baseball and Softball Complex",
+    "address": "Gladewater Youth Baseball and Softball Complex, 1006 E Pacific Ave, Gladewater, TX 75647-2531, United States",
+    "lat": 32.53167,
+    "lon": -94.93181,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19038452196",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-d0a4ab993737094a640dc926ad085aca",
+    "name": "Crossfit",
+    "address": "Crossfit, 2501 TX-154 W, Gilmer, TX 75644-7427, United States",
+    "lat": 32.73111,
+    "lon": -94.98531,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 16:30 - 19:30",
+            "Sat: 09:00 - 10:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T163000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034317940",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu6n-21e6d7267cafc6b59b3b1935e653756b",
+    "name": "Cornerstone Fitness",
+    "address": "Cornerstone Fitness, 2501 TX-154 W, Gilmer, TX 75644-7427, United States",
+    "lat": 32.73111,
+    "lon": -94.98531,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19034317940",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-b587ddebb9910cf0cfaa3ecfe05a564a",
+    "name": "Powerquest Fitness",
+    "address": "Powerquest Fitness, 404 Henderson St, Gilmer, TX 75644-2370, United States",
+    "lat": 32.72563,
+    "lon": -94.94501,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19036802335",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-6efcf081690d03966aaa2e3b542a59b0",
+    "name": "Browne's Sports Center",
+    "address": "Browne's Sports Center, 1176 Duncan Rd, White Oak, TX 75693-2766, United States",
+    "lat": 32.56602,
+    "lon": -94.87557,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19033745775",
+      "email": "brownesportscenter@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu1q-16eb65912f5c422ba3e8b53f5024a0d7",
+    "name": "Old Sabine Bottom & Tawakoni Wmas - Texas Parks and Wildlife",
+    "address": "Old Sabine Bottom & Tawakoni Wmas - Texas Parks and Wildlife, 21187 County Road 4106, Lindale, TX 75771-5342, United States",
+    "lat": 32.57592,
+    "lon": -95.35364,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19038818233",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-f46e19606e2009d6d83252ece30bbdb1",
+    "name": "Beast Mode Fitness",
+    "address": "Beast Mode Fitness, 150 Lone Star Pkwy, White Oak, TX 75693-3536, United States",
+    "lat": 32.516,
+    "lon": -94.8685,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 16:00 - 19:00",
+            "Fri: 16:00 - 17:00",
+            "Sat: 13:00 - 15:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19032952327",
+      "email": "josh.olson@beastmodefitness.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu6r-1354320a02374fcdb50d563504bdff16",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1095 N Wood St, Gilmer, TX 75644-3543, United States",
+    "lat": 32.74637,
+    "lon": -94.94016,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19036802595",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu91-9991ea27097c4f409c03706c2bf4deb0",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 202 W US Highway 80, White Oak, TX 75693-2006, United States",
+    "lat": 32.52004,
+    "lon": -94.86364,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19032974740",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu91-66a73ec8202d453e9289de659c34afe1",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 107 W US Highway 80, White Oak, TX 75693, United States",
+    "lat": 32.52065,
+    "lon": -94.86157,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14306252222",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0u-3af14ab6c3aab5481470cf6efb49b43d",
+    "name": "Crossfit",
+    "address": "Crossfit, 17160 CR-4100, Lindale, TX 75771-6526, United States",
+    "lat": 32.51527,
+    "lon": -95.3778,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19033544653",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu96-6950446aa9844c94b82067257191d272",
+    "name": "Crossfit Longview",
+    "address": "Crossfit Longview, 5971 TX-300, Longview, TX 75604, United States",
+    "lat": 32.58761,
+    "lon": -94.8174,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 19:30",
+            "Fri: 05:30 - 18:30",
+            "Sat: 09:00 - 11:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037369553",
+      "email": "scott@crossfitlongview.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu8f-13073050b7d24b39b7a27b4ee7bb68d5",
+    "name": "Iron's Fitness",
+    "address": "Iron's Fitness, 5914 Old TX-80, Longview, TX 75604-6010, United States",
+    "lat": 32.51422,
+    "lon": -94.8269,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 17:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T170000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038245725",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu89-a075a13e6c6d4f5eac71d4be1d0237a9",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 2001 State Highway 42 N, Kilgore, TX 75662, United States",
+    "lat": 32.44666,
+    "lon": -94.86222,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034834058",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu81-195bf60cddae907f4c5ffb95292aacf2",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 2001 State Highway 42 N, Kilgore, TX 75662, United States",
+    "lat": 32.44666,
+    "lon": -94.86222,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034834058",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu94-98085949005a4e28929499d17af8ae73",
+    "name": "Spring Hill Martial Arts",
+    "address": "Spring Hill Martial Arts, 3547 Gilmer Rd, Longview, TX 75604-1218, United States",
+    "lat": 32.55134,
+    "lon": -94.80002,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19032369908",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0p-0b5154b80b4ce3ad1672aae670c8bd22",
+    "name": "City of Tyler Parks & Recreation",
+    "address": "City of Tyler Parks & Recreation, 501 W 32nd St, Tyler, TX 75702-1210, United States",
+    "lat": 32.38223,
+    "lon": -95.30567,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Recreation Center",
+        "Entertainment and Recreation"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "550-5510-0206",
+        "700-7200-0270"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19035345389",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0u-517ce6cef3f160edf6d39c6c129df4ff",
+    "name": "Fusion Athletic Club",
+    "address": "Fusion Athletic Club, E Eagle Spirit Dr, Lindale, TX 75771, United States",
+    "lat": 32.50894,
+    "lon": -95.4061,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19032183122",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu1h-c2b51d5999554f8c976b1ef45a309a11",
+    "name": "Gymfed Crossfit Lindale",
+    "address": "Gymfed Crossfit Lindale, US-69, Lindale, TX 75771, United States",
+    "lat": 32.53651,
+    "lon": -95.4154,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19035742700",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-9b037f1d785400e14c32562e242b1307",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, W Margaret St, Lindale, TX 75771, United States",
+    "lat": 32.5218,
+    "lon": -95.41198,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038820202",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-317c66f823cd05eb955e4d6fe2a662a1",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 100 Kate St, Longview, TX 75605, United States",
+    "lat": 32.53479,
+    "lon": -94.78931,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19032919500",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu95-9ecca3fd1d5c0d1e4a77b091d40fa3ce",
+    "name": "Phrumjuntun Family Fitness Center",
+    "address": "Phrumjuntun Family Fitness Center, 2129 Gilmer Rd, Longview, TX 75604-2514, United States",
+    "lat": 32.52764,
+    "lon": -94.78743,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Indoor Sports",
+        "Sporting Instruction/Camp",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0192",
+        "800-8600-0196",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 08:00 - 17:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0196"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon: 16:00 - 18:30",
+            "Tue: 16:00 - 19:30",
+            "Wed, Thu: 16:00 - 19:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE,TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037595425",
+      "email": "samphrumjuntun@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu83-4fd1bd642c2741d4b615c4f5845c1cb8",
+    "name": "Raw Iron",
+    "address": "Raw Iron, 403 N Kilgore St, Kilgore, TX 75662-5827, United States",
+    "lat": 32.38905,
+    "lon": -94.87361,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19034835596",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu95-b0a6b23cd78d4c1aa2090ffccc58be61",
+    "name": "Flex Gym",
+    "address": "Flex Gym, 1905 W Loop 281, Longview, TX 75604-2502, United States",
+    "lat": 32.52369,
+    "lon": -94.78561,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19032974927",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-f5b2c061451f0388b03e5f833494b0da",
+    "name": "Premier Massage & Fitness",
+    "address": "Premier Massage & Fitness, 104 Midtown Plz, Kilgore, TX 75662-5864, United States",
+    "lat": 32.3892,
+    "lon": -94.87043,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19034457679",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-96b95ed1cb4d0dff9dd367e6b63ea6d7",
+    "name": "Pole Fitness-Tyler at Mangos",
+    "address": "Pole Fitness-Tyler at Mangos, 809 E Erwin St, Tyler, TX 75702-7536, United States",
+    "lat": 32.35074,
+    "lon": -95.29234,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19038828000",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0p-1c7838b699ea4c1a95633c93be6792ce",
+    "name": "Studio Fitness",
+    "address": "Studio Fitness, 105 N Spring Ave, Tyler, TX 75702-7225, United States",
+    "lat": 32.35097,
+    "lon": -95.29936,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15125605655",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-ae58673864f200e8158b3ee88e400060",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 2747 E 5th St, Tyler, TX 75701-5022, United States",
+    "lat": 32.33161,
+    "lon": -95.26367,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18882379005",
+      "email": "jeremy.warren@pfdfwtx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-69a9ff7758780df33e64ea02df7cba27",
+    "name": "Longview Jazzercise",
+    "address": "Longview Jazzercise, 2111 Courthouse Dr, Longview, TX 75605-2300, United States",
+    "lat": 32.53186,
+    "lon": -94.77596,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 08:30 - 09:30, 17:30 - 18:30",
+            "Tue: 06:00 - 07:00, 17:30 - 18:30",
+            "Thu: 06:00 - 07:00, 09:30 - 10:30",
+            "Fri: 08:30 - 10:30",
+            "Sat: 08:30 - 09:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,SA"
+            },
+            {
+              "start": "T173000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T093000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14057069461",
+      "email": "wendy.cromie@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu95-7b1166d02877465e8fb93830faf96dbf",
+    "name": "Stafford Wellness",
+    "address": "Stafford Wellness, 2111 Courthouse Dr, Longview, TX 75605-2300, United States",
+    "lat": 32.53186,
+    "lon": -94.77596,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 04:30 - 21:00",
+            "Fri: 05:30 - 19:00",
+            "Sat: 08:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T043000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19032972322",
+      "email": "jlew3201@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0p-915489dd368443ce8364d5f6aac3c806",
+    "name": "Balance",
+    "address": "Balance, 116 W Erwin St, Tyler, TX 75702-7227, United States",
+    "lat": 32.35055,
+    "lon": -95.30141,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Healthcare and Healthcare Support Services"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0272"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 09:00 - 17:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19035960041",
+      "email": "tyler.stinson5@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0p-d9bf6686a8e7471499d02fe59a0ca5c5",
+    "name": "The Press",
+    "address": "The Press, 410 W Erwin St, Tyler, TX 75702-7133, United States",
+    "lat": 32.35032,
+    "lon": -95.30388,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Activities",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0197",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 05:00 - 22:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19034620200",
+      "email": "info@presstyler.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840c7acd-48a6aadf5ce154b536658055178a4553",
+    "name": "Kilgore College Fitness Center",
+    "address": "Kilgore College Fitness Center, Laird Ave, Kilgore, TX 75662, United States",
+    "lat": 32.37722,
+    "lon": -94.87307,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 17:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19039838631",
+      "email": "ccraddock@kilgore.edu",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-b23ea8a0230203dccdf5e93186b84041",
+    "name": "Crossfit Kilgore",
+    "address": "Crossfit Kilgore, 300 Harris St, Kilgore, TX 75662-3144, United States",
+    "lat": 32.37315,
+    "lon": -94.87813,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Outdoor Service"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "550-5510-0379"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 19:00",
+            "Sat: 08:00 - 10:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19035672322",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-3660eae390c4094593f8aa051ba4cf1f",
+    "name": "James Parks Fitness and Gym",
+    "address": "James Parks Fitness and Gym, 1100 Broadway Blvd, Kilgore, TX 75662, United States",
+    "lat": 32.37709,
+    "lon": -94.87306,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 19:00",
+            "Sat: 09:00 - 14:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19039838631",
+      "email": "shelleywayne@rangerette.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu95-f4dda64abb5b4d8bac9e5adbd6194dc5",
+    "name": "Studio Grace Pilates & Barre",
+    "address": "Studio Grace Pilates & Barre, 1201 W Loop 281, Longview, TX 75604-2924, United States",
+    "lat": 32.5344,
+    "lon": -94.77116,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon, Tue, Thu: 06:00 - 18:30",
+            "Wed: 05:00 - 18:30",
+            "Fri: 06:00 - 12:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT12H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19039188782",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

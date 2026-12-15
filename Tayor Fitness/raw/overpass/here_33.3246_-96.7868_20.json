@@ -1,0 +1,4210 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjt-0cf8676ab01b4241b4b084e02c48ed37",
+    "name": "C-Town Yoga",
+    "address": "C-Town Yoga, 305 E Pecan St, Celina, TX 75009-6155, United States",
+    "lat": 33.32411,
+    "lon": -96.78242,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14692023112",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjm-a49be79702fe2e56771e23d3de777782",
+    "name": "Club Pilates",
+    "address": "Club Pilates, 1520 S Preston Rd, Celina, TX 75009, United States",
+    "lat": 33.3084,
+    "lon": -96.78313,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14698135272",
+      "email": "celina@clubpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84057f00-eebd3d0c290a3c0359a677f03278d1e5",
+    "name": "Celina Crossfit",
+    "address": "Celina Crossfit, 393 Private Rd 5524, Celina, TX 75009-2193, United States",
+    "lat": 33.35695,
+    "lon": -96.78986,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 20:00",
+            "Fri: 05:00 - 19:00",
+            "Sat: 09:00 - 10:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12149232243",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjm-d529f891ec4219364de3374224b41fd4",
+    "name": "Fitness Xpress Celina",
+    "address": "Fitness Xpress Celina, 2750 S Preston Rd, Celina, TX 75009-3807, United States",
+    "lat": 33.28676,
+    "lon": -96.78276,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 21:00",
+            "Sat: 09:00 - 19:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12148514289",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjm-92c5b662101e5edb65ae8a2e519fd2d3",
+    "name": "Fitness 1",
+    "address": "Fitness 1, 2750 S Preston Rd, Celina, TX 75009-3807, United States",
+    "lat": 33.28676,
+    "lon": -96.78276,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12148514289",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-a148c2739e7133f14e23e0b1f9e3834e",
+    "name": "Stretchlab",
+    "address": "Stretchlab, 2001 N Preston Rd, Prosper, TX 75078, United States",
+    "lat": 33.26068,
+    "lon": -96.78507,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 19:00",
+            "Sat: 08:00 - 16:00",
+            "Sun: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14699468133",
+      "email": "prosper@stretchlab.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-53575b82006e49d4a7ff1e919a5c8f37",
+    "name": "Sanctum Crossfit",
+    "address": "Sanctum Crossfit, 1855 N Wesley Dr, Prosper, TX 75078, United States",
+    "lat": 33.2617,
+    "lon": -96.80157,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 20:00",
+            "Fri: 05:00 - 19:00",
+            "Sat: 07:00 - 11:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12148339210",
+      "email": "sanctumcrossfit@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-4095f1239d1d139669fae0322562368f",
+    "name": "Hotworx",
+    "address": "Hotworx, 1921 N Preston Rd, Prosper, TX 75078-2786, United States",
+    "lat": 33.25997,
+    "lon": -96.78524,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Fast Food"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "100-1000-0009"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 11:00 - 20:00",
+            "Fri: 09:00 - 18:00",
+            "Sat: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14155258100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8400c3ed-ba59c7263bde16efae6bb89f32da7c17",
+    "name": "Pure Barre",
+    "address": "Pure Barre, 1921 N Preston Rd, Prosper, TX 75078-2786, United States",
+    "lat": 33.25997,
+    "lon": -96.78524,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Pure Barre"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14694816311",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-c5d77c5439ff3f98c013d6abc3ddf160",
+    "name": "Club Pilates",
+    "address": "Club Pilates, 1170 N Preston Rd, Prosper, TX 75078-2224, United States",
+    "lat": 33.2489,
+    "lon": -96.78269,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Club Pilates"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 06:00 - 21:00",
+            "Fri: 07:00 - 21:00",
+            "Sat: 08:00 - 17:00",
+            "Sun: 08:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13364047871",
+      "email": "prosper@clubpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-435ec7477f730b2a97ae4b42cad6493c",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1170 N Preston Rd, Prosper, TX 75078-2224, United States",
+    "lat": 33.2489,
+    "lon": -96.78269,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723479661",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-a2bd0f8aae044379811cd1f132f4e3ed",
+    "name": "F45 Training Prosper",
+    "address": "F45 Training Prosper, 1061 N Coleman St, Prosper, TX 75078-2318, United States",
+    "lat": 33.24704,
+    "lon": -96.80366,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "F45 Training"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Wed: 05:00 - 07:30, 16:30 - 18:30",
+            "Thu: 05:00 - 07:30, 16:30 - 24:00",
+            "Fri: 00:00 - 07:30, 16:30 - 24:00",
+            "Sat: 00:00 - 06:30, 08:00 - 10:30",
+            "Sun: 09:00 - 10:00, 14:00 - 15:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            },
+            {
+              "start": "T140000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12149301541",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-35484a7b235203780eb741099ee29e7c",
+    "name": "Re:Gen Pilates",
+    "address": "Re:Gen Pilates, 1061 N Coleman St, Prosper, TX 75078-2318, United States",
+    "lat": 33.24704,
+    "lon": -96.80366,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 18:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12143055777",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjn-0944bc1bdbdbfcda172608be957adf02",
+    "name": "Conquer Fitness",
+    "address": "Conquer Fitness, 1090 N Coit Rd, Prosper, TX 75078-3223, United States",
+    "lat": 33.24738,
+    "lon": -96.76666,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14694811515",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-9c098a7682a8b1a4fee1c934e9530ed8",
+    "name": "Kidstrong Prosper",
+    "address": "Kidstrong Prosper, 861 N Coleman St, Prosper, TX 75078-2310, United States",
+    "lat": 33.24425,
+    "lon": -96.80291,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "KidStrong"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14694984567",
+      "email": "prosper@kidstrong.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-b85b974549f00afbdcda05f9a56ece8a",
+    "name": "Pac Fitness",
+    "address": "Pac Fitness, 861 N Coleman St, Prosper, TX 75078-2310, United States",
+    "lat": 33.24425,
+    "lon": -96.80291,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 23:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 07:00 - 18:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723479009",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-16f3e7ffa6e30bb93b5322f93fbf8f2e",
+    "name": "Burn Boot Camp",
+    "address": "Burn Boot Camp, Prosper, TX 75078, United States",
+    "lat": 33.24444,
+    "lon": -96.8061,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 19:30",
+            "Sat: 08:00 - 10:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14692968017",
+      "email": "prospertx@burnbootcamp.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-d0f876cd19a3158c333e30860f5ff870",
+    "name": "Elite Athletics",
+    "address": "Elite Athletics, 850 Cook Ln, Prosper, TX 75078-2038, United States",
+    "lat": 33.24447,
+    "lon": -96.81022,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sat: 06:00 - 10:00, 16:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14695845524",
+      "email": "chatch@eliteathleticspro.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-8aad318e2f5df3d8934e67c0c23167b5",
+    "name": "Built 4 It",
+    "address": "Built 4 It, 700 Industry Way, Prosper, TX 75078-2389, United States",
+    "lat": 33.24434,
+    "lon": -96.80962,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Healthcare and Healthcare Support Services"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0272"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0272"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 06:00 - 19:00",
+            "Fri: 06:00 - 14:00",
+            "Sat: 09:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 20:30",
+            "Fri: 05:30 - 14:00",
+            "Sat: 07:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT08H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14699196299",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjn-3fb3ef110222b39fe64060b5d18c3435",
+    "name": "Camp Gladiator Lighthouse Christian - Prosper",
+    "address": "Camp Gladiator Lighthouse Christian - Prosper, 4255 E Prosper Trl, McKinney, TX 75078-9188, United States",
+    "lat": 33.24847,
+    "lon": -96.73505,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19728388343",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-e1f5ff25f08208ffd23036a1929b57d4",
+    "name": "Nexgen Fitness",
+    "address": "Nexgen Fitness, 130 N Preston Rd, Prosper, TX 75078-2791, United States",
+    "lat": 33.23639,
+    "lon": -96.78705,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 06:00 - 15:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12144944646",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-6eeec25b0ba301868dd9f7a28002a9e7",
+    "name": "The Innitiative Cheer and Gymnastics",
+    "address": "The Innitiative Cheer and Gymnastics, 208 W Broadway St, Prosper, TX 75078-2300, United States",
+    "lat": 33.23645,
+    "lon": -96.80361,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Facility/Venue",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0000",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 10:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723473444",
+      "email": "samantha.dickey@theinitiativedallas.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjj-8a77e52fa5d94618909ab44dc9edd0b8",
+    "name": "Burn Boot Camp - Prosper, TX",
+    "address": "Burn Boot Camp - Prosper, TX, W Broadway St, Prosper, TX 75078, United States",
+    "lat": 33.23584,
+    "lon": -96.8025,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+17045608618",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840cacc1-9258958c993dc9bb108c14aa31c06a3f",
+    "name": "Gen Pilates",
+    "address": "Gen Pilates, 206 S Coleman St, Prosper, TX 75078-2722, United States",
+    "lat": 33.2345,
+    "lon": -96.80221,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12143055777",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghv-840a30f989e2e1bab09190cfc26aaf0b",
+    "name": "Sweat Project",
+    "address": "Sweat Project, 1281 E University Dr, Prosper, TX 75078-7281, United States",
+    "lat": 33.21961,
+    "lon": -96.78715,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghv-b9e53c4602b103b5772e5a1dfd7d720f",
+    "name": "CJJF Texas: Jiu-Jitsu Academy",
+    "address": "CJJF Texas: Jiu-Jitsu Academy, 2361 E University Dr, Prosper, TX 75078-2391, United States",
+    "lat": 33.22001,
+    "lon": -96.76914,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 12:00 - 14:00, 16:00 - 21:00",
+            "Tue: 12:00 - 13:00, 16:00 - 21:00",
+            "Thu: 12:00 - 13:00, 16:00 - 20:00",
+            "Fri: 12:00 - 14:00, 16:00 - 19:30",
+            "Sat: 08:30 - 12:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T120000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14692095061",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghv-fef3aed7e04fc8ccffc12c72f6cb591d",
+    "name": "Texas Family Fitness",
+    "address": "Texas Family Fitness, Frisco, TX 75035, United States",
+    "lat": 33.21684,
+    "lon": -96.77044,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 22:00",
+            "Sat: 07:00 - 19:00",
+            "Sun: 08:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14694259196",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghv-febc8048f45b726dbce10789bd4f1f1e",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 12235 E University Dr, Frisco, TX 75035, United States",
+    "lat": 33.21682,
+    "lon": -96.77043,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14692525733",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgjp-5ffbdd63cd2347f3ebd15fc5b46a8a71",
+    "name": "Full Circle Fitness",
+    "address": "Full Circle Fitness, 106 Business Park Way, McKinney, TX 75071-1731, United States",
+    "lat": 33.25032,
+    "lon": -96.68023,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 09:30, 16:30 - 19:30",
+            "Sat: 09:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19728502788",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghy-9e4e2b99287e7da0e7e9e9988ae28f38",
+    "name": "Reformed Pilates - McKinney",
+    "address": "Reformed Pilates - McKinney, 8701 W University Dr, McKinney, TX 75071, United States",
+    "lat": 33.21732,
+    "lon": -96.72994,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 06:00 - 12:00, 16:30 - 19:30",
+            "Fri: 06:00 - 12:00",
+            "Sat, Sun: 08:00 - 12:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14696942893",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghz-c869fe8085a2b99d4b04f624455296d1",
+    "name": "The Exercise Coach McKinney TX",
+    "address": "The Exercise Coach McKinney TX, 1890 N Stonebridge Dr, McKinney, TX 75071-7443, United States",
+    "lat": 33.2179,
+    "lon": -96.71973,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 06:00 - 19:00",
+            "Sat: 08:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14696267039",
+      "email": "mckinney@exercisecoach.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghz-58577c04f0d660e43ead00248fe05906",
+    "name": "Bodybar Pilates",
+    "address": "Bodybar Pilates, 1800 N Stonebridge Dr, McKinney, TX 75071-7443, United States",
+    "lat": 33.21686,
+    "lon": -96.72092,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:30 - 20:00",
+            "Fri: 07:00 - 16:00",
+            "Sat: 07:00 - 14:00",
+            "Sun: 08:00 - 13:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14696788421",
+      "email": "mckinney@bodybarpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghy-019782813740499682b9bc037e7b3f06",
+    "name": "Pro Spirit",
+    "address": "Pro Spirit, 129 Aero Country Rd, McKinney, TX 75071-6550, United States",
+    "lat": 33.2048,
+    "lon": -96.74452,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19723469010",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-11ed15b468150d21c9e1deab33f9cd2d",
+    "name": "True Fitness",
+    "address": "True Fitness, 201 S 6th St, Gunter, TX 75058, United States",
+    "lat": 33.44601,
+    "lon": -96.74581,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19402689386",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghy-a3d2700931f3410ab80613e4c9a0391d",
+    "name": "Outlaw Fitcamp McKinney",
+    "address": "Outlaw Fitcamp McKinney, 500 N Custer Rd, McKinney, TX 75071-8004, United States",
+    "lat": 33.2065,
+    "lon": -96.73211,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 19:00",
+            "Fri: 05:00 - 17:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14694706070",
+      "email": "kristi@outlawfitcamp.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghy-15b0eb06de2f42e0af35950afb7eee15",
+    "name": "9round Kickboxing Fitness",
+    "address": "9round Kickboxing Fitness, 301 N Custer Rd, McKinney, TX 75071-4819, United States",
+    "lat": 33.20539,
+    "lon": -96.73358,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 16:00 - 19:30",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14696341510",
+      "email": "custerrdmckinneytx@9round.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-d3f0e7ac39010df7e6d1f03610c32187",
+    "name": "Crossfit Slake",
+    "address": "Crossfit Slake, 1875 FM 1385, Aubrey, TX 76227-7611, United States",
+    "lat": 33.23571,
+    "lon": -96.89745,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 19:30",
+            "Fri: 05:00 - 18:30",
+            "Sat: 07:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13233870307",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghy-4010347b06cc4f039fee7d10fe86ca3c",
+    "name": "Club Pilates",
+    "address": "Club Pilates, 9245 Virginia Pkwy, McKinney, TX 75071-6113, United States",
+    "lat": 33.20308,
+    "lon": -96.73518,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Club Pilates"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Wed: 06:00 - 20:30",
+            "Thu: 06:00 - 19:30",
+            "Fri: 06:00 - 14:00",
+            "Sat: 07:00 - 14:00",
+            "Sun: 08:00 - 13:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19728385558",
+      "email": "mckinney@clubpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghg-79f280dc46b8ed5600435920390c09cf",
+    "name": "Club Pilates",
+    "address": "Club Pilates, 4740 W University Dr, Prosper, TX 75078, United States",
+    "lat": 33.22086,
+    "lon": -96.87913,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19452072299",
+      "email": "windsong@clubpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghg-6bd912ae8a9e40cbac05d281a76dba74",
+    "name": "Rockstar Martial Arts",
+    "address": "Rockstar Martial Arts, 4740 W University Dr, Prosper, TX 75078, United States",
+    "lat": 33.22086,
+    "lon": -96.87913,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0196",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 11:00 - 13:00",
+            "Sat: 09:00 - 13:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19728003478",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghy-0ff2292e38a425fc438a82087f99178a",
+    "name": "Hotworx",
+    "address": "Hotworx, 116 S Custer Rd, McKinney, TX 75072, United States",
+    "lat": 33.20272,
+    "lon": -96.73359,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 11:00 - 20:00",
+            "Fri: 09:00 - 18:00",
+            "Sat: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14692157779",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghg-a87205388de28c7876a62e2a7ab6e875",
+    "name": "LA Fitness",
+    "address": "LA Fitness, W University Dr, Prosper, TX 75078, United States",
+    "lat": 33.22119,
+    "lon": -96.88166,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 23:00",
+            "Fri: 05:00 - 22:00",
+            "Sat, Sun: 08:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-205cf5d6d556098d1794076fbd3ef788",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 9050 Falcon View Dr, McKinney, TX 75072-8289, United States",
+    "lat": 33.201,
+    "lon": -96.73514,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghg-e97d14f4040f55747ed76774a86b9eca",
+    "name": "Spenga Frisco",
+    "address": "Spenga Frisco, 16710 FM 423, Frisco, TX 75033-0179, United States",
+    "lat": 33.21703,
+    "lon": -96.87948,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 19:30",
+            "Fri: 05:00 - 18:00",
+            "Sat: 07:00 - 11:00",
+            "Sun: 08:00 - 11:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12146752100",
+      "email": "frisco@spengantx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840bfa9e-79640786ae9f674b410169f4b9f5899c",
+    "name": "Northeast Community Park",
+    "address": "Northeast Community Park, Panther Creek Pkwy, Frisco, TX 75035, United States",
+    "lat": 33.18891,
+    "lon": -96.7764,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Parking Lot"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8500-0178"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12145489199",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgkb-9a097c5e2fdb4568a6aa2453abf60163",
+    "name": "Cyclebar",
+    "address": "Cyclebar, 1871 N Lake Forest Dr, McKinney, TX 75071-7602, United States",
+    "lat": 33.21658,
+    "lon": -96.6828,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 05:00 - 10:30, 18:00 - 19:30",
+            "Tue, Thu: 05:00 - 10:30, 17:30 - 19:00",
+            "Fri: 05:00 - 10:30, 17:00 - 18:30",
+            "Sat: 08:00 - 10:30",
+            "Sun: 08:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT05H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T180000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T173000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14697127124",
+      "email": "mckinney@cyclebar.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-bbe2fe27f8570f8a6239664f955ed7c2",
+    "name": "Fit at Stonebridge Ranch",
+    "address": "Fit at Stonebridge Ranch, 7250 Virginia Pkwy, McKinney, TX 75071-5712, United States",
+    "lat": 33.20062,
+    "lon": -96.71163,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 04:30 - 20:00",
+            "Sat: 06:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T043000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12143100858",
+      "email": "drsharp@stonebridgeranchsmiles.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghy-71d6fee1ddec49c98e40ee12e4608527",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1860 S Independence Pkwy, McKinney, TX 75072-3446, United States",
+    "lat": 33.18743,
+    "lon": -96.75125,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19729240424",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghz-9830fd5bcb959941248a17790f70fe37",
+    "name": "Pure Barre",
+    "address": "Pure Barre, 6840 Virginia Pkwy, McKinney, TX 75071-5516, United States",
+    "lat": 33.20079,
+    "lon": -96.7077,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Pure Barre"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 05:30 - 11:00, 16:30 - 20:00",
+            "Tue, Thu: 05:30 - 13:00, 16:30 - 20:00",
+            "Fri: 05:30 - 11:00, 16:00 - 17:00",
+            "Sat: 07:00 - 12:00",
+            "Sun: 08:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT05H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT07H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12145929471",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgkb-a6327cf18e266283ee610806798ab8c0",
+    "name": "Elements Massage",
+    "address": "Elements Massage, 4800 W University Dr, McKinney, TX 75071-4546, United States",
+    "lat": 33.21869,
+    "lon": -96.67646,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Elements Massage"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sat: 09:00 - 21:00",
+            "Sun: 10:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14694691045",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghm-98e7971e0834ff6382e2f23342b98996",
+    "name": "Crossfit NQF",
+    "address": "Crossfit NQF, 9803 Honeysuckle Dr, Frisco, TX 75035-7082, United States",
+    "lat": 33.11796,
+    "lon": -96.79513,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Consumer Services"
+      ],
+      "category_ids": [
+        "700-7400-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13163001760",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-19ebbca45464000a67afe258dc1f2557",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 770 S Highway 377, Pilot Point, TX 76258-4469, United States",
+    "lat": 33.38924,
+    "lon": -96.95298,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19406860659",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-1185b3fcf94707574fb1566af0e785e6",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 26735 US Highway 380 E, Aubrey, TX 76227-1962, United States",
+    "lat": 33.22155,
+    "lon": -96.93488,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723469955",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-68ddea1f45e90cb7bf7f58ffa16b2c06",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2014 W University Dr, McKinney, TX 75071-0876, United States",
+    "lat": 33.21806,
+    "lon": -96.63812,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14699523488",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgmd-8a1b0b3a7671423e815b7aa50d3921df",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, Anna, TX 75409, United States",
+    "lat": 33.34367,
+    "lon": -96.58879,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19729243100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-60d4f87a456b0ec7e39aac399c5e717d",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 8745 Gary Burns Dr, Frisco, TX 75034-2538, United States",
+    "lat": 33.14896,
+    "lon": -96.80701,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12148722272",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-e285416020070fd9f9453e554978bc13",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2701 Little Elm Pkwy, Little Elm, TX 75068-6671, United States",
+    "lat": 33.17027,
+    "lon": -96.89052,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14692000291",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgq4-cf75ca506b64bfbe083e9f666e0e7e14",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 385 N Henry Hynds Expy, Van Alstyne, TX 75495, United States",
+    "lat": 33.42346,
+    "lon": -96.58891,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036274300",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghq-6aa86034a2114c9e9fad29ff51fc0efa",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 8480 State Highway 121, McKinney, TX 75070, United States",
+    "lat": 33.1291,
+    "lon": -96.72423,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12143103868",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghn-ecc3c301a58140ac8ccb0e1426218114",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 6921 Independence Pkwy, Plano, TX 75023-8303, United States",
+    "lat": 33.07139,
+    "lon": -96.75264,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19729439348",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgh5-585ddc06d0e04b7db3e173a70062e53c",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 5701 State Highway 121, The Colony, TX 75056-3855, United States",
+    "lat": 33.07787,
+    "lon": -96.86573,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14697957676",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghw-7902b7674797956e97aa563432030fec",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 11501 Custer Rd, Frisco, TX 75035-8762, United States",
+    "lat": 33.17204,
+    "lon": -96.73348,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723302090",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgkb-b828b6950cd5d9161b2944fb93f751a6",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 117 S Central Expy, McKinney, TX 75070, United States",
+    "lat": 33.19694,
+    "lon": -96.63705,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14699360906",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-cfdc1f2eb4e10aea8b2c06ea8d2e8456",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 6951 Preston Rd, Frisco, TX 75024-2508, United States",
+    "lat": 33.13641,
+    "lon": -96.80638,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12142384985",
+      "email": "frisco.tx@planetfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghe-e5e2e45b9b7e7af0fb4f9d3e2d195b39",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1642 FM 423, Frisco, TX 75036, United States",
+    "lat": 33.15515,
+    "lon": -96.89255,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12143080703",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgk2-cd679bc3e914a7fbe9222e88786b1643",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 104 N Greenville Ave, Allen, TX 75002-2236, United States",
+    "lat": 33.10123,
+    "lon": -96.65978,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 04:00 - 22:00",
+            "Sat, Sun: 06:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14693924428",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840dng9j-2548d0b54b0dd322adc1536f6a903ba4",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 101 West Way Dr, Allen, TX 75002-3103, United States",
+    "lat": 33.10025,
+    "lon": -96.65338,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15022341155",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgh5-f61b34d98e1f8ab08b2bfa1d0604f272",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 5651 State Highway 121, The Colony, TX 75056-4536, United States",
+    "lat": 33.07761,
+    "lon": -96.86953,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14699360909",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghj-65268f935351510ad67cea7d026b00d9",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 6205 Coit Rd, Plano, TX 75024-5401, United States",
+    "lat": 33.05781,
+    "lon": -96.77216,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723302262",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghe-721c9142b823aac5497fe8c41fbbcd9d",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 2700 E Eldorado Pkwy, Little Elm, TX 75068, United States",
+    "lat": 33.17584,
+    "lon": -96.88864,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14693050320",
+      "email": "contact.littleelm@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-adc2ddcd496303a0ff1f422fca12ed7d",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 5080 Main St, Frisco, TX 75033-2977, United States",
+    "lat": 33.15411,
+    "lon": -96.84329,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgk8-eaf863db03ce4a42b98b6e7ceacd4909",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 2875 S Central Expy, McKinney, TX 75070-4341, United States",
+    "lat": 33.17377,
+    "lon": -96.63801,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghw-cac55c5d65ceefb5d09e9d606d408d21",
+    "name": "LA Fitness",
+    "address": "LA Fitness, Frisco, TX 75035, United States",
+    "lat": 33.12979,
+    "lon": -96.73556,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 23:00",
+            "Fri: 05:00 - 22:00",
+            "Sat, Sun: 08:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghj-71f8075d3dc3b8cfcf6b281db51ba7ea",
+    "name": "LA Fitness",
+    "address": "LA Fitness, Plano, TX 75024, United States",
+    "lat": 33.07737,
+    "lon": -96.80334,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vfuy-53e8a907f6bb85e6d7c468d2e5bfb398",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 1350 S Loop 288, Denton, TX 76205-4601, United States",
+    "lat": 33.19703,
+    "lon": -97.09384,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghz-53f5bc8862e17a89c09fe8b3efb0a3b2",
+    "name": "YMCA",
+    "address": "YMCA, 300 Ridge Rd, McKinney, TX 75072, United States",
+    "lat": 33.19637,
+    "lon": -96.69855,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 07:00 - 19:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 20:00",
+            "Sat: 07:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12148809622",
+      "email": "tsheffield@ymcadallas.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-7f6197783504036de64a12070a4762dd",
+    "name": "YMCA",
+    "address": "YMCA, 3415 W Main St, Frisco, TX 75034-4443, United States",
+    "lat": 33.15211,
+    "lon": -96.86016,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 07:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12142979622",
+      "email": "llapointe@ymcadallas.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghq-3f9fd158c865e652128873e11565f590",
+    "name": "YMCA",
+    "address": "YMCA, 3300 McDermott Rd, Plano, TX 75025-4506, United States",
+    "lat": 33.10024,
+    "lon": -96.7562,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 21:00",
+            "Fri: 05:30 - 20:00",
+            "Sat: 07:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12147059459",
+      "email": "fulfillment@ymca.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghk-e82dc6b56b7141f9b4b005f12638c2f3",
+    "name": "YMCA",
+    "address": "YMCA, 2401 Internet Blvd, Frisco, TX 75034-1883, United States",
+    "lat": 33.09928,
+    "lon": -96.82893,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 21:00",
+            "Sat: 08:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723353222",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgmu-6b8aa11872674d4a8144c24c7a99ca14",
+    "name": "YMCA",
+    "address": "YMCA, 1180 W Houston St, Anna, TX 75409, United States",
+    "lat": 33.36665,
+    "lon": -96.47262,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12146675600",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vghm-30a91a2db9133e3f1814a79f2b95b3e7",
+    "name": "Athleta (Workout Travel & Yoga Athletic Clothes for Women Atpreston)",
+    "address": "Athleta, 2601 Preston Rd, Frisco, TX 75034-0363, United States",
+    "lat": 33.09913,
+    "lon": -96.81143,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "workout",
+      "categories": [
+        "Specialty Clothing Store"
+      ],
+      "category_ids": [
+        "600-6800-0093"
+      ],
+      "chains": [
+        "ATHLETA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "600-6800-0093"
+            }
+          ],
+          "text": [
+            "Mon-Sat: 10:00 - 20:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14693625340",
+      "email": "custserv@athleta.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgmd-796c4f370f3944b48da11a3ebce26c89",
+    "name": "Workout Anytime Anna",
+    "address": "Workout Anytime Anna, 2010 W White St, Anna, TX 75409-5171, United States",
+    "lat": 33.34632,
+    "lon": -96.57363,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "workout",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14698404100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-5e74ceebfc3608ff5daa455bc320d0ef",
+    "name": "The Bar Method (The Workout Bar Online)",
+    "address": "The Bar Method, 4017 Preston Rd, Plano, TX 75093-7302, United States",
+    "lat": 33.05173,
+    "lon": -96.79658,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "workout",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "The Bar Method"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 09:30 - 13:00, 17:30 - 19:00",
+            "Tue, Thu: 06:30 - 12:00, 17:30 - 19:00",
+            "Fri: 09:00 - 12:00, 16:00 - 17:30",
+            "Sat, Sun: 09:30 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T093000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T173000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T063000",
+              "duration": "PT05H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T093000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19724030503",
+      "email": "plano@barmethod.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

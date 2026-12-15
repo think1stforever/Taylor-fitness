@@ -1,0 +1,6212 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-81aed59de55a0c8afcfc44be6dab0b91",
+    "name": "Austin Impact Jeet Kune do",
+    "address": "Austin Impact Jeet Kune do, 1779 Wells Branch Pkwy, Austin, TX 78728-7016, United States",
+    "lat": 30.43541,
+    "lon": -97.67491,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Indoor Sports"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0192"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Wed: 19:30 - 21:00",
+            "Fri: 19:00 - 20:30",
+            "Sat: 10:30 - 12:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T193000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T190000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T103000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125169896",
+      "email": "advanced_jkd@hotmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-46bce070445043ab7e6fc67312d2b740",
+    "name": "413 Fitness",
+    "address": "413 Fitness, 2013 Wells Branch Pkwy, Austin, TX 78728-6900, United States",
+    "lat": 30.43509,
+    "lon": -97.68278,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 10:30 - 12:00, 13:30 - 15:00, 16:00 - 17:00",
+            "Fri: 10:30 - 12:00, 13:30 - 15:00",
+            "Sat: 13:30 - 15:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T103000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T133000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR,SA"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126954649",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-9c9b8f0715b30899a2b213e5105a9ea8",
+    "name": "Ultimate Mma Fitness",
+    "address": "Ultimate Mma Fitness, 2013 Wells Branch Pkwy, Austin, TX 78728-6900, United States",
+    "lat": 30.43509,
+    "lon": -97.68278,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed, Fri: 12:00 - 20:30",
+            "Tue, Thu: 06:00 - 07:00, 14:00 - 21:00",
+            "Sat: 08:30 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T120000",
+              "duration": "PT08H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T140000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT07H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15124512348",
+      "email": "ultimatemmafitness@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-9f5f7382226a0c15eece63d8d34de447",
+    "name": "Smarter Fitness",
+    "address": "Smarter Fitness, 1779 Wells Branch Pkwy, Austin, TX 78728, United States",
+    "lat": 30.43531,
+    "lon": -97.67412,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19723426664",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-09f837252da20a2bc61390988bc31228",
+    "name": "Fighting Fit Boot Camp",
+    "address": "Fighting Fit Boot Camp, 1779 Wells Branch Pkwy, Austin, TX 78728, United States",
+    "lat": 30.43531,
+    "lon": -97.67412,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 06:00 - 20:00",
+            "Sat: 09:00 - 12:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0196"
+            }
+          ],
+          "text": [
+            "Mon: 17:00 - 20:30",
+            "Tue: 06:00 - 07:00, 18:00 - 20:30",
+            "Wed: 18:00 - 20:30",
+            "Thu: 06:00 - 07:00, 17:00 - 20:30",
+            "Fri: 12:00 - 13:00, 18:30 - 19:30",
+            "Sat, Sun: 09:00 - 11:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T170000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T180000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T183000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126709333",
+      "email": "advanced_jkd@hotmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-9c177ca3ea73419f8768b7c9a060b2f8",
+    "name": "Award Winning Fitness",
+    "address": "Award Winning Fitness, 15301 N IH-35 Svc Rd NB, Pflugerville, TX 78660, United States",
+    "lat": 30.44673,
+    "lon": -97.66635,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:00 - 21:00",
+            "Sat: 08:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125170788",
+      "email": "awardwinningfitness@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-8768bec762fe0e8efaa6133df3926cf4",
+    "name": "Outright Fitness & Performance",
+    "address": "Outright Fitness & Performance, 15508 Bratton Ln, Austin, TX 78728-0051, United States",
+    "lat": 30.45746,
+    "lon": -97.67867,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:30 - 21:00",
+            "Sat: 05:30 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT06H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123487113",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-06028521000b0411a814afc7fc8abf16",
+    "name": "Curves",
+    "address": "Curves, 14611 Burnet Rd, Austin, TX 78728-4202, United States",
+    "lat": 30.4503,
+    "lon": -97.69465,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Curves"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed, Fri: 06:30 - 13:00, 15:30 - 19:00",
+            "Tue, Thu: 08:00 - 13:00, 15:30 - 19:00",
+            "Sat: 08:00 - 11:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T063000",
+              "duration": "PT06H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T153000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122389899",
+      "email": "curveswb@live.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840f269c-6758d03e06b3046c12a0b16386582a0e",
+    "name": "Slothfit",
+    "address": "Slothfit, 13800 Quitman Pass, Austin, TX 78728-7627, United States",
+    "lat": 30.4312,
+    "lon": -97.68225,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19199711945",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-c60efb94a3900a59408bc001e09b1219",
+    "name": "Woodward Crossfit",
+    "address": "Woodward Crossfit, 13800 Quitman Pass, Austin, TX 78728-7627, United States",
+    "lat": 30.4312,
+    "lon": -97.68225,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Sporting Goods Store",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "600-6900-0094",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 20:00",
+            "Fri: 05:30 - 19:30",
+            "Sat: 08:30 - 11:00",
+            "Sun: 10:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125378998",
+      "email": "info@woodwardcrossfit.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84063d6e-36b1990a3400267816501c9b8db5e234",
+    "name": "North Austin Strong",
+    "address": "North Austin Strong, 13800 Quitman Pass, Austin, TX 78728-7627, United States",
+    "lat": 30.4312,
+    "lon": -97.68225,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15128816796",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-574a7bff5562458f9cde6ff071a33f48",
+    "name": "True Grind Systems",
+    "address": "True Grind Systems, 13800 Dragline Dr, Austin, TX 78728-7607, United States",
+    "lat": 30.43145,
+    "lon": -97.68349,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Tue, Thu, Fri: 09:00 - 19:00",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125421023",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-546a3596482343e38ee3eda29a280212",
+    "name": "Sinister BJJ",
+    "address": "Sinister BJJ, 1914 W Howard Ln, Austin, TX 78728, United States",
+    "lat": 30.4307,
+    "lon": -97.68339,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0196"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 12:00 - 21:30",
+            "Tue, Thu: 11:00 - 21:30",
+            "Fri: 12:00 - 13:00",
+            "Sat: 09:00 - 11:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T120000",
+              "duration": "PT09H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT10H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+17377088034",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-2e5d6a9bc1d94fdebd71eed237c513ed",
+    "name": "RPM Fitness",
+    "address": "RPM Fitness, 15630 Vision Dr, Pflugerville, TX 78660-3181, United States",
+    "lat": 30.45031,
+    "lon": -97.66225,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 06:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15127128031",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-7cf4008d563c40faa44a7f1da98d7112",
+    "name": "Bodies by Design Workout Room",
+    "address": "Bodies by Design Workout Room, 15635 Vision Dr, Pflugerville, TX 78660-3180, United States",
+    "lat": 30.45072,
+    "lon": -97.66144,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 06:00 - 18:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT12H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125140042",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-0300f3bfaed84f1c99e49346cd9ee0eb",
+    "name": "ATA MARTIAL ARTS",
+    "address": "ATA MARTIAL ARTS, 13900 N IH-35 Svc Rd SB, Austin, TX 78728-7400, United States",
+    "lat": 30.42823,
+    "lon": -97.672,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ATA MARTIAL ARTS"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15122943385",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-5b20baea34b1011529c7182c893f6daf",
+    "name": "Austin Warrior Fitness and Defense",
+    "address": "Austin Warrior Fitness and Defense, 13900 N IH-35 Svc Rd SB, Austin, TX 78728-7400, United States",
+    "lat": 30.42823,
+    "lon": -97.672,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15122943385",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kz-3ea072a09ea24658b53cbfea4fc27ed9",
+    "name": "Absolute Balance",
+    "address": "Absolute Balance, 13805 Ann Pl, Austin, TX 78728-7702, United States",
+    "lat": 30.42764,
+    "lon": -97.67436,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 09:00 - 16:00",
+            "Tue, Thu, Fri: 09:00 - 18:00",
+            "Sun: 09:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126387245",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-f6177b0ad14b09fecdd2b36005129544",
+    "name": "Balcones Fitness",
+    "address": "Balcones Fitness, 1406 Three Points Rd, Pflugerville, TX 78660, United States",
+    "lat": 30.45038,
+    "lon": -97.65779,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:30 - 10:00, 17:00 - 20:00",
+            "Sat: 12:00 - 13:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126559348",
+      "email": "info@balconesfitnesstx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-6d9860181daf085b992d79c92a24d404",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 2700 Pecan St W, Pflugerville, TX 78660, United States",
+    "lat": 30.45071,
+    "lon": -97.65682,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122820003",
+      "email": "social@planetfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-97230fbc696c4ae5a9af1cadddd5168e",
+    "name": "Goal's Fitness Center",
+    "address": "Goal's Fitness Center, 2700 Pecan St W, Pflugerville, TX 78660, United States",
+    "lat": 30.45042,
+    "lon": -97.65591,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 13:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129895538",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-50f3691cbe520f228821107ba9f5a4f3",
+    "name": "Excel Fitness DFW IX",
+    "address": "Excel Fitness DFW IX, 2700 Pecan St W, Pflugerville, TX 78660, United States",
+    "lat": 30.45042,
+    "lon": -97.65591,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-bcc63e83cf7f589bf6ee718707aeda0a",
+    "name": "Strong Mind and Body Fitness",
+    "address": "Strong Mind and Body Fitness, 2512 Pecan St W, Pflugerville, TX 78660, United States",
+    "lat": 30.44854,
+    "lon": -97.65411,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 10:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129052747",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-87a588f8f39b0f5c5731e52d61676dd0",
+    "name": "Metroflex - Austin",
+    "address": "Metroflex - Austin, 16300 Central Commerce Dr, Pflugerville, TX 78660, United States",
+    "lat": 30.46017,
+    "lon": -97.66044,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 08:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122511919",
+      "email": "chris@metroflexaustin.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-5985abf725c48449804b8d1c7c1397d4",
+    "name": "Hybrid Physical Therapy",
+    "address": "Hybrid Physical Therapy, 2512 Pecan St W, Pflugerville, TX 78660, United States",
+    "lat": 30.44796,
+    "lon": -97.65392,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 07:00 - 18:00",
+            "Sat: 08:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122402204",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840ca9b3-4760d5e3e915a4c83eecae7d02caa96a",
+    "name": "Crave Fitness Texas",
+    "address": "Crave Fitness Texas, 16105 Travesia Way, Austin, TX 78728-1321, United States",
+    "lat": 30.46863,
+    "lon": -97.6839,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15127459645",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-f9c6a8cfbf073418f66ce089591fbcaf",
+    "name": "Texas Fit Culture Inc.",
+    "address": "Texas Fit Culture Inc., 15812 Windermere Dr, Pflugerville, TX 78660-1796, United States",
+    "lat": 30.44748,
+    "lon": -97.64896,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15123053758",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-0a2eacd76946063668383dafd0a693f8",
+    "name": "Team Haas Judo Jiu-Jitsu",
+    "address": "Team Haas Judo Jiu-Jitsu, 17005 Joe Barbee Dr, Round Rock, TX 78664-2324, United States",
+    "lat": 30.46975,
+    "lon": -97.66554,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15129707742",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-c2748e40cf2901019d16aa97a77c5fbe",
+    "name": "Defiant Crossfit",
+    "address": "Defiant Crossfit, 16801 Radholme Ct, Round Rock, TX 78664-8643, United States",
+    "lat": 30.46751,
+    "lon": -97.66003,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 05:00 - 18:00",
+            "Tue, Thu: 05:00 - 18:30",
+            "Fri: 05:00 - 17:00",
+            "Sat: 08:00 - 09:00",
+            "Sun: 14:30 - 16:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T143000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122990263",
+      "email": "getfit@defiantcrossfit.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-e34d4031ec474464b255be7e4fc3c578",
+    "name": "Move Sport Ninja Academy",
+    "address": "Move Sport Ninja Academy, 16808 Joe Barbee Dr, Round Rock, TX 78664-2303, United States",
+    "lat": 30.47001,
+    "lon": -97.66411,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Indoor Sports",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0192",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 16:00 - 19:30",
+            "Sat: 08:30 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT09H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123586100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-5aff7c10ed4848098a3400d6724eb50a",
+    "name": "The Camp Transformation Center - Round Rock TX",
+    "address": "The Camp Transformation Center - Round Rock TX, 16708 Picadilly Ct, Round Rock, TX 78664-8544, United States",
+    "lat": 30.46654,
+    "lon": -97.65803,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Healthcare and Healthcare Support Services"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0272"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 10:00, 17:00 - 20:00",
+            "Fri: 05:00 - 10:00, 17:00 - 19:00",
+            "Sat: 07:00 - 09:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126098910",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-e844fc43d1410ef7b060afdbbbe03538",
+    "name": "Hotworx",
+    "address": "Hotworx, 208 E Wells Branch Pkwy, Pflugerville, TX 78660-3727, United States",
+    "lat": 30.43071,
+    "lon": -97.65141,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 11:00 - 20:00",
+            "Fri: 09:00 - 18:00",
+            "Sat: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125937279",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8405510a-464ad2959a69243e093ec692fd750049",
+    "name": "Corespeed Gym",
+    "address": "Corespeed Gym, 1201 S Heatherwilde Blvd, Pflugerville, TX 78660-5331, United States",
+    "lat": 30.43523,
+    "lon": -97.64757,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15126306716",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t4-4f0fa8b25f63ec1cc91ad28d53985821",
+    "name": "Yokai Strength",
+    "address": "Yokai Strength, 1019 S Heatherwilde Blvd, Pflugerville, TX 78660-1939, United States",
+    "lat": 30.43635,
+    "lon": -97.64667,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 07:00 - 19:00",
+            "Fri: 07:00 - 18:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+17376000874",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t0-6a32d466e65a46ee9389b55f3ac520e0",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 12611 N Mopac Expy, Austin, TX 78727-4200, United States",
+    "lat": 30.42194,
+    "lon": -97.70054,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129932924",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-e204a7d6b4f940deabd57830fb1756d4",
+    "name": "Fitness Connection",
+    "address": "Fitness Connection, 12901 N Interstate 35, Austin, TX 78753, United States",
+    "lat": 30.41517,
+    "lon": -97.66986,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 20:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122515400",
+      "email": "bbb@fitnessconnection.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-8e9025f3db880f85abff0340e5b960e7",
+    "name": "The Little Gym",
+    "address": "The Little Gym, 3203 N IH-35 Svc Rd NB, Round Rock, TX 78664, United States",
+    "lat": 30.47594,
+    "lon": -97.67056,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "The Little Gym"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Wed: 09:00 - 19:00",
+            "Fri: 09:00 - 17:00",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123095545",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-f0f02be4388439cf28031559bba23e2a",
+    "name": "Regymen Fitness - Round Rock",
+    "address": "Regymen Fitness - Round Rock, 3021 N IH-35 Svc Rd NB, Round Rock, TX 78664-8300, United States",
+    "lat": 30.47925,
+    "lon": -97.66939,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:30 - 19:30",
+            "Sat, Sun: 07:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T043000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122341941",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-9baa05a949514e4dae43f16e989fe8b1",
+    "name": "Burn Boot Camp",
+    "address": "Burn Boot Camp, 2711 La Frontera Blvd, Round Rock, TX 78681-8005, United States",
+    "lat": 30.48025,
+    "lon": -97.68473,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 04:30 - 11:30, 16:00 - 19:30",
+            "Tue, Thu: 04:30 - 11:00, 16:00 - 19:30",
+            "Fri: 04:30 - 11:30, 16:00 - 18:30",
+            "Sat: 08:00 - 10:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T043000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T043000",
+              "duration": "PT06H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543001328",
+      "email": "roundrocktx@burnbootcamp.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-cf4d52b114a343e69a84d8896b430938",
+    "name": "Crunch Fitness",
+    "address": "Crunch Fitness, 2800 S Interstate 35, Round Rock, TX 78681, United States",
+    "lat": 30.48135,
+    "lon": -97.67771,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129459455",
+      "email": "manager@crunchroundrock.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-c1ff8fac480b45f0a094925e7b331eb0",
+    "name": "Club Pilates",
+    "address": "Club Pilates, 2800 S Interstate 35, Round Rock, TX 78681, United States",
+    "lat": 30.48135,
+    "lon": -97.67771,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Club Pilates"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 06:00 - 20:00",
+            "Fri: 06:00 - 19:00",
+            "Sat: 08:00 - 14:00",
+            "Sun: 09:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129194144",
+      "email": "roundrock@clubpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-8cf9af3e23cd4c74afdf396f97766560",
+    "name": "Stretchlab",
+    "address": "Stretchlab, 2800 S Interstate 35, Round Rock, TX 78681-7852, United States",
+    "lat": 30.48274,
+    "lon": -97.67699,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 07:00 - 20:00",
+            "Fri: 07:00 - 18:00",
+            "Sat: 08:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15127176696",
+      "email": "roundrock@stretchlab.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-597546296078fe0ce3f733489a4d335f",
+    "name": "Black Swan Yoga - Round Rock",
+    "address": "Black Swan Yoga - Round Rock, 2800 S Interstate 35, Round Rock, TX 78681-7852, United States",
+    "lat": 30.48274,
+    "lon": -97.67699,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 06:00 - 21:30",
+            "Fri: 06:00 - 18:30",
+            "Sat: 09:00 - 22:00",
+            "Sun: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT12H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-ed9478932eec49e08d32637d0ee48fb2",
+    "name": "F45 Training Round Rock Central",
+    "address": "F45 Training Round Rock Central, 3200 Greenlawn Blvd, Austin, TX 78728, United States",
+    "lat": 30.48052,
+    "lon": -97.66162,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "F45 Training"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 06:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126770774",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840aabd1-7edf53e0d8f30ed5f54199247d432b4a",
+    "name": "Elements Massage",
+    "address": "Elements Massage, 603 Louis Henna Blvd, Round Rock, TX 78664, United States",
+    "lat": 30.48108,
+    "lon": -97.65896,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Elements Massage"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sat: 09:00 - 21:00",
+            "Sun: 10:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122983377",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840aabd1-6428ae1871070ad4ecc046d5419a45bb",
+    "name": "Bat City Crossfit",
+    "address": "Bat City Crossfit, 12400 Amherst Dr, Austin, TX 78727, United States",
+    "lat": 30.42121,
+    "lon": -97.7168,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed, Fri: 05:30 - 20:30",
+            "Tue, Thu: 06:00 - 20:30",
+            "Sat: 09:00 - 11:00",
+            "Sun: 10:00 - 15:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15128147087",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6sb-d55b87ea11873eec4b328d67d605426b",
+    "name": "Award Winning Fitness",
+    "address": "Award Winning Fitness, 1921 Cedar Bend Dr, Austin, TX 78758-0084, United States",
+    "lat": 30.40803,
+    "lon": -97.6983,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:00 - 20:00",
+            "Sat: 06:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125170788",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6sb-32e75963f16944d095b19bd4c813bb07",
+    "name": "Big Tex Gym",
+    "address": "Big Tex Gym, 1921 Cedar Bend Dr, Austin, TX 78758-0084, United States",
+    "lat": 30.40803,
+    "lon": -97.6983,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Indoor Sports"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0192"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12107934033",
+      "email": "bigtexdisciples@bigtexdrive.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6s0-5ec897e884ef421c9bb19899cd4006e5",
+    "name": "Kushnir Fitness",
+    "address": "Kushnir Fitness, 1921 Cedar Bend Dr, Austin, TX 78758-0084, United States",
+    "lat": 30.40803,
+    "lon": -97.6983,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14436048362",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-ca93043b6750c4a5d47c440e068cf913",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 2400 S Interstate 35, Round Rock, TX 78681, United States",
+    "lat": 30.48666,
+    "lon": -97.67924,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon: 05:00 - 24:00",
+            "Tue-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT19H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122380002",
+      "email": "contact.hesters@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mr-c6bfb1e13f142811940817f4c1c1d71c",
+    "name": "Crossfit",
+    "address": "Crossfit, 15501 Ranch Road 620 N, Austin, TX 78717-5206, United States",
+    "lat": 30.48299,
+    "lon": -97.73614,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Consumer Services"
+      ],
+      "category_ids": [
+        "700-7400-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:30 - 06:30",
+            "Sat, Sun: 00:00 - 24:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18505548429",
+      "email": "gotcher11@sbcglobal.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-7623304b21920bedfc1e1c3fbb2844b4",
+    "name": "Crossfit",
+    "address": "Crossfit, 300 Tradesmens Park Dr, Hutto, TX 78634-4063, United States",
+    "lat": 30.53725,
+    "lon": -97.59202,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Consumer Services"
+      ],
+      "category_ids": [
+        "700-7400-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Wed: 15:30 - 20:30",
+            "Thu: 17:00 - 20:30",
+            "Fri: 15:30 - 18:00",
+            "Sat: 09:00 - 10:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T153000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T153000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15127438841",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6s8-4b30ccf76b0ac86fd222f76b66880da8",
+    "name": "Crossfit",
+    "address": "Crossfit, 8120 Research Blvd, Austin, TX 78758-8400, United States",
+    "lat": 30.35358,
+    "lon": -97.71546,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 06:00 - 19:30",
+            "Tue, Thu: 05:30 - 19:30",
+            "Fri: 06:00 - 19:00",
+            "Sat: 09:00 - 12:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129144787",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t7-0527be08746d454ebfe9b047cd874109",
+    "name": "Crossfit Texas",
+    "address": "Crossfit Texas, 4674 Priem Ln, Pflugerville, TX 78660-7523, United States",
+    "lat": 30.4943,
+    "lon": -97.58855,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122516402",
+      "email": "becca@crossfittx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6s8-a783d6e19895643f88f5e49912ea400a",
+    "name": "Crossfit City Limits",
+    "address": "Crossfit City Limits, 208 Powell Ln W, Austin, TX 78753, United States",
+    "lat": 30.34889,
+    "lon": -97.7045,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 06:00 - 07:00, 17:00 - 20:00",
+            "Fri: 06:00 - 07:00, 17:00 - 19:00",
+            "Sat, Sun: 09:00 - 13:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122969562",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-1cde7684830305b802c5e049fd5e698d",
+    "name": "Crossfit City Limits",
+    "address": "Crossfit City Limits, 6613 N Lamar Blvd, Austin, TX 78752-3501, United States",
+    "lat": 30.33439,
+    "lon": -97.72067,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 20:00",
+            "Fri: 05:30 - 18:30",
+            "Sat: 09:00 - 12:00",
+            "Sun: 10:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122969562",
+      "email": "crossfitcitylimits@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-4dba09cb32220a4183660c533d222a64",
+    "name": "Streamline Crossfit",
+    "address": "Streamline Crossfit, 600 S Bell Blvd, Cedar Park, TX 78613-3801, United States",
+    "lat": 30.50393,
+    "lon": -97.81854,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Sports Activities",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0197",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 19:30",
+            "Sat: 08:00 - 11:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon, Wed, Fri: 05:00 - 19:30",
+            "Tue, Thu: 05:00 - 18:30",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125673767",
+      "email": "streamlinecf@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-68442de5cae3093e205e9e1ba30d66f2",
+    "name": "Crossfit Texas",
+    "address": "Crossfit Texas, 641 W Front St, Hutto, TX 78634-4011, United States",
+    "lat": 30.53967,
+    "lon": -97.55411,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed, Fri: 05:30 - 06:30, 07:30 - 08:30",
+            "Tue: 05:30 - 06:30, 16:30 - 17:30",
+            "Thu: 05:30 - 07:30, 16:30 - 20:00",
+            "Sat: 09:00 - 10:00",
+            "Sun: 15:30 - 16:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,FR"
+            },
+            {
+              "start": "T073000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T153000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122121422",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6s0-cb59c9e9df694640b134c3f733a03f69",
+    "name": "Crossfit 2024",
+    "address": "Crossfit 2024, 2015 E Riverside Dr, Austin, TX 78741-1324, United States",
+    "lat": 30.23965,
+    "lon": -97.72787,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon, Wed, Fri: 06:00 - 19:30",
+            "Tue, Thu: 06:00 - 18:30",
+            "Sat: 09:30 - 12:00",
+            "Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT12H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T093000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 06:30 - 07:30, 12:00 - 13:00, 17:30 - 19:30",
+            "Tue, Thu: 05:30 - 07:30, 12:00 - 13:00, 17:30 - 19:30",
+            "Fri: 05:30 - 07:30, 12:00 - 13:00, 16:30 - 18:00",
+            "Sat: 09:00 - 10:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T063000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T173000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH,FR"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122651587",
+      "email": "alexgrodriguez4@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-5870e93e464706407097174ab356c916",
+    "name": "Woodward Crossfit",
+    "address": "Woodward Crossfit, 9308 Anderson Mill Rd, Austin, TX 78729-4401, United States",
+    "lat": 30.45129,
+    "lon": -97.78411,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 13:00, 17:00 - 21:00",
+            "Fri: 05:00 - 13:00, 17:00 - 19:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125378998",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kz-83e212cde244af96fe2455f3ad5d8135",
+    "name": "24 Hour Fitness",
+    "address": "24 Hour Fitness, 10616 Research Blvd, Austin, TX 78759-5709, United States",
+    "lat": 30.39733,
+    "lon": -97.74789,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "24 hour fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "24 Hour Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat, Sun: 06:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15127949151",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t3-d839589d1f6a4d50861fe5d2ade33c5c",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2650 Gattis School Rd, Round Rock, TX 78664-2019, United States",
+    "lat": 30.49694,
+    "lon": -97.6467,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129194104",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mr-c29340aed79b48e595e7f7752addabaa",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 8516 Anderson Mill Rd, Austin, TX 78729-4703, United States",
+    "lat": 30.4565,
+    "lon": -97.76757,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122589900",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6s8-c69080190ee247f78156b306e09499c4",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2525 W Anderson Ln, Austin, TX 78757-1009, United States",
+    "lat": 30.35611,
+    "lon": -97.73358,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123719211",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-aa59dd5d851906d2a5837358e17ff73d",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 12101 W Parmer Ln, Cedar Park, TX 78613-7336, United States",
+    "lat": 30.52144,
+    "lon": -97.77463,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15124369645",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-42005494b93e0b6a4d7b28c6dc0c52bb",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2301 S Lakeline Blvd, Cedar Park, TX 78613, United States",
+    "lat": 30.47777,
+    "lon": -97.81877,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122917342",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6ky-05a2d7fcb07c43ac9b46e262353d447f",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 7300 Ranch Road 2222, Austin, TX 78730-3202, United States",
+    "lat": 30.37202,
+    "lon": -97.80215,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123724000",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6tc-ec0996935e44bc25e7065a31d573b708",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 5290 N A W Grimes Blvd, Round Rock, TX 78665-2728, United States",
+    "lat": 30.57647,
+    "lon": -97.65186,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15126861911",
+      "email": "roundrocktx@anytimefitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kr-2b5e8b8970cf43c98eb11acdb908aff6",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 3407 Guadalupe St, Austin, TX 78705-1321, United States",
+    "lat": 30.30057,
+    "lon": -97.73923,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125380404",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kv-a1c6dd97b8e17660c468c8d01ab26e2f",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 6911 Ranch Road 620 N, Austin, TX 78730, United States",
+    "lat": 30.40237,
+    "lon": -97.85385,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129922524",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mt-ef815326ec39411a8873dfe0a9a5c029",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2800 S Bagdad Rd, Leander, TX 78641-2828, United States",
+    "lat": 30.54057,
+    "lon": -97.8489,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122609797",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-afdf527976d20d2a6737aa888dfd6cad",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 105 Wildwood Dr, Georgetown, TX 78633-1343, United States",
+    "lat": 30.68374,
+    "lon": -97.72167,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15128639990",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6m6-ab8c7e93c66e302f3be56d35789447c4",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 20900 FM-1431, Lago Vista, TX 78645, United States",
+    "lat": 30.4791,
+    "lon": -97.97527,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129800510",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6tz-b5de7cae75d64418a76471af1b2d6a27",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, Taylor, TX 76574, United States",
+    "lat": 30.58397,
+    "lon": -97.41256,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123094194",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-c116d1df81bd078400e1e5cde9d2a802",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, Elgin, TX 78621, United States",
+    "lat": 30.34741,
+    "lon": -97.38491,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122852226",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-3dc2b9fb43e308e90e079167ba3614ac",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 200 W Palm Valley Blvd, Round Rock, TX 78664-4233, United States",
+    "lat": 30.51873,
+    "lon": -97.68488,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123738808",
+      "email": "info@planetfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mq-feb3ef05b35fce5f481bcb2aca8872b9",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 13729 N Highway 183, Austin, TX 78729, United States",
+    "lat": 30.46094,
+    "lon": -97.79216,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15125002472",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-09aa2f4da4f40531ba2ac828ccf6cfcd",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1100 W Anderson Ln, Austin, TX 78757, United States",
+    "lat": 30.34997,
+    "lon": -97.71611,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122060074",
+      "email": "info@planetfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mw-99687333ff9aee51b7145e37fb2b67a4",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 13530 Ronald W Reagan Blvd, Cedar Park, TX 78613-2671, United States",
+    "lat": 30.53698,
+    "lon": -97.78315,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122773360",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mv-83beed3aae084caeb4130138d32d007c",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1245 S Highway 183, Leander, TX 78641-1415, United States",
+    "lat": 30.56177,
+    "lon": -97.84818,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15128935088",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840c4dbf-782e56412d4cb71f3abcaf09a61d63ce",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1103 Rivery Blvd, Georgetown, TX 78628, United States",
+    "lat": 30.64389,
+    "lon": -97.68748,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123841116",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-61c2da2342480402fbee10bbb5d63842",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1819 S Pleasant Valley Rd, Austin, TX 78741-3106, United States",
+    "lat": 30.23436,
+    "lon": -97.72062,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122437798",
+      "email": "jeremy.warren@planetfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-0177efadb78f0b251fe06e461b891f98",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 6800 W Gate Blvd, Austin, TX 78745, United States",
+    "lat": 30.20811,
+    "lon": -97.81504,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129163636",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v67z-34c33e588cfa4f30832927c7752852c7",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 6425 S Interstate 35, Austin, TX 78744-3412, United States",
+    "lat": 30.19011,
+    "lon": -97.76816,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122379005",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mn-c61bd7632eb84167a924e96aade7888c",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 13435 N Highway 183, Austin, TX 78729, United States",
+    "lat": 30.44701,
+    "lon": -97.7887,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13342717575",
+      "email": "contact.aarbor@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6te-6c76086d6d2d42d88cbe63ca781e972e",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, Pflugerville, TX 78660, United States",
+    "lat": 30.49819,
+    "lon": -97.57911,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122226113",
+      "email": "contact.pflugervillegym@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6tc-d71ab59d22a6486f98721c0c496176ca",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 4201 Sunrise Rd, Round Rock, TX 78665-1107, United States",
+    "lat": 30.56017,
+    "lon": -97.67837,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125356423",
+      "email": "contact.northroundrock@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-b78c8f523be10b54d1946750aae97d4b",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 6001 Middle Fiskville Rd, Austin, TX 78752, United States",
+    "lat": 30.3228,
+    "lon": -97.70995,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12142965827",
+      "email": "contact.highlands@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-2fa52b2458de0b15c98a0161d05c0d78",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 1314 Cypress Creek Rd, Cedar Park, TX 78613-3858, United States",
+    "lat": 30.48379,
+    "lon": -97.82941,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15124288676",
+      "email": "contact.cypresscreek@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kp-3f198d189fce42e6bffb1b73fca3b9ae",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 115 E 6th St, Austin, TX 78701-3603, United States",
+    "lat": 30.26768,
+    "lon": -97.74212,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15124790044",
+      "email": "contact.austindowntown@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-793ec44b8ea3050ad4b3380846fa8dee",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 701 S Capital of Texas Hwy, West Lake Hills, TX 78746, United States",
+    "lat": 30.29214,
+    "lon": -97.82798,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122153005",
+      "email": "Contact.Westlake@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v67y-c3c5ac941f8044a0962f3bde292f4573",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 1701 W Ben White Blvd, Austin, TX 78704-7646, United States",
+    "lat": 30.22688,
+    "lon": -97.78461,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123261199",
+      "email": "Contact.AustinSoutheast@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-40d9a418714d03aadb0a94ddeec85b8b",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 5700 Menchaca Rd, Austin, TX 78745-3620, United States",
+    "lat": 30.21536,
+    "lon": -97.79999,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15124452348",
+      "email": "info@southaustingym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6k7-09475f3a63474e51a4f700ed4ae4b3e1",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 12480 FM 2244 Rd, Austin, TX 78738-5313, United States",
+    "lat": 30.30774,
+    "lon": -97.93587,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122630700",
+      "email": "contact.austinbeecaves@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-228bf71983a60df1587e78ec51cec134",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 4404 W William Cannon Dr, Austin, TX 78749-1401, United States",
+    "lat": 30.2238,
+    "lon": -97.84009,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Fri: 05:00 - 24:00",
+            "Tue-Thu: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT19H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,FR"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125830800",
+      "email": "Contact.AustinSouth@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v67z-cc25127761a64205a38d8ac740be96ad",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 801 E William Cannon Dr, Austin, TX 78745-5737, United States",
+    "lat": 30.19107,
+    "lon": -97.77379,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123831434",
+      "email": "contact.austinsoutheast@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t2-7ee3f8bb612a40798ffe5113b445811b",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 16600 RM-620, Round Rock, TX 78681, United States",
+    "lat": 30.49795,
+    "lon": -97.72378,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t9-f6e455f551c34ab88b9a0d382f06641c",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 1000 N A W Grimes Blvd, Round Rock, TX 78665-2801, United States",
+    "lat": 30.52056,
+    "lon": -97.65642,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-ff283318075c0e7d623bf9c26bab9401",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 2020 W Anderson Ln, Austin, TX 78757-1220, United States",
+    "lat": 30.3553,
+    "lon": -97.72752,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mt-9bb0b603faf44fb78d9c7aaeca23adb6",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 825 W Whitestone Blvd, Cedar Park, TX 78613-7081, United States",
+    "lat": 30.51941,
+    "lon": -97.83882,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kn-02e5729997be4ec2b01281f08dba2c13",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 4001 S Lamar Blvd, Austin, TX 78704-7910, United States",
+    "lat": 30.23521,
+    "lon": -97.79138,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 20:00",
+            "Sun: 08:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v67v-ad3d84cc8caa415e604572ddff1094d7",
+    "name": "LA Fitness",
+    "address": "LA Fitness, 4625 William Cannon Dr W, Austin, TX 78749-2318, United States",
+    "lat": 30.22364,
+    "lon": -97.84375,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "la fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "LA Fitness"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-19cb8c91f6d30f9fe40c2f57c01eaaa4",
+    "name": "YMCA",
+    "address": "YMCA, 5807 McNeil Dr, Austin, TX 78729, United States",
+    "lat": 30.44615,
+    "lon": -97.73347,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 22:00",
+            "Sat: 07:00 - 19:00",
+            "Sun: 12:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 06:00 - 20:00",
+            "Fri: 06:00 - 18:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123359622",
+      "email": "fulfillment@ymca.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t9-5601d08ee32e60495a5a6868244d36a7",
+    "name": "YMCA",
+    "address": "YMCA, 107 E Old Bowman Rd, Round Rock, TX 78664, United States",
+    "lat": 30.52343,
+    "lon": -97.68457,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services"
+      ],
+      "category_ids": [
+        "700-7400-0147"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15122469622",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kz-78c358ea94c8c01d301fd36101898b57",
+    "name": "YMCA",
+    "address": "YMCA, 10312 Jollyville Rd, Austin, TX 78759-5625, United States",
+    "lat": 30.39871,
+    "lon": -97.75185,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15126155563",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t9-1ee2e5b25ec941c49a1be686f9b77794",
+    "name": "YMCA",
+    "address": "YMCA, 1812 N Mays St, Round Rock, TX 78664-2126, United States",
+    "lat": 30.52613,
+    "lon": -97.68762,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 21:30",
+            "Sat: 08:00 - 19:00",
+            "Sun: 13:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 07:00 - 17:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122441232",
+      "email": "fulfillment@ymca.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6sb-8c7e4c8670744089ad11011c76d90b7b",
+    "name": "YMCA",
+    "address": "YMCA, 1000 W Rundberg Ln, Austin, TX 78758-6741, United States",
+    "lat": 30.36475,
+    "lon": -97.69985,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Tue-Thu, Sun: 05:30 - 21:00",
+            "Fri: 05:30 - 20:00",
+            "Sat: 08:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH,SU"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129739622",
+      "email": "phillip.lybrand@austinymca.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6mq-1ee23c64d4d1bb162f2d4207eac32bfa",
+    "name": "YMCA",
+    "address": "YMCA, S Twin Lakes Park Dr, Cedar Park, TX 78613, United States",
+    "lat": 30.49112,
+    "lon": -97.80755,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services"
+      ],
+      "category_ids": [
+        "700-7400-0147"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122580817",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8406ddc3-262b1e0d8a1bed215940ec162d2bde91",
+    "name": "YMCA",
+    "address": "YMCA, 204 E Little Elm Trl, Cedar Park, TX 78613-3825, United States",
+    "lat": 30.49364,
+    "lon": -97.80979,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 22:00",
+            "Sat: 07:00 - 18:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126157421",
+      "email": "cfisher@ymcawilliamsonco.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6tg-3811f8b9904bbdd5715817f104aff2e7",
+    "name": "YMCA",
+    "address": "YMCA, 200 Alliance Blvd, Hutto, TX 78634-3460, United States",
+    "lat": 30.54334,
+    "lon": -97.56597,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 07:00 - 17:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15128462360",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6s3-3ea9c36c4bc14f778af537346c86a445",
+    "name": "YMCA",
+    "address": "YMCA, 5315 US-183, Austin, TX 78723, United States",
+    "lat": 30.29128,
+    "lon": -97.66263,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 21:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 06:00 - 20:00",
+            "Fri: 06:00 - 18:00",
+            "Sat: 09:00 - 18:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15129339622",
+      "email": "cinnamon.henley@austinymca.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-b4e684a3add609d83e9a024cdcc9adf7",
+    "name": "YMCA",
+    "address": "YMCA, 3208 Red River St, Austin, TX 78705-2613, United States",
+    "lat": 30.2919,
+    "lon": -97.72707,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122369622",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-c47c58cea45c07e9f007394efaa42ec3",
+    "name": "YMCA",
+    "address": "YMCA, Robert T Martinez Jr St, Austin, TX 78702, United States",
+    "lat": 30.25993,
+    "lon": -97.71891,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 22:00",
+            "Fri: 05:30 - 21:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15122369622",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kp-f481c80e95c0a718151c8bb9c4fa117c",
+    "name": "YMCA",
+    "address": "YMCA, 1100 Cesar Chavez St W, Austin, TX 78703-4603, United States",
+    "lat": 30.26897,
+    "lon": -97.75699,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 21:00",
+            "Fri: 05:30 - 19:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125429622",
+      "email": "jhickey@austinymca.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6s0-e09af090c12fd52c3debf8f73ea1ee5a",
+    "name": "YMCA",
+    "address": "YMCA, 55 N Interstate 35, Austin, TX 78702-5200, United States",
+    "lat": 30.2562,
+    "lon": -97.7361,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            },
+            {
+              "id": "700-7400-0147"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15123229622",
+      "email": "fulfillment@ymca.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6kj-d02dc4db2baa41108ab4fd5c79dc38b3",
+    "name": "YMCA",
+    "address": "YMCA, 6219 Oakclaire Dr, Austin, TX 78735-8613, United States",
+    "lat": 30.23633,
+    "lon": -97.8537,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 22:00",
+            "Sat: 08:00 - 19:00",
+            "Sun: 13:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:30 - 21:00",
+            "Fri: 05:30 - 19:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 13:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15128919622",
+      "email": "phillip.lybrand@austinymca.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v6t1-05b2fd1315a2c877090e16c9debe8703",
+    "name": "Work Out Room",
+    "address": "Work Out Room, 2700 Pecan St W, Pflugerville, TX 78660, United States",
+    "lat": 30.45071,
+    "lon": -97.65685,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "workout",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15126528857",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

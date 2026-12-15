@@ -1,0 +1,815 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufkt-a00eef2b6a30d1751232514bcf39247d",
+    "name": "Old School Iron STX",
+    "address": "Old School Iron STX, 907 E Corral Ave, Kingsville, TX 78363-3977, United States",
+    "lat": 27.53033,
+    "lon": -97.85753,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 09:00 - 21:00",
+            "Fri, Sat: 10:00 - 18:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13612211251",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-fa22eadf4938071761672e5997751772",
+    "name": "Santiago Fitness Center",
+    "address": "Santiago Fitness Center, Nimitz Ave, Kingsville, TX 78363, United States",
+    "lat": 27.49737,
+    "lon": -97.82036,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Swimming Pool",
+        "Basketball"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0182",
+        "800-8600-0199"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13127849486",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8401r4ve-c1a7de23b77709671ae96fb643db360e",
+    "name": "South Texas Martial Arts",
+    "address": "South Texas Martial Arts, 317 E Kleberg Ave, Kingsville, TX 78363-4574, United States",
+    "lat": 27.51637,
+    "lon": -97.8654,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13615221380",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufkt-2496f6799a824487906a6847cc0b77c5",
+    "name": "Kingsville Boxing Club",
+    "address": "Kingsville Boxing Club, 525 S 12th St, Kingsville, TX 78363-5700, United States",
+    "lat": 27.51199,
+    "lon": -97.85938,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufkt-8b10854eab5d90956c14970070347de1",
+    "name": "Clydesman Fitness",
+    "address": "Clydesman Fitness, 301 E Kleberg Ave, Kingsville, TX 78363-4574, United States",
+    "lat": 27.51636,
+    "lon": -97.8659,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Wed: 05:00 - 08:00",
+            "Thu: 05:00 - 11:00",
+            "Fri: 07:00 - 11:00",
+            "Sat: 09:00 - 11:30",
+            "Sun: 00:00 - 24:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13617207961",
+      "email": "businessdirectory9576.webfl@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840e9d0d-f7e1467855b7cee0b4dcb0eeedfbd0ab",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 805 S 14th St, Kingsville, TX 78363-6400, United States",
+    "lat": 27.50947,
+    "lon": -97.85652,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615953119",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-243b8601c6660c9f2e8564e0538a0c27",
+    "name": "Crossfit Kingsville",
+    "address": "Crossfit Kingsville, 230 E King Ave, Kingsville, TX 78363, United States",
+    "lat": 27.51598,
+    "lon": -97.86652,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18332359379",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufks-593953c1e1964c8f810f1038313c2129",
+    "name": "Pure Platinum Gym",
+    "address": "Pure Platinum Gym, 316 S 6th St, Kingsville, TX 78363-5517, United States",
+    "lat": 27.51387,
+    "lon": -97.86723,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 19:30 - 20:30",
+            "Fri: 08:00 - 09:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T193000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615955811",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-bd9f80f36eb5071035a108f860e98bb3",
+    "name": "Solid Fitness",
+    "address": "Solid Fitness, 830 E Caesar Ave, Kingsville, TX 78363-6363, United States",
+    "lat": 27.50705,
+    "lon": -97.85772,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615922348",
+      "email": "angela_ruhnke@msn.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufkm-676110cfae024b609cdcc8c07e75ec29",
+    "name": "Cage Fitness",
+    "address": "Cage Fitness, 1724 S Brahma Blvd, Kingsville, TX 78363-6747, United States",
+    "lat": 27.50069,
+    "lon": -97.85581,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13612194886",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufkm-439d567ed9484adba065297dd540bdd8",
+    "name": "Performance Factor Fitness",
+    "address": "Performance Factor Fitness, 1724 S Brahma Blvd, Kingsville, TX 78363-6747, United States",
+    "lat": 27.50069,
+    "lon": -97.85581,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed, Fri: 06:00 - 20:00",
+            "Tue: 08:00 - 19:00",
+            "Thu: 08:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13612194886",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufks-a222af4931dc4ad6ba6d944e22fbaf93",
+    "name": "1 Stop Muscle Shop",
+    "address": "1 Stop Muscle Shop, 819 W King Ave, Kingsville, TX 78363, United States",
+    "lat": 27.51533,
+    "lon": -97.87807,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sat: 10:00 - 22:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13613554620",
+      "email": "1stopmuscleshop@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-c056bf0bf07c02b8dd60f8a739f70337",
+    "name": "Sixth Street Crossfit",
+    "address": "Sixth Street Crossfit, 1117 S 6th St, Kingsville, TX 78363-6247, United States",
+    "lat": 27.50564,
+    "lon": -97.86779,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed, Fri: 08:30 - 13:00, 17:00 - 20:00",
+            "Tue, Thu: 08:30 - 13:00, 16:00 - 20:00",
+            "Sat: 09:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13614552443",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-fd4a1288d5510eeba5d3c897aba2a093",
+    "name": "Fit24 Gym Kingsville",
+    "address": "Fit24 Gym Kingsville, 2001 Brahma Blvd, Kingsville, TX 78363, United States",
+    "lat": 27.498,
+    "lon": -97.85673,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13612211401",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufw1-e657fb704568804ce9c5d26fdd5411ec",
+    "name": "Blitzkrieg",
+    "address": "Blitzkrieg, 201 N 5th St, Robstown, TX 78380-3318, United States",
+    "lat": 27.79067,
+    "lon": -97.66351,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Wed: 15:00 - 21:00",
+            "Thu, Fri: 15:00 - 22:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T150000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T150000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13612159523",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufmc-fff45d3ec3487792cbbe30e39f9c0d06",
+    "name": "Danmark Athletic Club",
+    "address": "Danmark Athletic Club, 271 County Road 341, Alice, TX 78332-6973, United States",
+    "lat": 27.76477,
+    "lon": -98.03499,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 05:00 - 18:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13616641101",
+      "email": "danmarkone@aol.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufmb-d280b9995fb64ff497f091c379e77f0d",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 2521 E Main St, Alice, TX 78332-4164, United States",
+    "lat": 27.76702,
+    "lon": -98.04288,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13617565500",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufmb-46a816cae4494aa79feb52ee1ec15758",
+    "name": "True Elite Fitness & Well",
+    "address": "True Elite Fitness & Well, 1501 E Main St, Alice, TX 78332-4043, United States",
+    "lat": 27.75662,
+    "lon": -98.05742,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 05:30 - 22:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13616680029",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ufmb-6459dc7214363c0964d5fc33fcc51de6",
+    "name": "Iron Kingdom",
+    "address": "Iron Kingdom, 1154 E 2nd St, Alice, TX 78332-5016, United States",
+    "lat": 27.7532,
+    "lon": -98.06252,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13613964412",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

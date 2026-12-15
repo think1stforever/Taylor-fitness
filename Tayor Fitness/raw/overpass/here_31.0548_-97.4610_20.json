@@ -1,0 +1,2919 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-f244fb8ed4360184e39d29956c8030ed",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 525 N Main St, Belton, TX 76513-3025, United States",
+    "lat": 31.06093,
+    "lon": -97.46077,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:00 - 22:00",
+            "Sat, Sun: 06:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12548319800",
+      "email": "mfrick@unitedpf.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-7590620387f70721e8c47359330b0698",
+    "name": "Powerhouse Cheer & Fitness",
+    "address": "Powerhouse Cheer & Fitness, 907 E 13th St, Belton, TX 76513, United States",
+    "lat": 31.06544,
+    "lon": -97.44739,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Performing Arts Center",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "200-2200-0020",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 19:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT10H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "200-2200-0020"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:30 - 21:00",
+            "Sat: 10:30 - 20:30",
+            "Sun: 13:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T093000",
+              "duration": "PT11H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T103000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12549399900",
+      "email": "powerhousecheer@live.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8y-1c2659624d5744e98c14a35bd0a1c3cf",
+    "name": "Vaughn Weightlifting",
+    "address": "Vaughn Weightlifting, 502 Sparta Rd, Belton, TX 76513-1400, United States",
+    "lat": 31.08336,
+    "lon": -97.46801,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12542947753",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-f8b9a29abff800339c27a4d0b8c8302c",
+    "name": "Crossfit Centex",
+    "address": "Crossfit Centex, 502 Sparta Rd, Belton, TX 76513-1400, United States",
+    "lat": 31.08336,
+    "lon": -97.46801,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon: 07:30 - 18:30",
+            "Tue: 07:30 - 17:00",
+            "Wed, Thu: 07:30 - 17:30",
+            "Fri: 07:30 - 15:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T073000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T073000",
+              "duration": "PT09H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU"
+            },
+            {
+              "start": "T073000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE,TH"
+            },
+            {
+              "start": "T073000",
+              "duration": "PT07H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544930738",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-8ebc6a227df50c83a2265bb99860552b",
+    "name": "Just Fitness 24/7",
+    "address": "Just Fitness 24/7, 511 Lake Rd, Belton, TX 76513-1401, United States",
+    "lat": 31.08641,
+    "lon": -97.46727,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Tue, Thu: 10:00 - 16:00",
+            "Wed, Fri: 11:00 - 15:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12549393323",
+      "email": "pmoore33@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8t-136a83651505ccb4283190b3626f2857",
+    "name": "Crossfit Sprag",
+    "address": "Crossfit Sprag, 1272 S Wheat Rd, Belton, TX 76513-7836, United States",
+    "lat": 31.05397,
+    "lon": -97.49974,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 11:30, 16:30 - 19:30",
+            "Fri: 16:30 - 18:30",
+            "Sat: 09:00 - 10:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT06H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546138530",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8z-7374b2287057e7a1e9e25d955906e54a",
+    "name": "Empower in Home Fitness",
+    "address": "Empower in Home Fitness, Arrowhead Dr, Temple, TX 76502, United States",
+    "lat": 31.08371,
+    "lon": -97.40305,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Specialty Trade Contractors"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0277"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 16:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT10H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037366778",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8z-d3a8e9ed93886da46a6d189829044dd2",
+    "name": "Crunch Fitness",
+    "address": "Crunch Fitness, 4501 S General Bruce Dr, Temple, TX 76502-1466, United States",
+    "lat": 31.08684,
+    "lon": -97.39653,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546778700",
+      "email": "manager@crunchtemple.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd9n-fe99131d219e46b3b3ef864ef7f44d66",
+    "name": "Refine Personal Training & Fitness",
+    "address": "Refine Personal Training & Fitness, 9105 Adams Ln, Temple, TX 76502-5863, United States",
+    "lat": 31.12091,
+    "lon": -97.43997,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12544935940",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd9p-eabf715a96639d8ce1ab9117af494a4f",
+    "name": "Truecore Fitness",
+    "address": "Truecore Fitness, 10148 W Adams Ave, Temple, TX 76502-5862, United States",
+    "lat": 31.12359,
+    "lon": -97.45063,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:30 - 12:00, 17:00 - 20:00",
+            "Sat: 08:00 - 12:00",
+            "Sun: 10:00 - 12:00, 15:00 - 17:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT06H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            },
+            {
+              "start": "T150000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543142300",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd9p-d839748d5e1c4a6dbbc2d3230ca1dcd5",
+    "name": "9round",
+    "address": "9round, 7425 W Adams Ave, Temple, TX 76502-0088, United States",
+    "lat": 31.11842,
+    "lon": -97.4212,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 08:00 - 13:00, 16:00 - 20:00",
+            "Tue, Thu: 07:00 - 13:00, 16:00 - 20:00",
+            "Fri: 08:00 - 13:00, 16:00 - 19:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547274004",
+      "email": "wadamsavetempletx@9round.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd9p-5bdaaf43a930125d9d230ca8c5d2188b",
+    "name": "Stretchlab",
+    "address": "Stretchlab, 7075 W Adams Ave, Temple, TX 76502-6283, United States",
+    "lat": 31.11751,
+    "lon": -97.41789,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 08:00 - 20:00",
+            "Fri: 08:00 - 18:00",
+            "Sat: 08:00 - 17:00",
+            "Sun: 10:00 - 15:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12548632502",
+      "email": "temple-belton@stretchlab.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-661cfac6d1f4018594b3152ae7899b7b",
+    "name": "Truecore Fitness",
+    "address": "Truecore Fitness, 7373 Honeysuckle, Temple, TX 76502-5624, United States",
+    "lat": 31.11976,
+    "lon": -97.42036,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Tue, Thu: 05:00 - 20:00",
+            "Wed, Fri: 05:00 - 19:00",
+            "Sat: 08:00 - 23:00",
+            "Sun: 15:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T150000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12549311281",
+      "email": "hello@truecoretx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-74b4ebcf274309f199838e8124d8ef26",
+    "name": "Oppose Gravity Performance Training",
+    "address": "Oppose Gravity Performance Training, 12215 FM-2305, Belton, TX 76513, United States",
+    "lat": 31.12789,
+    "lon": -97.4732,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18324923264",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-2068fc9bf95547f7b772ed8516e008bd",
+    "name": "Grapplers Lair",
+    "address": "Grapplers Lair, 2329 S 57th St, Temple, TX 76504-6957, United States",
+    "lat": 31.08208,
+    "lon": -97.38059,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 17:30 - 21:00",
+            "Fri: 18:30 - 20:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T173000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T183000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547215650",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-337124ee960900af6ae1981a4b36ef55",
+    "name": "Titan Total Training",
+    "address": "Titan Total Training, 2329 S 57th St, Temple, TX 76504-6957, United States",
+    "lat": 31.08208,
+    "lon": -97.38059,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 04:00 - 23:00",
+            "Fri: 04:00 - 21:00",
+            "Sat: 06:00 - 19:00",
+            "Sun: 06:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT19H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T040000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544939300",
+      "email": "ike@titantotaltraining.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd9p-619d8557b48a888122ee461b8105e090",
+    "name": "Club Pilates",
+    "address": "Club Pilates, 6768 W Adams Ave, Temple, TX 76502-5687, United States",
+    "lat": 31.11743,
+    "lon": -97.41402,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Club Pilates"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 05:00 - 19:30",
+            "Tue, Thu: 05:30 - 19:30",
+            "Fri: 05:00 - 19:00",
+            "Sat: 08:00 - 14:00",
+            "Sun: 09:00 - 15:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547336773",
+      "email": "westtemple@clubpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-7020a01cd5feb3fe2920df97a590db54",
+    "name": "Hotworx - Temple, TX",
+    "address": "Hotworx - Temple, TX, 2102 SW H K Dodgen Loop, Temple, TX 76504-7010, United States",
+    "lat": 31.07658,
+    "lon": -97.3773,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 11:00 - 20:00",
+            "Fri: 09:00 - 18:00",
+            "Sat: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542178545",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd2z-763190f5785040d09ac6d9e9cb55283d",
+    "name": "Maximize Potential",
+    "address": "Maximize Potential, 37 Morgans Point Rd, Belton, TX 76513-6927, United States",
+    "lat": 31.12961,
+    "lon": -97.46819,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 07:00 - 21:00",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542127278",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-c34ee27a7259035fa23cb31399627227",
+    "name": "The Field House",
+    "address": "The Field House, 4305 S 31st St, Temple, TX 76502-3332, United States",
+    "lat": 31.0583,
+    "lon": -97.37228,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542285403",
+      "email": "anthonyinthehouse@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-13face318583084a240353ad1c533088",
+    "name": "Crossfit Haywire",
+    "address": "Crossfit Haywire, 2709 Exchange Pl, Temple, TX 76504-7036, United States",
+    "lat": 31.07625,
+    "lon": -97.37558,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:30 - 19:30",
+            "Sat: 09:00 - 10:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547603636",
+      "email": "team@crossfithaywire.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-d2c9062004cd4d63840d01994bcfd03f",
+    "name": "Orangetheory Fitness",
+    "address": "Orangetheory Fitness, 3118 S 31st St, Temple, TX 76502-1803, United States",
+    "lat": 31.07153,
+    "lon": -97.37197,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Orangetheory Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 04:30 - 20:00",
+            "Fri: 04:30 - 18:30",
+            "Sat, Sun: 07:00 - 11:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T043000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T043000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542620000",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-b3b97e0ae0430f3a00275db3c782d1ba",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 5418 W Adams Ave, Temple, TX 76502-4087, United States",
+    "lat": 31.11361,
+    "lon": -97.39978,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547803131",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-bf823a4228df4eb49acffa6cbec16233",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 3111 S 31st St, Temple, TX 76502-1900, United States",
+    "lat": 31.07018,
+    "lon": -97.36616,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:00 - 22:00",
+            "Sat, Sun: 06:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544776777",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-182e44a9499b01dc88d92bbc3bc8c2ac",
+    "name": "Validus Fitness & Training",
+    "address": "Validus Fitness & Training, 4311 W Adams Ave, Temple, TX 76504, United States",
+    "lat": 31.10842,
+    "lon": -97.38718,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Hair & Beauty",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "600-6950-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 12:00, 15:00 - 19:00",
+            "Fri: 05:00 - 12:00",
+            "Sat: 07:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T150000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542245438",
+      "email": "noel@validustraining.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8401efa2-39a9ba62d24c535a8f9f5da2d3d1ea75",
+    "name": "Junction Fitness",
+    "address": "Junction Fitness, 2509 W Avenue M, Temple, TX 76504-6568, United States",
+    "lat": 31.09142,
+    "lon": -97.37298,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12544951307",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-a5a63ac4a68f4b258170c5236b447dc9",
+    "name": "Summit Recreation Center",
+    "address": "Summit Recreation Center, 620 Fryers Creek Ln, Temple, TX 76504-7563, United States",
+    "lat": 31.07362,
+    "lon": -97.35794,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Landmark-Attraction",
+        "Recreation Center"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "300-3000-0000",
+        "550-5510-0206"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "550-5510-0206"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542985348",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-823ac0614104726c632e9f1c62dc6492",
+    "name": "City of Temple Parks and Recreation",
+    "address": "City of Temple Parks and Recreation, 620 S Fryers Creek Cir, Temple, TX 76504, United States",
+    "lat": 31.07319,
+    "lon": -97.35768,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Entertainment and Recreation",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0270",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12542985348",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd9n-230f5fff50c44aa1bebca3e231e76b1f",
+    "name": "Firefly Yoga & Movement Studio",
+    "address": "Firefly Yoga & Movement Studio, 1684 Morgans Point Rd, Belton, TX 76513, United States",
+    "lat": 31.1467,
+    "lon": -97.46081,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon: 08:00 - 09:00, 10:00 - 11:00",
+            "Tue: 09:00 - 10:00",
+            "Wed-Fri: 10:00 - 11:00",
+            "Sat: 09:00 - 10:00, 10:30 - 11:30",
+            "Sun: 18:00 - 19:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,SA"
+            },
+            {
+              "start": "T103000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T180000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542184072",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-a93d57948888472ab475cbedd78ae952",
+    "name": "Silent Action Martial Arts",
+    "address": "Silent Action Martial Arts, 2807 W Adams Ave, Temple, TX 76504-3930, United States",
+    "lat": 31.10559,
+    "lon": -97.3704,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12547606027",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-24f6c505690e84cfc4b6a54f636b24ca",
+    "name": "Chupacabra Strength & Conditioning",
+    "address": "Chupacabra Strength & Conditioning, 201 S Main St, Temple, TX 76501-7636, United States",
+    "lat": 31.09444,
+    "lon": -97.34172,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 22:00",
+            "Sat, Sun: 07:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542285771",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-28e1e9aada6209e90919ac48231095cf",
+    "name": "Beat Down Boxing Gym Fitness Center",
+    "address": "Beat Down Boxing Gym Fitness Center, 10 S Main St, Temple, TX 76501-7632, United States",
+    "lat": 31.09634,
+    "lon": -97.34161,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 20:00",
+            "Fri: 05:00 - 19:00",
+            "Sat: 09:00 - 23:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544102274",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdbb-4f4197ad6f03468cb30382f393ae6d09",
+    "name": "City of Temple Parks and Recreation",
+    "address": "City of Temple Parks and Recreation, 102 W Elm Ave, Temple, TX 76501-3254, United States",
+    "lat": 31.10192,
+    "lon": -97.34052,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12542985584",
+      "email": "templeparks@templetx.gov",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-f164ff7990df07cc3e3c251a08ca81c3",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 701 Williams Rd, Salado, TX 76571, United States",
+    "lat": 30.95796,
+    "lon": -97.53829,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12549471063",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8h-be218d96cddffdbd5d3402f3822a558d",
+    "name": "Salado Fitness & Tanning Center",
+    "address": "Salado Fitness & Tanning Center, 805 N Main St, Salado, TX 76571-5730, United States",
+    "lat": 30.95364,
+    "lon": -97.53442,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0343"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12549475814",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-dcdbbfa43a7f083a06b56afdb7cb1fd0",
+    "name": "Fitness Beyond Training",
+    "address": "Fitness Beyond Training, 560 N Main St, Salado, TX 76571-5843, United States",
+    "lat": 30.95211,
+    "lon": -97.53565,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 20:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12548319888",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8h-42bd88101dfc6f61a46925e5922b72c8",
+    "name": "Shelby's Pilates",
+    "address": "Shelby's Pilates, 560 N Main St, Salado, TX 76571, United States",
+    "lat": 30.95232,
+    "lon": -97.53618,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 07:00 - 18:00",
+            "Tue, Thu: 08:00 - 18:00",
+            "Fri: 07:00 - 13:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15127650232",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdb2-23c70c56695241d1b38257963507c51b",
+    "name": "Crossfit",
+    "address": "Crossfit, 409 N Highway 95, Little River-Academy, TX 76554-2627, United States",
+    "lat": 30.98602,
+    "lon": -97.34008,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 19:00",
+            "Sat: 09:00 - 11:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15125643410",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8h-686a1773d71f70f74031f5b3570d16f5",
+    "name": "Crossfit Salado",
+    "address": "Crossfit Salado, 465 Thomas Arnold Rd, Salado, TX 76571-5703, United States",
+    "lat": 30.94768,
+    "lon": -97.54138,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18177297327",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8h-e905525f91454a87865a2b3f1adf56ab",
+    "name": "Salado Fitness",
+    "address": "Salado Fitness, 605 Thomas Arnold Rd, Salado, TX 76571-5737, United States",
+    "lat": 30.94774,
+    "lon": -97.54266,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544625216",
+      "email": "rhonda@saladofitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8402e608-f50f31b7d8cd3e6e0e9b743fb507648d",
+    "name": "Fitness Beyond Training",
+    "address": "Fitness Beyond Training, 560 S Main St, Salado, TX 76571, United States",
+    "lat": 30.94158,
+    "lon": -97.53785,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15124818868",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8f-dba372d60d5e460bad4e92651ec8aada",
+    "name": "Crossfit Harker Heights",
+    "address": "Crossfit Harker Heights, 701 Sun Meadows Dr, Harker Heights, TX 76548-1595, United States",
+    "lat": 31.07471,
+    "lon": -97.63285,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon: 05:00 - 10:00, 16:30 - 19:30",
+            "Tue-Fri: 05:00 - 11:00, 16:30 - 19:30",
+            "Sat: 09:30 - 10:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH,FR"
+            },
+            {
+              "start": "T093000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542035203",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8f-85a92d792adca3556fb1b4c66e32f617",
+    "name": "Peloton Ridge Country Club",
+    "address": "Peloton Ridge Country Club, 701 Sun Meadows Dr, Harker Heights, TX 76548-1595, United States",
+    "lat": 31.07471,
+    "lon": -97.63285,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 05:00 - 22:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543758384",
+      "email": "cferris@pelotonridge.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8f-4e852fe3e3db418da031be0ae58c1289",
+    "name": "Peloton Ridge Country Club",
+    "address": "Peloton Ridge Country Club, 701 Sun Meadows Dr, Harker Heights, TX 76548-1595, United States",
+    "lat": 31.07471,
+    "lon": -97.63285,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            },
+            {
+              "id": "800-8700-0296"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 05:00 - 22:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546982542",
+      "email": "cferris@pelotonridge.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-7b0e70c13e440f1a27b53fc55f569100",
+    "name": "The Field House Gym",
+    "address": "The Field House Gym, 704 Edwards Dr, Harker Heights, TX 76548-6503, United States",
+    "lat": 31.08338,
+    "lon": -97.64845,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546805183",
+      "email": "c.aguillon1@icloud.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-e3163afa1069025a33ed1e90cccf6101",
+    "name": "Colliers Fitness Express",
+    "address": "Colliers Fitness Express, 2330 Verna Lee Blvd, Harker Heights, TX 76548-2837, United States",
+    "lat": 31.05708,
+    "lon": -97.65437,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 09:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542898192",
+      "email": "bigdog1169@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd89-c14e0d9fe72d472682418955275112c8",
+    "name": "Life Moves Yoga",
+    "address": "Life Moves Yoga, 3045 Stillhouse Lake Rd, Harker Heights, TX 76548-3128, United States",
+    "lat": 31.05246,
+    "lon": -97.6547,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12547025198",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd89-414d16fcc45d4900bfcabf4e4ad34369",
+    "name": "Orangetheory Fitness",
+    "address": "Orangetheory Fitness, 3045 Stillhouse Lake Rd, Harker Heights, TX 76548-3128, United States",
+    "lat": 31.05246,
+    "lon": -97.6547,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Orangetheory Fitness"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12548704700",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-a76fcc65a864047f4a0a54355dd1ab52",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 560 E Central Texas Expy, Harker Heights, TX 76548-5606, United States",
+    "lat": 31.07474,
+    "lon": -97.65482,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543930004",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8c-ef3847919c840f6c151ae43e12238b62",
+    "name": "Boulders Sport Climbing Center",
+    "address": "Boulders Sport Climbing Center, 325 Indian Trl, Harker Heights, TX 76548-7207, United States",
+    "lat": 31.08315,
+    "lon": -97.65387,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0000"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 14:00 - 22:00",
+            "Sat: 10:00 - 20:00",
+            "Sun: 12:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T140000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546909790",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8t-b46ee6db5fed03379de3f229e7782eb3",
+    "name": "Crossfit Sprag",
+    "address": "Crossfit Sprag, 1008 Arbor Park Dr, Belton, TX 76513-8197, United States",
+    "lat": 31.05185,
+    "lon": -97.48766,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Medical Services/Clinics"
+      ],
+      "category_ids": [
+        "800-8000-0158"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12547603636",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8h-a54ddfa0adc7677290c43cc1b91383a2",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 701 Williams Rd, Salado, TX 76571, United States",
+    "lat": 30.95796,
+    "lon": -97.53829,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12549471063",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8b-e1fdd15578c04ad29c79019d29e4b101",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2802 W Stan Schlueter Loop, Killeen, TX 76549, United States",
+    "lat": 31.08401,
+    "lon": -97.78011,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542133422",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-49cd69d362f703e64974c8df92e27fb4",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 305 Limestone Ter, Jarrell, TX 76537, United States",
+    "lat": 30.80956,
+    "lon": -97.60996,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "anytime fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15127466776",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8c-75060a05a7475b80e7ff05c2dbe3e130",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 201 E Central Texas Expy, Harker Heights, TX 76548-2747, United States",
+    "lat": 31.07194,
+    "lon": -97.669,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544810639",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-e6a8da240e5e0df406eba465baffafa6",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1001 E Veterans Memorial Blvd, Killeen, TX 76541-7211, United States",
+    "lat": 31.11412,
+    "lon": -97.72156,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12545774299",
+      "email": "social@planetfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd2y-2960646a2df93b872472af202b90ff6f",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 3606 Old Copperas Cove Rd, Killeen, TX 76549, United States",
+    "lat": 31.08639,
+    "lon": -97.78837,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547810115",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-bfe06805a2270e434ea18f376f0e1b14",
+    "name": "YMCA",
+    "address": "YMCA, 515 Cowhand Dr, Harker Heights, TX 76548, United States",
+    "lat": 31.05379,
+    "lon": -97.6628,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services"
+      ],
+      "category_ids": [
+        "700-7400-0147"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12546345445",
+      "email": "jmarshall@asymca.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd8c-3adf9b8d228f4ea38cd9d845bc642e72",
+    "name": "Armed Services YMCA Killeen",
+    "address": "Armed Services YMCA Killeen, 100 E Beeline Ln, Harker Heights, TX 76548-1285, United States",
+    "lat": 31.08207,
+    "lon": -97.66874,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            }
+          ],
+          "text": [
+            "Tue-Sat: 12:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T120000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH,FR,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546345445",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-cf3e3a1d62940deceff406c7a73117ab",
+    "name": "Armed Services YMCA Killeen",
+    "address": "Armed Services YMCA Killeen, 110 Mountain Lion Rd, Harker Heights, TX 76548, United States",
+    "lat": 31.05759,
+    "lon": -97.67626,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 07:00 - 16:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546301117",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vd90-9868f665fbc84dbdb670f4f2d103dcfe",
+    "name": "Armed Services YMCA - Killeen",
+    "address": "Armed Services YMCA - Killeen, 415 N 8th St, Killeen, TX 76541-5214, United States",
+    "lat": 31.12129,
+    "lon": -97.72654,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "ymca",
+      "categories": [
+        "Social Services"
+      ],
+      "category_ids": [
+        "700-7400-0147"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 08:30 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT09H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546345445",
+      "email": "info@asymca.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-d8a59df1bf9705f2074b91d7f6cf7bbc",
+    "name": "Ladies Workout Express",
+    "address": "Ladies Workout Express, 220 Commercial Dr, Harker Heights, TX 76548-2398, United States",
+    "lat": 31.06827,
+    "lon": -97.67043,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "workout",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12545018500",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,2196 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udsm-89d76b742e5b01e09967a3b04138993b",
+    "name": "Los Fresnos Fitness",
+    "address": "Los Fresnos Fitness, 810 W Ocean Blvd, Los Fresnos, TX 78566, United States",
+    "lat": 26.07357,
+    "lon": -97.48677,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 05:00 - 24:00",
+            "Tue, Thu, Fri: 05:00 - 22:00",
+            "Sat: 05:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT19H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH,FR"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19562332800",
+      "email": "lffitnessgym01@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84070b47-e44784d672ad9a721342ffa27e322d1a",
+    "name": "Apa Powerlifting",
+    "address": "Apa Powerlifting, 810 W Ocean Blvd, Los Fresnos, TX 78566-3600, United States",
+    "lat": 26.07357,
+    "lon": -97.48738,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Sat: 07:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udsk-9dfafd3881be473cbfd968e7cc4abb6f",
+    "name": "Divine Crossfit",
+    "address": "Divine Crossfit, 31270 Highway 100, Los Fresnos, TX 78566-4273, United States",
+    "lat": 26.07429,
+    "lon": -97.51817,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:30 - 10:00",
+            "Sat: 08:30 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19562542212",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-a7f7e85a1fb90d28f8295acf008e19aa",
+    "name": "Vikings Strength & Conditioning",
+    "address": "Vikings Strength & Conditioning, 7077 N Expressway 77, Olmito, TX 78575-9784, United States",
+    "lat": 26.01502,
+    "lon": -97.53081,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19563463780",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-76e34634b8290b8aa3a0e2db998f2303",
+    "name": "South Texas Capoeira",
+    "address": "South Texas Capoeira, 1601 E Alton Gloor Blvd, Brownsville, TX 78526, United States",
+    "lat": 25.98253,
+    "lon": -97.4862,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19563711666",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udey-ea5a63bfa3ba204b74a847c484360991",
+    "name": "CFB Fitness & Nutrition",
+    "address": "CFB Fitness & Nutrition, 2101 Dr Hugh Emerson Rd, Brownsville, TX 78526, United States",
+    "lat": 25.98356,
+    "lon": -97.45525,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19564548102",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udeq-f1f0655d45c64657ecc2be76acc6ff61",
+    "name": "Crossfit Brownsville",
+    "address": "Crossfit Brownsville, 2101 Dr Hugh Emerson Rd, Brownsville, TX 78526, United States",
+    "lat": 25.98352,
+    "lon": -97.45525,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 07:00, 16:00 - 20:00",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19563466484",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udev-a3b5201a99170aab8c71fe1fe1d3418f",
+    "name": "The Fuel-Pump",
+    "address": "The Fuel-Pump, 900 E Alton Gloor Blvd, Brownsville, TX 78526-3355, United States",
+    "lat": 25.97887,
+    "lon": -97.50321,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19566211934",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udev-1fe28873a5eccab83d364b4fe93bb57f",
+    "name": "All in One Fitness Studio",
+    "address": "All in One Fitness Studio, 301 Lorenaly Dr, Brownsville, TX 78526-4333, United States",
+    "lat": 25.97236,
+    "lon": -97.51335,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sat: 05:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19564558958",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-2ff3e53486b352c486cbe19087ed09db",
+    "name": "Girls Gym",
+    "address": "Girls Gym, 500 E Morrison Rd, Brownsville, TX 78526-3407, United States",
+    "lat": 25.9664,
+    "lon": -97.50778,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19565514134",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-faa300afee2a0341a0d91c4ed2354e92",
+    "name": "Team Beauty Brownsville, TX",
+    "address": "Team Beauty Brownsville, TX, 3101 Pablo Kisel Blvd, Brownsville, TX 78526-4386, United States",
+    "lat": 25.96391,
+    "lon": -97.50587,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sat: 08:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19563718509",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-7468360bba95e5aa0d314856c317b643",
+    "name": "Hardknox Strength & Performance",
+    "address": "Hardknox Strength & Performance, 3260 Galeno Xing, Brownsville, TX 78526-0019, United States",
+    "lat": 25.96308,
+    "lon": -97.50429,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19565798302",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8402acc7-39b88f111bc86d5596463901be8cf020",
+    "name": "Crunch Fitness",
+    "address": "Crunch Fitness, 3260 Galeno Xing, Brownsville, TX 78526-0019, United States",
+    "lat": 25.96308,
+    "lon": -97.50429,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon: 05:00 - 23:30",
+            "Tue-Thu: 00:00 - 24:00",
+            "Fri: 00:00 - 22:00",
+            "Sat, Sun: 07:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT46H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19566214040",
+      "email": "info@crunchnorthbrownsville.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-db443dc257d34baba25ba347cf47f52e",
+    "name": "Alpha Fitness",
+    "address": "Alpha Fitness, 4255 Old Hwy 77, Brownsville, TX 78520-8492, United States",
+    "lat": 25.96499,
+    "lon": -97.51304,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Specialty Trade Contractors"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0277"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19563126689",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-cd79c6da77ff47feafb8be6de562450d",
+    "name": "Orangetheory Fitness",
+    "address": "Orangetheory Fitness, 3230 Pablo Kisel Blvd, Brownsville, TX 78526-0042, United States",
+    "lat": 25.96207,
+    "lon": -97.50447,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Orangetheory Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:30",
+            "Sat: 07:00 - 14:30",
+            "Sun: 08:00 - 14:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT07H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT06H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19564430206",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-1dc0532a993444d1a9fbb7cb4e5cf1ab",
+    "name": "Melt",
+    "address": "Melt, 3001 Pablo Kisel Blvd, Brownsville, TX 78526-4278, United States",
+    "lat": 25.96239,
+    "lon": -97.50642,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19564656277",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-3a7b70e414a992d9363580194ee8294f",
+    "name": "Hotworx",
+    "address": "Hotworx, 3000 Pablo Kisel Blvd, Brownsville, TX 78526, United States",
+    "lat": 25.9621,
+    "lon": -97.5054,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Fast Food"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "100-1000-0009"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 11:00 - 20:00",
+            "Fri: 09:00 - 18:00",
+            "Sat: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14106663800",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-466502d03dd70517b6fb280892213d5c",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 800 Sunrise Blvd, Brownsville, TX 78526-4136, United States",
+    "lat": 25.96141,
+    "lon": -97.50638,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565446533",
+      "email": "contact.brownsville@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-197dd26569a7479285f5e0df87d4df46",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 2451 Pablo Kisel Blvd, Brownsville, TX 78526-4150, United States",
+    "lat": 25.95907,
+    "lon": -97.50634,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19564310808",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udew-9c19c6a9b47447a1bbc2c3906292db75",
+    "name": "Brownsville Ea Athletic Performance",
+    "address": "Brownsville Ea Athletic Performance, 3271 Old Port Isabel Rd, Brownsville, TX 78526-4350, United States",
+    "lat": 25.95697,
+    "lon": -97.46154,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19563461467",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-05b053d6101a7c5783fe0180cd411b4b",
+    "name": "Trufit",
+    "address": "Trufit, 2370 N Expy, Brownsville, TX 78526, United States",
+    "lat": 25.95305,
+    "lon": -97.50353,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12102489360",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-b46a650c1fa00f4066dbb800908b80c1",
+    "name": "Olympic Taekwondo Academy",
+    "address": "Olympic Taekwondo Academy, 2100 Ruben Torres Sr Blvd, Brownsville, TX 78521, United States",
+    "lat": 25.95014,
+    "lon": -97.48563,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19562662026",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-9b4a01f9d3db03f633c906e7d5f24bdc",
+    "name": "Basic 4 Fitness",
+    "address": "Basic 4 Fitness, 3380 Ruben Torres Sr Blvd, Brownsville, TX 78526-2833, United States",
+    "lat": 25.9492,
+    "lon": -97.46888,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 05:30 - 21:00",
+            "Tue, Thu, Fri: 07:30 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T073000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19567926011",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-3565cf4fc92c4a5fa15586de25f17003",
+    "name": "Brownsville BJJ",
+    "address": "Brownsville BJJ, 2310 N Expressway, Brownsville, TX 78526, United States",
+    "lat": 25.95101,
+    "lon": -97.50435,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19562543988",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-e0c104de37f40653bafd6c05552fd047",
+    "name": "Fit Body Boot Camp",
+    "address": "Fit Body Boot Camp, 4202 Ruben Torres Sr Blvd, Brownsville, TX 78526-5213, United States",
+    "lat": 25.94732,
+    "lon": -97.45173,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Hair & Beauty",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "600-6950-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 19:30",
+            "Sat: 08:00 - 10:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565792695",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-47c55ae32791720e3a2102fb24bb0705",
+    "name": "Fit & Love",
+    "address": "Fit & Love, 1100 N Expressway, Brownsville, TX 78521-0876, United States",
+    "lat": 25.93884,
+    "lon": -97.49919,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19566435302",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-4b54b56afdae4c4fa9f6f99642813adb",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1601 E Price Rd, Brownsville, TX 78521-1462, United States",
+    "lat": 25.93837,
+    "lon": -97.49724,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat: 07:00 - 19:00",
+            "Sun: 07:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19564350661",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-03836663b827444097fa248b4145e656",
+    "name": "New Workout Fitness Center",
+    "address": "New Workout Fitness Center, 2695 N Coria St, Brownsville, TX 78520-8809, United States",
+    "lat": 25.93847,
+    "lon": -97.50851,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 22:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 10:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565042090",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-401f3b9b0eb0c3b349b86aff04d1c529",
+    "name": "101 Fitness",
+    "address": "101 Fitness, 1645 E Price Rd, Brownsville, TX 78521-1409, United States",
+    "lat": 25.93606,
+    "lon": -97.49408,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 21:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565549309",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-9d75d58e626c44159c36de2224f13bd7",
+    "name": "My Body Pilates",
+    "address": "My Body Pilates, 915 W Price Rd, Brownsville, TX 78520-0400, United States",
+    "lat": 25.93752,
+    "lon": -97.50708,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19563685001",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-6533d70984710f9fdbb38d7d98f749d8",
+    "name": "Cardio Blazed",
+    "address": "Cardio Blazed, 915 W Price Rd, Brownsville, TX 78520-0400, United States",
+    "lat": 25.93752,
+    "lon": -97.50708,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19569334333",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udet-0805519c7981b12586d778b76fbe5d75",
+    "name": "My Body Pilates",
+    "address": "My Body Pilates, 915 W Price Rd, Brownsville, TX 78520-0400, United States",
+    "lat": 25.93752,
+    "lon": -97.50708,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19563685001",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udsh-a0c2aba552064336bab9114ba43d440e",
+    "name": "Medina's Brownsville Boxing Club",
+    "address": "Medina's Brownsville Boxing Club, 835 W Price Rd, Brownsville, TX 78520-8701, United States",
+    "lat": 25.9377,
+    "lon": -97.50851,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19563718437",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840ce0fc-36d88618e7a2e8697b9de0435a644ac7",
+    "name": "P\u00fcr Fitness & Health",
+    "address": "P\u00fcr Fitness & Health, 1474 W Price Rd, Brownsville, TX 78520-8643, United States",
+    "lat": 25.9351,
+    "lon": -97.49969,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19569822197",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-c81e5c91d21407a87aeac43cd1210d6b",
+    "name": "Blazing Boxing & Fitness",
+    "address": "Blazing Boxing & Fitness, 1474 W Price Rd, Brownsville, TX 78520-8643, United States",
+    "lat": 25.9351,
+    "lon": -97.49969,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 10:00",
+            "Sat: 07:00 - 10:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19566392848",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-973d68cd223b0f9a7c3f473c70612f66",
+    "name": "Atria Fitness",
+    "address": "Atria Fitness, 1474 W Price Rd, Brownsville, TX 78520-8643, United States",
+    "lat": 25.9351,
+    "lon": -97.49969,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 06:00 - 22:00",
+            "Fri: 06:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19566214440",
+      "email": "atriafitnessgym@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840b83bc-47e043249bb94b0caac910ed76f897c3",
+    "name": "Anzelone Brazilian Jiu-Jitsu",
+    "address": "Anzelone Brazilian Jiu-Jitsu, 995 FM-802, Brownsville, TX 78520, United States",
+    "lat": 25.94178,
+    "lon": -97.53293,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 10:30 - 18:30",
+            "Fri: 11:30 - 17:30",
+            "Sat: 09:30 - 10:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T103000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T113000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T093000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19566259483",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8404a5a0-c17f4a7c3082a838b2f0fdc2b09172b9",
+    "name": "Julz Fitness",
+    "address": "Julz Fitness, 620 Paredes Line Rd, Brownsville, TX 78521-2440, United States",
+    "lat": 25.93156,
+    "lon": -97.48813,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-da42b584ce890ccb9ce4f93e3822792e",
+    "name": "Combat Fitness",
+    "address": "Combat Fitness, 620 Paredes Line Rd, Brownsville, TX 78521-2440, United States",
+    "lat": 25.93156,
+    "lon": -97.48813,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 08:30 - 09:30, 16:00 - 20:00",
+            "Tue, Thu: 06:00 - 09:30, 16:00 - 21:00",
+            "Fri: 06:00 - 07:00, 17:00 - 19:00",
+            "Sat: 09:00 - 12:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565045425",
+      "email": "combatfitness@ymail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-5e008b54207009a01195d3b537f4cf90",
+    "name": "101 Fitness",
+    "address": "101 Fitness, 620 Paredes Line Rd, Brownsville, TX 78521, United States",
+    "lat": 25.93156,
+    "lon": -97.48813,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sat: 05:30 - 21:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565549309",
+      "email": "pt101fitness@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-94952b23b21d09eff75f7a5da703d077",
+    "name": "Armas Jiu-Jitsu",
+    "address": "Armas Jiu-Jitsu, 624 N Expressway, Brownsville, TX 78521, United States",
+    "lat": 25.93187,
+    "lon": -97.49288,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19564546295",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-361f6ad8aad0056e00fdac5b3928418e",
+    "name": "Ligovi Cross Training",
+    "address": "Ligovi Cross Training, 7125 Coffee Port Rd, Brownsville, TX 78521-6947, United States",
+    "lat": 25.93894,
+    "lon": -97.42567,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19565924201",
+      "email": "ligovicrosstraining@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-ef2931ca629608ba1bf54ed9a63506fa",
+    "name": "Pur Fitness & Health",
+    "address": "Pur Fitness & Health, 1905 E Los Ebanos Blvd, Brownsville, TX 78521-2209, United States",
+    "lat": 25.92839,
+    "lon": -97.49029,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 20:00",
+            "Sat: 06:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565928359",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udeq-b405a1dc31d34cec82a1b9dbd3e52cdb",
+    "name": "Total Workout",
+    "address": "Total Workout, 1180 Robinhood Dr, Brownsville, TX 78521-4275, United States",
+    "lat": 25.9246,
+    "lon": -97.46921,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 08:00 - 12:00, 17:00 - 21:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565426600",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udeq-e176d28bb93b48d785f9d674d5acbccb",
+    "name": "Texas Barbell",
+    "address": "Texas Barbell, 488 Regal Row, Brownsville, TX 78521-4266, United States",
+    "lat": 25.924,
+    "lon": -97.4683,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 08:00 - 10:00, 18:00 - 21:00",
+            "Fri: 08:00 - 10:00, 18:00 - 20:00",
+            "Sat: 09:00 - 24:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T180000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T180000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565548000",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udem-b4d2837a459b245357704f83fac3bfe9",
+    "name": "Brownsville Royal Knights",
+    "address": "Brownsville Royal Knights, 1304 Crestview Dr, Brownsville, TX 78520-8214, United States",
+    "lat": 25.9251,
+    "lon": -97.50176,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19565611034",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-d49f3cb112ef040519f675ecd84b87c6",
+    "name": "Alpha Elite Academy",
+    "address": "Alpha Elite Academy, 275 Kings Hwy, Brownsville, TX 78521-4222, United States",
+    "lat": 25.92277,
+    "lon": -97.47214,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19565929453",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udem-f46862c5464f46cc939a5f404edb7623",
+    "name": "Crunch Fitness",
+    "address": "Crunch Fitness, 3025 Boca Chica Blvd, Brownsville, TX 78521-3507, United States",
+    "lat": 25.92241,
+    "lon": -97.47545,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19565187416",
+      "email": "info@crunchbrownsville.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udem-393f12f1f81946d2bbb3ee82087147ab",
+    "name": "Aquatic Workouts",
+    "address": "Aquatic Workouts, 1714 Boca Chica Blvd, Brownsville, TX 78520-8141, United States",
+    "lat": 25.92182,
+    "lon": -97.49486,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19564598373",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udem-1b7246bd9116159a8890bf35f90e9531",
+    "name": "Profitness",
+    "address": "Profitness, 26 S Coria St, Brownsville, TX 78520-7508, United States",
+    "lat": 25.92371,
+    "lon": -97.51034,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19565463889",
+      "email": "g1bazaldua@aol.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udt1-a1d75b39fa954750a1fe566f8d75ca9d",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 913 N 13th St, Harlingen, TX 78550-5034, United States",
+    "lat": 26.20124,
+    "lon": -97.68394,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat: 07:00 - 19:00",
+            "Sun: 07:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19562558199",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udsb-494715a5226c4460b36143e8b84e0940",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1222 Dixieland Rd, Harlingen, TX 78552, United States",
+    "lat": 26.17928,
+    "lon": -97.7211,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "planet fitness",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13618814921",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409udsb-10c452b11b172fc54b43947f2c9840df",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, S Frontage Rd, Harlingen, TX 78552, United States",
+    "lat": 26.17251,
+    "lon": -97.70068,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gold gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

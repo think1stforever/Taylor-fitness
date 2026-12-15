@@ -1,0 +1,716 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v55b-959caa7405314f7b917a57bacf40be8b",
+    "name": "Flex Fitness",
+    "address": "Flex Fitness, 1204 N Louis St, Victoria, TX 77901-6122, United States",
+    "lat": 28.80662,
+    "lon": -96.99181,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615703700",
+      "email": "txaarp@aarp.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v55b-39016f073ad590563eabb1b80a5163bb",
+    "name": "Peach Perfect",
+    "address": "Peach Perfect, 2201 N Laurent St, Victoria, TX 77901-5452, United States",
+    "lat": 28.81378,
+    "lon": -96.99183,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v55b-84fa68b60e3343c3b1830740421b30a5",
+    "name": "Satori Mma",
+    "address": "Satori Mma, 2523 N Laurent St, Victoria, TX 77901-4132, United States",
+    "lat": 28.81736,
+    "lon": -96.9925,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 16:30 - 20:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T163000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615555555",
+      "email": "satorimmavictoria@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v55c-866551b56f9c43dd97958cbd0f0f1e94",
+    "name": "YMCA",
+    "address": "YMCA, 1806 N Nimitz St, Victoria, TX 77901-5534, United States",
+    "lat": 28.81073,
+    "lon": -96.98647,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Social Services",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0147"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 21:30",
+            "Sat: 07:00 - 17:30",
+            "Sun: 13:00 - 17:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 07:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615750511",
+      "email": "fulfillment@ymca.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-10f79338e3f307ddedabb1e5fdff7ca6",
+    "name": "Crossfit 302",
+    "address": "Crossfit 302, 406 Profit Dr, Victoria, TX 77901-7368, United States",
+    "lat": 28.8042,
+    "lon": -96.97988,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon: 05:30 - 23:00",
+            "Tue-Thu: 05:30 - 13:00, 16:30 - 19:30",
+            "Fri: 05:30 - 13:00, 16:30 - 18:30",
+            "Sat: 09:00 - 23:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT17H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT07H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH,FR"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13616498860",
+      "email": "missy@crossfit302.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-bc4ad6dc56070f21c9ed9ce31675eaf2",
+    "name": "Detar Health and Fitness Center",
+    "address": "Detar Health and Fitness Center, 4204 N Laurent St, Victoria, TX 77901-2740, United States",
+    "lat": 28.83265,
+    "lon": -96.99239,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 07:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615765884",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5h0-f3659c428261382ff724a49b5fbe6f8e",
+    "name": "Rock's Gym Victoria",
+    "address": "Rock's Gym Victoria, 311 E Mockingbird Ln, Victoria, TX 77904, United States",
+    "lat": 28.83474,
+    "lon": -97.00324,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 24:00",
+            "Fri: 05:00 - 22:00",
+            "Sat: 08:00 - 20:00",
+            "Sun: 13:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT19H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615737873",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-70230cd8fb14078ebdd51335d804f6ee",
+    "name": "Yoga Chicks",
+    "address": "Yoga Chicks, 1101 Sam Houston Dr, Victoria, TX 77901-4373, United States",
+    "lat": 28.82335,
+    "lon": -96.97579,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 09:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13616766407",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-fd1f3adaadfc06ee725d37cfbd513883",
+    "name": "Fit Strong United Crossfit",
+    "address": "Fit Strong United Crossfit, 118 North Star Dr, Victoria, TX 77904, United States",
+    "lat": 28.83815,
+    "lon": -97.00484,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:30 - 07:30",
+            "Sat: 08:00 - 09:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13616486696",
+      "email": "fsutraining@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-41e23c97332501f3e863dd52520eb6bd",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 3801 Houston Hwy, Victoria, TX 77901, United States",
+    "lat": 28.81497,
+    "lon": -96.96461,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13617035018",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5h0-b4ba144707f54604b558ed60ce2b0cc5",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 5206 N Navarro St, Victoria, TX 77904-1703, United States",
+    "lat": 28.84402,
+    "lon": -96.99814,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat: 07:00 - 19:00",
+            "Sun: 07:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13613335485",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5h0-dcb885fa16e74524838f20b1321a9672",
+    "name": "Citizens Healthplex",
+    "address": "Citizens Healthplex, 9406 NE Zac Lentz Pkwy, Victoria, TX 77904-3108, United States",
+    "lat": 28.86293,
+    "lon": -97.01753,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Healthcare and Healthcare Support Services",
+        "Social Services"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0272",
+        "700-7400-0147"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 21:30",
+            "Fri: 05:00 - 20:30",
+            "Sat: 07:00 - 17:00",
+            "Sun: 12:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13615705433",
+      "email": "nkberger@cmcvtx.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-e42c10237a3e0aa785e185463589b733",
+    "name": "Flex 24/7 Fitness",
+    "address": "Flex 24/7 Fitness, 205 Glascow St, Victoria, TX 77904-1411, United States",
+    "lat": 28.87578,
+    "lon": -96.99996,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13614850404",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v4vd-5ae5d2ee49bf4fdba389f2bf43f1f343",
+    "name": "Wellness Center",
+    "address": "Wellness Center, 505 N Esplanade St, Cuero, TX 77954-3603, United States",
+    "lat": 29.09422,
+    "lon": -97.28936,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Healthcare and Healthcare Support Services",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "700-7200-0272",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 07:30 - 19:30",
+            "Sat: 09:00 - 14:00",
+            "Sun: 13:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T073000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13612759355",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v4yt-6a8a244f147c4d34af5bb44dba075fbf",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 710 Yoakum St, Yoakum, TX 77995-1933, United States",
+    "lat": 29.3009,
+    "lon": -97.1561,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13612985400",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,2544 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdfu-35fe491cc17d4492855b6305328aa8ac",
+    "name": "Legends Sports Center",
+    "address": "Legends Sports Center, 123 N Hewitt Dr, Hewitt, TX 76643-3047, United States",
+    "lat": 31.46442,
+    "lon": -97.19844,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12547324511",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdg5-019ebd14cecb4e61bae2b165874c72a2",
+    "name": "Titan Fitness",
+    "address": "Titan Fitness, 201 N Hewitt Dr, Hewitt, TX 76643-3045, United States",
+    "lat": 31.46481,
+    "lon": -97.19881,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 08:00 - 20:00",
+            "Fri: 08:00 - 18:00",
+            "Sat: 08:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542363151",
+      "email": "josh@titanfitnessonline.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-d52a26a47e4006bde3ae9fc49c8bb664",
+    "name": "Infinitus Martial Arts",
+    "address": "Infinitus Martial Arts, 116 Ava Dr, Hewitt, TX 76643-2905, United States",
+    "lat": 31.47598,
+    "lon": -97.19702,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 16:00 - 20:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0196"
+            }
+          ],
+          "text": [
+            "Tue: 16:00 - 20:30",
+            "Wed: 10:00 - 11:30, 16:00 - 20:30",
+            "Sun: 13:30 - 15:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE"
+            },
+            {
+              "start": "T133000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12545489386",
+      "email": "fitnessinfinitusllc@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-a1c7238e2e0900e67566fa1af4492892",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 704 N Hewitt Dr, Hewitt, TX 76643-2972, United States",
+    "lat": 31.47685,
+    "lon": -97.20373,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543005238",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdg5-d36ad28bd4b24259a258475fabe7571e",
+    "name": "Curves",
+    "address": "Curves, 1201 Hewitt Dr, Woodway, TX 76712-8490, United States",
+    "lat": 31.48589,
+    "lon": -97.21228,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Curves"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 15:30 - 19:00",
+            "Sat: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T153000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546665600",
+      "email": "curves76712@sbcglobal.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdfu-b478e4197ada4bf2939f87cb6ea54a20",
+    "name": "Blitz Sport Mma & Fitness",
+    "address": "Blitz Sport Mma & Fitness, 8043 Robinson Industrial Park, Robinson, TX 76706-7402, United States",
+    "lat": 31.45998,
+    "lon": -97.16653,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sporting Instruction/Camp",
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0196",
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            },
+            {
+              "id": "800-8600-0196"
+            }
+          ],
+          "text": [
+            "Mon-Wed, Fri: 16:00 - 20:30",
+            "Thu: 17:00 - 20:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,FR"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542351662",
+      "email": "info@blitzsportusa.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgn-26450eb686dca74701a68b3519f22196",
+    "name": "Heart of Texas Cheer & Dance",
+    "address": "Heart of Texas Cheer & Dance, 8081 Robinson Industrial Park, Robinson, TX 76706-7402, United States",
+    "lat": 31.45932,
+    "lon": -97.16622,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Dancing",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "200-2000-0013",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "200-2000-0013"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 17:00 - 20:30",
+            "Sat, Sun: 09:00 - 19:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T170000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546667470",
+      "email": "cindyherbst@heartoftexascheer.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-5a6bff856bed0d97e305852f464b3c46",
+    "name": "Crossfit Misfits",
+    "address": "Crossfit Misfits, 9205 Oak Creek Dr, Woodway, TX 76712-7726, United States",
+    "lat": 31.49485,
+    "lon": -97.2203,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12543138667",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgh-e6a2265981dd449082b97566e3d3afa4",
+    "name": "Crossfit",
+    "address": "Crossfit, 7005 Woodway Dr, Woodway, TX 76712-6149, United States",
+    "lat": 31.5075,
+    "lon": -97.20059,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 07:30",
+            "Sat: 10:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543138667",
+      "email": "mike@cfmisfits.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-32750505cfaa03bb5afbb9f7405c5e91",
+    "name": "Yoga8",
+    "address": "Yoga8, 6710 Woodway Dr, Woodway, TX 76712-6145, United States",
+    "lat": 31.50905,
+    "lon": -97.19326,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon: 00:00 - 04:30, 08:30 - 21:00",
+            "Tue, Thu: 05:00 - 21:00",
+            "Wed: 08:30 - 20:00",
+            "Fri: 11:30 - 24:00",
+            "Sat: 00:00 - 01:00, 08:30 - 24:00",
+            "Sun: 13:30 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT12H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT11H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE"
+            },
+            {
+              "start": "T113000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T133000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542359642",
+      "email": "kim@yogaeight.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgh-3e948eea0e5bd04523a2b8574d4e481d",
+    "name": "Lil Diesel Gym, LLC",
+    "address": "Lil Diesel Gym, LLC, 2000 W Loop 340, Woodway, TX 76712-6802, United States",
+    "lat": 31.50046,
+    "lon": -97.16535,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544987135",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-5eff971e088e4eeb99619ba25b31ca6b",
+    "name": "Club Pilates",
+    "address": "Club Pilates, 6500 Woodway Dr, Woodway, TX 76712-6122, United States",
+    "lat": 31.5103,
+    "lon": -97.19016,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Club Pilates"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 05:00 - 20:00",
+            "Tue, Thu: 05:30 - 20:00",
+            "Fri: 05:00 - 19:00",
+            "Sat: 08:00 - 14:00",
+            "Sun: 10:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT14H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544249110",
+      "email": "waco@clubpilates.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdg5-e795c33df71bd1d8b746d5f6c2b9f2b7",
+    "name": "Stretchlab",
+    "address": "Stretchlab, 13701 Woodway Dr, Woodway, TX 76712, United States",
+    "lat": 31.48866,
+    "lon": -97.24414,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 08:00 - 20:00",
+            "Fri: 08:00 - 17:00",
+            "Sat: 09:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547322814",
+      "email": "waco@stretchlab.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdg5-aa1ec927399cb00229a87de07115f01d",
+    "name": "Hotworx",
+    "address": "Hotworx, 13701 Woodway Dr, Woodway, TX 76712, United States",
+    "lat": 31.48866,
+    "lon": -97.24414,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Fast Food"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "100-1000-0009"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 11:00 - 20:00",
+            "Fri: 09:00 - 18:00",
+            "Sat: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12548704508",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgj-cfa812bc27fc4965904e3db9dd8dd35f",
+    "name": "Hotworx - Waco, TX",
+    "address": "Hotworx - Waco, TX, 2324 Market Place Dr, Waco, TX 76711-2467, United States",
+    "lat": 31.49985,
+    "lon": -97.16023,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 11:00 - 20:00",
+            "Fri: 09:00 - 18:00",
+            "Sat: 11:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543005024",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-5b0fc98049fe9ac5d928498e0d0ad931",
+    "name": "Waco Barbell",
+    "address": "Waco Barbell, 5900 Franklin Ave, Waco, TX 76710, United States",
+    "lat": 31.51236,
+    "lon": -97.18461,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12286694118",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-d11d584d540a4adbae286bdbc0c29000",
+    "name": "Curves for Women",
+    "address": "Curves for Women, 400 Schroeder Dr, Waco, TX 76710-6948, United States",
+    "lat": 31.51389,
+    "lon": -97.17725,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Curves"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12543999285",
+      "email": "curves_ap@curves.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-8e89b361b6be75e692b7c7e413c2f0d5",
+    "name": "Quickhit Fitness Lab of Waco",
+    "address": "Quickhit Fitness Lab of Waco, 611 W State Highway 6, Woodway, TX 76710-5596, United States",
+    "lat": 31.51768,
+    "lon": -97.20052,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542351140",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-6bad3c7c36fd0c18ff4d4141be39476a",
+    "name": "Jazzercise Waco Center",
+    "address": "Jazzercise Waco Center, 7524 Bosque Blvd, Woodway, TX 76712-3714, United States",
+    "lat": 31.51767,
+    "lon": -97.21187,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542356839",
+      "email": "wacojazz@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8401r4ve-9e1036478ce106cdf82b50b315b0e3d8",
+    "name": "Jsod",
+    "address": "Jsod, 7560 Bosque Blvd, Woodway, TX 76712-3714, United States",
+    "lat": 31.51785,
+    "lon": -97.21367,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12547761797",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-4992745831274a1394dad5ea4bf54b58",
+    "name": "YMCA",
+    "address": "YMCA, 6800 Harvey Dr, Waco, TX 76710-7808, United States",
+    "lat": 31.51972,
+    "lon": -97.20221,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Social Services",
+        "Organizations and Societies",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "700-7200-0269",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Tue, Thu, Fri: 05:00 - 21:00",
+            "Wed: 05:00 - 20:00",
+            "Sat: 07:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH,FR"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "700-7200-0269"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 13:00 - 19:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT06H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547766612",
+      "email": "errager-ymca@hot.rr.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-8f8be74c3ddf06eb1130039c752a94f3",
+    "name": "D1 Training Waco",
+    "address": "D1 Training Waco, 5100 Franklin Ave, Waco, TX 76710-6922, United States",
+    "lat": 31.51759,
+    "lon": -97.17718,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 20:00",
+            "Fri: 05:00 - 18:00",
+            "Sat: 07:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542390710",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-bf136af693744a2dafabe924aa18409e",
+    "name": "Power Pilates",
+    "address": "Power Pilates, 5047 Franklin Ave, Waco, TX 76710-6919, United States",
+    "lat": 31.5198,
+    "lon": -97.17715,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed, Thu: 07:00 - 13:00",
+            "Tue: 06:00 - 13:00",
+            "Fri: 06:00 - 13:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,TH"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT07H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546441198",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-324cd300245845858e9d5aee7e11ddf0",
+    "name": "WRS Athletic Club",
+    "address": "WRS Athletic Club, 5047 Franklin Ave, Waco, TX 76710-6919, United States",
+    "lat": 31.5198,
+    "lon": -97.17715,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Advertising/Marketing, PR & Market Research",
+        "Printing and Publishing",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "700-7200-0252",
+        "700-7200-0276",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7200-0252"
+            },
+            {
+              "id": "700-7200-0276"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 08:00 - 17:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT09H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 11:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547510512",
+      "email": "charlesburleson@wrsgroup.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdg7-154071964237423083bb16eb87973a1b",
+    "name": "Infinity Pilates Waco",
+    "address": "Infinity Pilates Waco, 7111 Bosque Blvd, Waco, TX 76710-4002, United States",
+    "lat": 31.52457,
+    "lon": -97.21061,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 14:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547229704",
+      "email": "rae@infinitypilatesandyoga.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-f27776033530cd00b624cd1f9b3fe926",
+    "name": "GOLD'S GYM",
+    "address": "GOLD'S GYM, 250 N New Rd, Waco, TX 76710-6932, United States",
+    "lat": 31.52376,
+    "lon": -97.17297,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 23:00",
+            "Sat, Sun: 07:00 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543999393",
+      "email": "contact.waco@goldsgym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-ff83fa10edee0c4d5c916a437f3b1149",
+    "name": "Fit for Life",
+    "address": "Fit for Life, 103 Deana Dr, Robinson, TX 76706-5319, United States",
+    "lat": 31.47637,
+    "lon": -97.12009,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546621640",
+      "email": "louise@thebodyworksflexfit.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-cfeb71217b3f01c667c0fc833774b2a7",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 300 N Valley Mills Dr, Waco, TX 76710-7039, United States",
+    "lat": 31.52674,
+    "lon": -97.16678,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542245203",
+      "email": "social@planetfitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-b4a7026c709a400fb156974000cfc5d3",
+    "name": "Crunch Fitness",
+    "address": "Crunch Fitness, 575 N Valley Mills Dr, Waco, TX 76710, United States",
+    "lat": 31.52993,
+    "lon": -97.17288,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542658265",
+      "email": "waco@undefeatedtribe.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-f7a0d2f76713022d4be5e721804b1af5",
+    "name": "Orangetheory Fitness",
+    "address": "Orangetheory Fitness, 1428 Wooded Acres Dr, Waco, TX 76710-4440, United States",
+    "lat": 31.53334,
+    "lon": -97.19085,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Orangetheory Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 20:00",
+            "Sat: 07:30 - 12:30",
+            "Sun: 07:30 - 11:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T073000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T073000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542657222",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgj-7590d232e081c831c7236af180250b91",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 635 N Robinson Dr, Robinson, TX 76706-5311, United States",
+    "lat": 31.48889,
+    "lon": -97.12152,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12543271900",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgm-48e3307b0f5ee529b6c8364e4a4555ff",
+    "name": "Train Waco",
+    "address": "Train Waco, 300 S Valley Mills Dr, Waco, TX 76710-7348, United States",
+    "lat": 31.52785,
+    "lon": -97.15994,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Wed: 05:00 - 20:00",
+            "Thu: 05:00 - 24:00",
+            "Fri: 05:00 - 22:00",
+            "Sat, Sun: 07:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT19H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542246028",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgk-ff43cd42a86649c1a2f9c38261527cb8",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 4700 Bosque Blvd, Waco, TX 76710-4601, United States",
+    "lat": 31.53584,
+    "lon": -97.18646,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546557100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-9a56cef5d06c07768ba92336bcc3fe55",
+    "name": "The Hiit",
+    "address": "The Hiit, 3519 Franklin Ave, Waco, TX 76710-7325, United States",
+    "lat": 31.53106,
+    "lon": -97.15972,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Fast Food"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "100-1000-0009"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12547490819",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgm-01afe110188647fd95eec0408ea2f52a",
+    "name": "Muscle Cave",
+    "address": "Muscle Cave, 3332 Franklin Ave, Waco, TX 76710-7322, United States",
+    "lat": 31.53192,
+    "lon": -97.15669,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon: 04:30 - 06:30",
+            "Tue, Wed, Fri: 04:30 - 06:00, 16:00 - 20:00",
+            "Sat: 08:00 - 10:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T043000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T043000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544249300",
+      "email": "themusclecave@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-80a9cd90f55c0060e0dd388c626ef7dc",
+    "name": "Waco Boxing Club",
+    "address": "Waco Boxing Club, 2913 Mary Ave, Waco, TX 76710-7441, United States",
+    "lat": 31.53532,
+    "lon": -97.15278,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 17:00 - 19:00",
+            "Fri: 16:30 - 18:30",
+            "Sat: 10:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T170000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547496293",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgm-2085be8ef31a45c4b7286e0dc2aa61d4",
+    "name": "The Lab Fitness and Wellness",
+    "address": "The Lab Fitness and Wellness, 2912 Franklin Ave, Waco, TX 76710-7315, United States",
+    "lat": 31.53573,
+    "lon": -97.15329,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12547229587",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgm-5c1b25dbf67e4deb94bbc281b8740b37",
+    "name": "Refit Revolution",
+    "address": "Refit Revolution, 1522 Washington Ave, Waco, TX 76701-1133, United States",
+    "lat": 31.54872,
+    "lon": -97.14243,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 10:00 - 19:30",
+            "Sat: 10:00 - 12:00",
+            "Sun: 15:30 - 16:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT09H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T153000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542625979",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgt-cb134e0e04414c3e903729c9cd3cacf1",
+    "name": "Pure Barre",
+    "address": "Pure Barre, 900 Austin Ave, Waco, TX 76701-1933, United States",
+    "lat": 31.55331,
+    "lon": -97.13532,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Pure Barre"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 08:30 - 13:30, 16:00 - 20:00",
+            "Fri: 08:30 - 13:30, 16:00 - 19:00",
+            "Sat: 08:30 - 12:30",
+            "Sun: 16:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547098751",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgt-a17ed210dd2aadf533c673383a0ccde8",
+    "name": "Stretchmed",
+    "address": "Stretchmed, 510 Austin Ave, Waco, TX 76701-2107, United States",
+    "lat": 31.55632,
+    "lon": -97.13214,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Tue, Thu, Fri: 08:00 - 18:00",
+            "Wed, Sat: 08:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE,SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542148590",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgq-ef23ccee803449db81e423fc3b39b90e",
+    "name": "Russell Gymnasium",
+    "address": "Russell Gymnasium, Waco, TX 76706, United States",
+    "lat": 31.54764,
+    "lon": -97.11581,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgq-bd51b2ea71c24531b8d7af1c6d8bd898",
+    "name": "Simpson Athletics and Academic Center",
+    "address": "Simpson Athletics and Academic Center, S University Parks Dr, Waco, TX 76706, United States",
+    "lat": 31.5515,
+    "lon": -97.11307,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-6c909fcab7160015580fcb1f9a3e5101",
+    "name": "Twin Bridges Crossfit",
+    "address": "Twin Bridges Crossfit, 6600 TX-6 N, Woodway, TX 76712-2608, United States",
+    "lat": 31.56708,
+    "lon": -97.28292,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 06:00, 08:30 - 18:30",
+            "Sat: 09:00 - 10:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T083000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546370775",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgu-034f8b6283474e29b339a69312f9ccc1",
+    "name": "Waco Tennis Association",
+    "address": "Waco Tennis Association, 900 Lake Shore Dr, Waco, TX 76708-3746, United States",
+    "lat": 31.59337,
+    "lon": -97.16512,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Tennis Court",
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0183",
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0183"
+            },
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 06:00 - 18:00",
+            "Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547178789",
+      "email": "amy.akins@wacofitness.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgw-395d41ee2c5c486f9a27fdf095bc0b25",
+    "name": "Integrity Strength & Conditioning",
+    "address": "Integrity Strength & Conditioning, 1501 Hogan Ln, Waco, TX 76705, United States",
+    "lat": 31.59583,
+    "lon": -97.1118,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18432768546",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdg9-88b425f586254d778240357f5f10aa33",
+    "name": "610 Fit",
+    "address": "610 Fit, 8443 N TX-6, Woodway, TX 76712-2613, United States",
+    "lat": 31.58207,
+    "lon": -97.30826,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12542216103",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgg-9f4be368190f47f2881039dee6794fa0",
+    "name": "254 Fitness",
+    "address": "254 Fitness, 9022 China Spring Rd, Waco, TX 76708-9732, United States",
+    "lat": 31.62431,
+    "lon": -97.22072,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 16:30 - 18:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T163000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543790976",
+      "email": "joemaxwell254@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgy-7c77c9b6191d5bf38418542f77882613",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 1000 N Loop 340, Waco, TX 76705-2574, United States",
+    "lat": 31.60572,
+    "lon": -97.10379,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543746596",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgg-a0c8a0a871d54e189522a3d8d569cf6a",
+    "name": "Gym Elite",
+    "address": "Gym Elite, 10424 China Spring Rd, Waco, TX 76708, United States",
+    "lat": 31.62913,
+    "lon": -97.24549,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12543156204",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vddz-6cda0ff0454a2cc5e931785a66fe91e4",
+    "name": "Main Street Fitness",
+    "address": "Main Street Fitness, 208 S Main St, McGregor, TX 76657-1607, United States",
+    "lat": 31.44037,
+    "lon": -97.40624,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547161427",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdg5-81c41b0c0d7b5e3356363999032fb0d0",
+    "name": "Crossfit Misfits",
+    "address": "Crossfit Misfits, 805 Enterprise Blvd, Hewitt, TX 76643-4039, United States",
+    "lat": 31.42999,
+    "lon": -97.19051,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12543138667",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdgg-e6a56fcffd4a45a7b7dbb4ce025a82c2",
+    "name": "Crossfit 15:10",
+    "address": "Crossfit 15:10, 10324 China Spring Rd, Waco, TX 76708-5775, United States",
+    "lat": 31.62887,
+    "lon": -97.24308,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Clubhouse",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8700-0296",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12543399922",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

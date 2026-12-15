@@ -1,0 +1,50 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-4abd280cb2440ed0c84b9580e9ffd8b3",
+    "name": "Armadillo Iron",
+    "address": "Armadillo Iron, 114 S Cherokee St, San Saba, TX 76877, United States",
+    "lat": 31.19547,
+    "lon": -98.71771,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13253724766",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

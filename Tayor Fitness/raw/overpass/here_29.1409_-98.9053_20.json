@@ -1,0 +1,241 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-d5e0f695395a06112587db4c9da58026",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 615 E Hondo Ave, Devine, TX 78016-3319, United States",
+    "lat": 29.13635,
+    "lon": -98.89984,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18306638008",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v1wr-100dd9639feb4dab9f461ea1af0d28d8",
+    "name": "Fitness 4 Life Club",
+    "address": "Fitness 4 Life Club, 14439 Main St, Lytle, TX 78052, United States",
+    "lat": 29.24038,
+    "lon": -98.77933,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Tue, Thu: 08:00 - 13:00, 16:30 - 20:00",
+            "Wed: 08:00 - 13:00, 16:30 - 19:00",
+            "Fri: 08:00 - 13:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18307095007",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-6b10c7889f0c0927d22d566651a761a7",
+    "name": "Fit Chics under Construction",
+    "address": "Fit Chics under Construction, 18011 Luckey Rd, Atascosa, TX 78002, United States",
+    "lat": 29.24643,
+    "lon": -98.74963,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Specialty Trade Contractors"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0277"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12107013767",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-c1b6cfce1f9704babe3608de565a11cf",
+    "name": "Fitwell",
+    "address": "Fitwell, 842 FM-471 N, Castroville, TX 78009-5042, United States",
+    "lat": 29.3636,
+    "lon": -98.87386,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 19:00",
+            "Sat: 07:00 - 19:00",
+            "Sun: 10:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18309319166",
+      "email": "info@fitwellmv.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v1tv-c2ae0862f9c24a97ae4a43fa5abce5b6",
+    "name": "411 Crossfit",
+    "address": "411 Crossfit, 204 Dixon Dr, Devine, TX 78016-1802, United States",
+    "lat": 29.15234,
+    "lon": -98.89145,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 16:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12106856805",
+      "email": "www.411crossfit@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

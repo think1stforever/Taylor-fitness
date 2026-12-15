@@ -1,0 +1,145 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409twgd-d3d8a5fdf521470789eaa15171a8eeeb",
+    "name": "Admiration Crossfit",
+    "address": "Admiration Crossfit, 412 W Sealy Ave, Monahans, TX 79756-3816, United States",
+    "lat": 31.59322,
+    "lon": -102.89687,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 08:00 - 20:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14323021209",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409twgd-dfa53cf53b3d46bca8cdee84147978ec",
+    "name": "Av Fitness Gym",
+    "address": "Av Fitness Gym, 200 S Main Ave, Monahans, TX 79756-4204, United States",
+    "lat": 31.5935,
+    "lon": -102.89249,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14325565212",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409twgf-b9546ec4bd8c4f38866b4368bc182b0b",
+    "name": "Fitness 8:28",
+    "address": "Fitness 8:28, 1510 E Sealy Ave, Monahans, TX 79756-4050, United States",
+    "lat": 31.59828,
+    "lon": -102.87798,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14322351867",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409twgd-d8334b9bc7754b3cad219189682b261c",
+    "name": "Admiration Crossfit",
+    "address": "Admiration Crossfit, 116 E Sealy Ave, Monahans, TX 79756-3808, United States",
+    "lat": 31.59444,
+    "lon": -102.89206,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Consumer Services"
+      ],
+      "category_ids": [
+        "700-7400-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14323021693",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

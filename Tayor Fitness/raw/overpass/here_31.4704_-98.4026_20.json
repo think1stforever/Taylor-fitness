@@ -1,0 +1,50 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-b930b838fbb005f95b17587fc45765eb",
+    "name": "Body by Design",
+    "address": "Body by Design, 1312 Fisher St, Goldthwaite, TX 76844, United States",
+    "lat": 31.45272,
+    "lon": -98.57001,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 07:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT11H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13256482319",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

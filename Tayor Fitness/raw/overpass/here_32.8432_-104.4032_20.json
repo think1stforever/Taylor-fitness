@@ -1,0 +1,184 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tvfb-20e8a721f0b04c34b165527f11510031",
+    "name": "Artesia Family Fitness Center",
+    "address": "Artesia Family Fitness Center, 401 W Texas Ave, Artesia, NM 88210-2038, United States",
+    "lat": 32.84317,
+    "lon": -104.40143,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Tue, Thu: 05:00 - 21:00",
+            "Wed, Fri: 05:00 - 20:00",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:WE,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15753083579",
+      "email": "afwc@hotmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tvfb-27f325afa7fb47e6a81ef7b5243625f8",
+    "name": "Artesia Racquet & Health Club",
+    "address": "Artesia Racquet & Health Club, 110 S 4th St, Artesia, NM 88210-2123, United States",
+    "lat": 32.84142,
+    "lon": -104.40121,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15757482751",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tvfb-684999e159f44efda6f01da4086edfab",
+    "name": "Get Cut Mixed Martial Arts",
+    "address": "Get Cut Mixed Martial Arts, 1012 S 13th St, Artesia, NM 88210-2671, United States",
+    "lat": 32.83111,
+    "lon": -104.41356,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15755139188",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-be9d5359a2b80ddd3462e359a1e2907c",
+    "name": "Get Cut Beauty & Fitness",
+    "address": "Get Cut Beauty & Fitness, 1114 S 13th St, Artesia, NM 88210, United States",
+    "lat": 32.82897,
+    "lon": -104.41273,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Hair & Beauty"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "600-6950-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 22:00",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+15757367367",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

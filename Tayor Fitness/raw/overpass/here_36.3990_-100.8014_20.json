@@ -1,0 +1,101 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-1deb0c3050e7035bc8e92380164be36d",
+    "name": "Perryton Crossfit",
+    "address": "Perryton Crossfit, 214 W Brillhart Ave, Perryton, TX 79070, United States",
+    "lat": 36.39877,
+    "lon": -100.8056,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13176960050",
+      "email": "perrytoncrossfit@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409y2qc-5677d907af1c499cbf2621121cfdbcd6",
+    "name": "Perryton Activity Center",
+    "address": "Perryton Activity Center, 1201 SW 15th Ave, Perryton, TX 79070-3715, United States",
+    "lat": 36.38456,
+    "lon": -100.81772,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Landmark-Attraction",
+        "Recreation Center",
+        "Entertainment and Recreation"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "300-3000-0000",
+        "550-5510-0206",
+        "700-7200-0270"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 17:30 - 21:00",
+            "Fri: 05:30 - 21:00",
+            "Sat: 10:00 - 17:00",
+            "Sun: 13:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T173000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T053000",
+              "duration": "PT15H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18064353661",
+      "email": "pvac@ptsi.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

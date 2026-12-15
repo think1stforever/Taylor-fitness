@@ -1,0 +1,108 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9m1-2736ef2ecd954bed9112bcd66bc8bc6f",
+    "name": "Lone Star 24 Hour Fitness",
+    "address": "Lone Star 24 Hour Fitness, 720 W 10th St, Coleman, TX 76834-6324, United States",
+    "lat": 31.81731,
+    "lon": -99.43054,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon: 16:30 - 19:00",
+            "Tue-Thu: 11:00 - 19:00",
+            "Fri: 16:30 - 17:30",
+            "Sat: 09:00 - 12:00",
+            "Sun: 00:00 - 24:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T163000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH"
+            },
+            {
+              "start": "T163000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13256251000",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-5ad1d6718df005ef33f50bf552c4e1ee",
+    "name": "Body Shop Gym & Fitness",
+    "address": "Body Shop Gym & Fitness, 800 Wallis Ave, Santa Anna, TX 76878-2044, United States",
+    "lat": 31.74244,
+    "lon": -99.3247,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13253489183",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

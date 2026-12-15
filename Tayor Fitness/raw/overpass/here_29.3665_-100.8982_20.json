@@ -1,0 +1,606 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-13d1674b2bb0090c0f7dcf51e29cd86a",
+    "name": "Coronado Boxing School C.B.S",
+    "address": "Coronado Boxing School C.B.S, 1105 E Gibbs St, Del Rio, TX 78840-4817, United States",
+    "lat": 29.36788,
+    "lon": -100.89073,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18304885397",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-e294bbcfb81901d055adc16268588838",
+    "name": "Crossfit del Rio",
+    "address": "Crossfit del Rio, 601 S Main St, Del Rio, TX 78840-5861, United States",
+    "lat": 29.35949,
+    "lon": -100.89913,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            },
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 19:00",
+            "Sat: 09:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18307652029",
+      "email": "enrique@crossfitdelrio.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0pp-5927d307424aacbebd4dda8adf4ad088",
+    "name": "The Edge Extreme Fitness",
+    "address": "The Edge Extreme Fitness, 112 W Losoya St, Del Rio, TX 78840, United States",
+    "lat": 29.35938,
+    "lon": -100.89958,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Dancing"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "200-2000-0013"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon, Wed: 18:00 - 20:00",
+            "Tue, Thu: 18:00 - 21:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T180000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T180000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18304222805",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0pp-79364f528b634f9a86e089288e66c8c3",
+    "name": "Rev Cycling Studio",
+    "address": "Rev Cycling Studio, 651 S Main St, Del Rio, TX 78840-5861, United States",
+    "lat": 29.3587,
+    "lon": -100.89923,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 07:00, 08:00 - 10:00, 17:00 - 20:00",
+            "Fri: 05:00 - 09:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T170000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18304222180",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0pp-7c07dba6a6c44ccaa21cfb56e839a4ce",
+    "name": "The Gym",
+    "address": "The Gym, 603 E 12th St, Del Rio, TX 78840-3611, United States",
+    "lat": 29.37718,
+    "lon": -100.9014,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:00 - 22:00",
+            "Sat: 08:00 - 18:00",
+            "Sun: 09:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18307758000",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-11ecb4f09f14055880468e14a4f5b90f",
+    "name": "Edge Health & Fitness in del Rio",
+    "address": "Edge Health & Fitness in del Rio, 2210 Dodson Ave, Del Rio, TX 78840-8014, United States",
+    "lat": 29.39031,
+    "lon": -100.90058,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 20:00",
+            "Sat, Sun: 12:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18304222989",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-9c4c539c66de0aa792547b67eebe6a0b",
+    "name": "Vaquero Crossfit",
+    "address": "Vaquero Crossfit, 2401 Dodson Ave, Del Rio, TX 78840-8004, United States",
+    "lat": 29.39265,
+    "lon": -100.89908,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18307036933",
+      "email": "vaquerocrossfit@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0pp-25eb2a4cbc10473eace7e02a913fee9e",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 2500 Veterans Blvd, Del Rio, TX 78840-3106, United States",
+    "lat": 29.39666,
+    "lon": -100.90594,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:00 - 22:00",
+            "Sat, Sun: 06:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18302821004",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484jx7ps-70c342df45cb076f4107d43ccc0ad124",
+    "name": "Xtreme Body Factory",
+    "address": "Xtreme Body Factory, Calle 16 de Septiembre 130, Benito Ju\u00e1rez, 26215 Acu\u00f1a, Coah, M\u00e9xico",
+    "lat": 29.32834,
+    "lon": -100.9324,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Polideportivo o centro deportivo",
+        "Estadio o complejo deportivo",
+        "Sede del club"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0000",
+        "800-8600-0180",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528777729952",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484jx7ps-18972ac560510033800d90a532192add",
+    "name": "Sport Gym",
+    "address": "Sport Gym, Calle Benito Ju\u00e1rez 555, Acu\u00f1a Centro, 26200 Acu\u00f1a, Coah, M\u00e9xico",
+    "lat": 29.32147,
+    "lon": -100.93431,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Polideportivo o centro deportivo",
+        "Estadio o complejo deportivo",
+        "Actividades deportivas"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0000",
+        "800-8600-0180",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528777727435",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484jx7ps-113e4b5f2b8e0c8a087480cea22e124b",
+    "name": "New Life Energy Fitness",
+    "address": "New Life Energy Fitness, Calle General Cepeda 450, Acu\u00f1a Centro, 26200 Acu\u00f1a, Coah, M\u00e9xico",
+    "lat": 29.31782,
+    "lon": -100.9281,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528711246590",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0nw-75f2dfd6c2a645d99bdd35ab9f0082ff",
+    "name": "El Veneno Gym",
+    "address": "El Veneno Gym, Calle Benjam\u00edn Canales, L\u00e1zaro C\u00e1rdenas, 26289 Acu\u00f1a, Coah, M\u00e9xico",
+    "lat": 29.30565,
+    "lon": -100.94772,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528771481032",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0ny-4755b9ffb0774198bb9ac0fe29b9bb3d",
+    "name": "Olympic Gym Acu\u00f1a",
+    "address": "Olympic Gym Acu\u00f1a, Cedro II, 26233 Acu\u00f1a, Coah, M\u00e9xico",
+    "lat": 29.32433,
+    "lon": -100.98051,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Sede del club"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528777932886",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0qf-c11203a276589ab5cb79c38f751155bd",
+    "name": "Losano Fitness Center at Lafb",
+    "address": "Losano Fitness Center at Lafb, Laughlin Air Force Base, TX 78843, United States",
+    "lat": 29.35373,
+    "lon": -100.79122,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 22:00",
+            "Fri: 05:00 - 21:00",
+            "Sat, Sun: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT17H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18302985251",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

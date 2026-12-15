@@ -1,0 +1,49 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409y0ez-8781585e21e24aec930aa8e8eae0829c",
+    "name": "Fun Family Fitness",
+    "address": "Fun Family Fitness, 1910 Avenue G NW, Childress, TX 79201-3310, United States",
+    "lat": 34.43562,
+    "lon": -100.22523,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Wed: 16:00 - 19:00",
+            "Thu, Fri: 08:00 - 23:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T160000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19409373330",
+      "email": "funfamilyfitness@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

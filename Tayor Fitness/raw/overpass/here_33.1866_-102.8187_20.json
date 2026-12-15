@@ -1,0 +1,62 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840f1f47-6a3f59902699c216deffce734711b53f",
+    "name": "West Texas Lifestyle & Rehab",
+    "address": "West Texas Lifestyle & Rehab, 608 W 4th St, Denver City, TX 79323-3040, United States",
+    "lat": 32.96806,
+    "lon": -102.83569,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Healthcare and Healthcare Support Services"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0272"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 07:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18065929280",
+      "email": "sparrish@ych.us",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

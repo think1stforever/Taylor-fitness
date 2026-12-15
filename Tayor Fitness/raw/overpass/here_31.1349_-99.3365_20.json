@@ -1,0 +1,72 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v935-3727e7e18da44b5b732552a0a079f71a",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 1918 S Bridge St, Brady, TX 76825-7413, United States",
+    "lat": 31.1169,
+    "lon": -99.336,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13257184774",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-752d325081ae00d522597b280c061d4d",
+    "name": "Level Fitness",
+    "address": "Level Fitness, 2302 Menard Hwy, Brady, TX 76825-7616, United States",
+    "lat": 31.10617,
+    "lon": -99.34177,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13257926721",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

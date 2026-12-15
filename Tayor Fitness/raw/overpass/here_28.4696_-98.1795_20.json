@@ -1,0 +1,61 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-64c67b8a471f00c2948aa48e35bd981e",
+    "name": "Momentum Fitness",
+    "address": "Momentum Fitness, 305 W Thornton St, Three Rivers, TX 78071, United States",
+    "lat": 28.46146,
+    "lon": -98.18516,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 19:00",
+            "Sat: 08:00 - 12:00",
+            "Sun: 12:00 - 17:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13617863001",
+      "email": "dustydsoliz@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

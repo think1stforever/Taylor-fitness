@@ -1,0 +1,197 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-fc67ea03edb20789d75ac1217efaa426",
+    "name": "BTX Fitness",
+    "address": "BTX Fitness, 419 Washington St, Beeville, TX 78102, United States",
+    "lat": 28.40524,
+    "lon": -97.75156,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 09:00 - 23:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13613183488",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v43x-abcb3c84505ecd797d3015cf1c3552b2",
+    "name": "Totl Fitness",
+    "address": "Totl Fitness, 106 W Huntington St, Beeville, TX 78102, United States",
+    "lat": 28.41323,
+    "lon": -97.75518,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Organizations and Societies"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0269"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 10:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13613195438",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v43x-0d132ee840a34cc7a0f2d612e98bcdee",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1320 E Houston St, Beeville, TX 78102, United States",
+    "lat": 28.40676,
+    "lon": -97.73518,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13613622000",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v43x-ce04f8c4f9554f49bb67ca1b24e826b6",
+    "name": "Ironhouse Gym",
+    "address": "Ironhouse Gym, 1907 N Adams St, Beeville, TX 78102-2706, United States",
+    "lat": 28.41936,
+    "lon": -97.75493,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Facility/Venue"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13613586916",
+      "email": "ironhousegym@att.net",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v498-e66cda65e879967bfe9dd701e6e6e6d4",
+    "name": "Crossfit",
+    "address": "Crossfit, 2446 Highway 59 E, Beeville, TX 78102-8596, United States",
+    "lat": 28.42029,
+    "lon": -97.7176,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Consumer Services"
+      ],
+      "category_ids": [
+        "700-7400-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13613199006",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

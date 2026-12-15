@@ -1,0 +1,119 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409uc3j-a271bacdcf9d451fb894a0d37eee59e6",
+    "name": "Tenoseven Fitness Club",
+    "address": "Tenoseven Fitness Club, 1007 N US Highway 83, Zapata, TX 78076-4131, United States",
+    "lat": 26.90508,
+    "lon": -99.27032,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19562526816",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-c45c48861a430d229607a312bf1c9b2a",
+    "name": "N2 Fitness",
+    "address": "N2 Fitness, 207 Hidalgo St, Zapata, TX 78076, United States",
+    "lat": 26.8981,
+    "lon": -99.26382,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 23:00",
+            "Fri: 05:00 - 21:00",
+            "Sat: 09:00 - 17:00",
+            "Sun: 00:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT20H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19562659013",
+      "email": "getn2fitnessnow@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409uc2v-42b529cacc0d43e097ff88b7e3ed58a9",
+    "name": "Revolution Muscle and Fitness",
+    "address": "Revolution Muscle and Fitness, 102 Michigan St, Zapata, TX 78076-4125, United States",
+    "lat": 26.87573,
+    "lon": -99.25583,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Clubhouse"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8700-0296"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19562650553",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

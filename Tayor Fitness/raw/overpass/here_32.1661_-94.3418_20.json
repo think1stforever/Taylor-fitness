@@ -1,0 +1,247 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vsyv-6ce234d4eb0543949814d1c897fe8aa6",
+    "name": "Carthage Karate Hot Tan Fitness Center",
+    "address": "Carthage Karate Hot Tan Fitness Center, 216 N Shelby St, Carthage, TX 75633-1800, United States",
+    "lat": 32.15846,
+    "lon": -94.33777,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 05:00 - 21:00",
+            "Fri: 05:00 - 20:00",
+            "Sat: 10:00 - 13:00",
+            "Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T050000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036935144",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vsyv-8ed137e8d000495c8ad430cd99e72e2b",
+    "name": "Destination Fitness",
+    "address": "Destination Fitness, 216 N St Mary St, Carthage, TX 75633-1806, United States",
+    "lat": 32.15797,
+    "lon": -94.33866,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 07:00 - 17:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036949798",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-d5da44ffd81c0ad02d66ef5a69fdb2e4",
+    "name": "Core Fitness",
+    "address": "Core Fitness, 212 N St Mary St, Carthage, TX 75633-1806, United States",
+    "lat": 32.15784,
+    "lon": -94.33863,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19032359885",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vsyv-37dcaf723b5442888f623de09e5ad30a",
+    "name": "Rowe Performing Arts & Gym",
+    "address": "Rowe Performing Arts & Gym, 127 W Sabine St, Carthage, TX 75633-2609, United States",
+    "lat": 32.15628,
+    "lon": -94.33972,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Performing Arts Center"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "200-2200-0020"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 16:30 - 21:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T163000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036935821",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vsyv-085edc36fcfe172dfacd49205f0fcd5e",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 623 W Panola St, Carthage, TX 75633, United States",
+    "lat": 32.15685,
+    "lon": -94.34913,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19032831710",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vsyu-327b2361eeb0473c97f173a400031268",
+    "name": "All Hours Fitness",
+    "address": "All Hours Fitness, 4218 NW Loop, Carthage, TX 75633-2264, United States",
+    "lat": 32.15408,
+    "lon": -94.37006,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036942207",
+      "email": "cbp510@aol.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

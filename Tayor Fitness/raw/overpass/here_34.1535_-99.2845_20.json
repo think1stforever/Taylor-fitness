@@ -1,0 +1,72 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409y16k-5c6c4fd0328643e49c367f7cd86c6b41",
+    "name": "24/7 Athletic Club",
+    "address": "24/7 Athletic Club, Texas St, Vernon, TX 76384, United States",
+    "lat": 34.15475,
+    "lon": -99.28427,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19406422373",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-10134f5c0e580357f4ce8ac4f8773aed",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 4117 Hillcrest Plz, Vernon, TX 76384, United States",
+    "lat": 34.15929,
+    "lon": -99.31257,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19404892001",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

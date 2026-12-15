@@ -1,0 +1,129 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409wrj5-2fcd9211ba761e6bb3444b9ffe2b538a",
+    "name": "The Peoples Gym & Nutrition",
+    "address": "The Peoples Gym & Nutrition, 212 Denrock Ave, Dalhart, TX 79022-2624, United States",
+    "lat": 36.06388,
+    "lon": -102.52358,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Non-store Retailer"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "600-6900-0249"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18062444625",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8401r4ve-efeb80eb20ce009542f60758b15bec20",
+    "name": "Dalhart Gymnastics",
+    "address": "Dalhart Gymnastics, 101 Denrock Ave, Dalhart, TX 79022-2621, United States",
+    "lat": 36.0647,
+    "lon": -102.52292,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 08:30 - 12:00, 13:00 - 17:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18062444092",
+      "email": "chamber@dalhart.org",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409wrj5-53e0cb4667614543bbae124b50af6a53",
+    "name": "Goodbodies Fitness Center",
+    "address": "Goodbodies Fitness Center, 1620 Tennessee Ave, Dalhart, TX 79022-5109, United States",
+    "lat": 36.05029,
+    "lon": -102.51398,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18062442890",
+      "email": "jonprestonking@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

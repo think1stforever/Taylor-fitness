@@ -1,0 +1,130 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9vk-efc74c26136f429490115a1d7d66557c",
+    "name": "Fitness 110",
+    "address": "Fitness 110, 110 N Austin St, Comanche, TX 76442-3221, United States",
+    "lat": 31.89787,
+    "lon": -98.60378,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13253562564",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-6cd4fe6ab68408cb8c67ea27914610cb",
+    "name": "Fitness 325",
+    "address": "Fitness 325, 103 Indian Creek Dr, Comanche, TX 76442-2916, United States",
+    "lat": 31.89414,
+    "lon": -98.62283,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13253302615",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840710f1-09c8314cbbed855f75fb392c9ffa2cb0",
+    "name": "Flex Fitness",
+    "address": "Flex Fitness, 108 S Texas St, De Leon, TX 76444-1861, United States",
+    "lat": 32.10882,
+    "lon": -98.53724,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vdnd-2a64de1825434119ab483cce07897fcb",
+    "name": "Titan Fitness",
+    "address": "Titan Fitness, 125 S Patrick St, Dublin, TX 76446-2349, United States",
+    "lat": 32.08451,
+    "lon": -98.34244,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 10:00 - 20:00",
+            "Fri: 10:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T100000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T100000",
+              "duration": "PT08H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544453001",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

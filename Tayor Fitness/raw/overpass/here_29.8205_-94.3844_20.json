@@ -1,0 +1,178 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vkcs-6250a90b902c44eca6d1d057800c2dfa",
+    "name": "Texas Health & Fitness",
+    "address": "Texas Health & Fitness, 1505 State Highway 124, Winnie, TX 77665-7805, United States",
+    "lat": 29.80938,
+    "lon": -94.38343,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 08:00 - 21:00",
+            "Sat: 09:00 - 13:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT13H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14092966925",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vkfr-c2753455ee68b07f4f0858399f70e04a",
+    "name": "Fannett Fitness",
+    "address": "Fannett Fitness, 15285 Highway 124, Beaumont, TX 77705-8050, United States",
+    "lat": 29.93957,
+    "lon": -94.24049,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 04:00 - 22:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14097949962",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84045b90-2aa986517f333523c29ead40466fbf48",
+    "name": "Kratos Fitness",
+    "address": "Kratos Fitness, 15285 Highway 124, Beaumont, TX 77705-8050, United States",
+    "lat": 29.93957,
+    "lon": -94.24049,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14097949962",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8401r4ve-e1a854d5ecd1079fa1eaf16cd6613c51",
+    "name": "Velocity Beaumont",
+    "address": "Velocity Beaumont, 11633 Brooks Rd, Beaumont, TX 77713-2997, United States",
+    "lat": 30.02287,
+    "lon": -94.24045,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+15023035145",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-8248828ec439030d29725bbbb2edc98a",
+    "name": "Oyster Bayou Lodge & Hunting Club",
+    "address": "Oyster Bayou Lodge & Hunting Club, 9121 FM 562, Anahuac, TX 77514-2562, United States",
+    "lat": 29.6644,
+    "lon": -94.62073,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12818141208",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

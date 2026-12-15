@@ -1,0 +1,45 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5kb-6b001de50a5b4422945b5b6133612758",
+    "name": "Total Body Gym & Tan",
+    "address": "Total Body Gym & Tan, 202 N Wells St, Edna, TX 77957-2748, United States",
+    "lat": 28.979,
+    "lon": -96.64646,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13617825772",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vekk-7dd342fcc15bfacda01b2a6b9806f027",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1005 E Milam St, Mexia, TX 76667, United States",
+    "lat": 31.68488,
+    "lon": -96.47117,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12544338999",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vekh-b46b333d01594a599a86d27fa6ca3961",
+    "name": "Crossfit Mexia",
+    "address": "Crossfit Mexia, 104 E Commerce St, Mexia, TX 76667-2816, United States",
+    "lat": 31.68102,
+    "lon": -96.48451,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12544246063",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-598d1bb141220d632658159f4b075bb8",
+    "name": "Steel Fitness Gym",
+    "address": "Steel Fitness Gym, 105 E Navasota St, Groesbeck, TX 76642, United States",
+    "lat": 31.52271,
+    "lon": -96.53229,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 12:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T120000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12547169470",
+      "email": "www.steelfitnessgym@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vb8e-b82fa8948ca92b5d73a4fc6edf1e33ff",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1000 E Broadway St, Sweetwater, TX 79556-4716, United States",
+    "lat": 32.47437,
+    "lon": -100.3979,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13252366366",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vb8g-6f96c6b4bc81477dba792bba83a8ef81",
+    "name": "Faith Fitness Gym",
+    "address": "Faith Fitness Gym, 2401 E Broadway St, Sweetwater, TX 79556-2811, United States",
+    "lat": 32.48283,
+    "lon": -100.38104,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13257210880",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-bd4950c6d6ee0189912627e306ae72b5",
+    "name": "RPMH Community Wellness Center",
+    "address": "RPMH Community Wellness Center, 200 E Arizona Ave, Sweetwater, TX 79556, United States",
+    "lat": 32.45355,
+    "lon": -100.39751,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Healthcare and Healthcare Support Services"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7200-0272"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 06:00 - 21:00",
+            "Sat: 07:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T060000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13252351701",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,728 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-33028c7a4119050f803ca188f93d4282",
+    "name": "Kumo Fitness Gym",
+    "address": "Kumo Fitness Gym, 575 Commercial St, Eagle Pass, TX 78852-4211, United States",
+    "lat": 28.71113,
+    "lon": -100.50689,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Convenience Store",
+        "Specialty Food Store"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "600-6000-0061",
+        "600-6300-0067"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18307528369",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0e2-60ef15b8c5dc4420b8200a452865b873",
+    "name": "Gimnasio Beto Estrada",
+    "address": "Gimnasio Beto Estrada, Calle Jos\u00e9 Mar\u00eda Morelos, Piedras Negras Centro, 26000 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.70984,
+    "lon": -100.51577,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Deportes en pista cubierta"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0192"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0e3-5cb18a483c534a9987173038140d04f6",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 455 S Bibb Ave, Eagle Pass, TX 78852-5000, United States",
+    "lat": 28.70326,
+    "lon": -100.48442,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:00 - 22:00",
+            "Sat, Sun: 06:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18307529049",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-3c96ee9f30a80ffb7e35fbd2cf53e2fc",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 1975 N Veterans Blvd, Eagle Pass, TX 78852-4456, United States",
+    "lat": 28.71254,
+    "lon": -100.47718,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18307765103",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0e2-42ac683f9f8f4fa08e7ac6959443d06c",
+    "name": "Gold's Gym",
+    "address": "Gold's Gym, Calle Nueva 411, Fundadores de La Libertad, 26020 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.69641,
+    "lon": -100.52404,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "GOLD'S GYM"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528787827253",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0e2-5070518f730f45129c17b69d9c2811da",
+    "name": "Villanos Fitness Center",
+    "address": "Villanos Fitness Center, Calle M\u00e9rida, Las Fuentes, 26010 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.70345,
+    "lon": -100.52871,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528781086480",
+      "email": "CHUY.BFG92@GMAIL.COM",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0e9-faa32f5cc2aeaa1eda550680488e222e",
+    "name": "Crossfit Eagle Pass",
+    "address": "Crossfit Eagle Pass, 2228 Del Rio Blvd, Eagle Pass, TX 78852-3317, United States",
+    "lat": 28.73599,
+    "lon": -100.49522,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18309687430",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0e3-4384f742f54b6bac5aa582344991014e",
+    "name": "Body Max Fitness",
+    "address": "Body Max Fitness, 2647 N Veterans Blvd, Eagle Pass, TX 78852-6665, United States",
+    "lat": 28.73176,
+    "lon": -100.48003,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18307734550",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484jx7ps-163ca14e73f203d81f5706f70384d6ce",
+    "name": "Natura Center Spa",
+    "address": "Natura Center Spa, Calle Francisco I. Madero 1401, San Pedro, 26017 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.70878,
+    "lon": -100.53159,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Sal\u00f3n de belleza",
+        "Polideportivo o centro deportivo"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "600-6950-0000",
+        "800-8600-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528781090315",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4841r4ve-1564f47466dc05e79d1f8351df8f68fd",
+    "name": "Macro Gym",
+    "address": "Macro Gym, Calle San Luis, Rio Bravo, 26017 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.70796,
+    "lon": -100.53228,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528787822199",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-b9f8c1ac4eb507e38f67ea30bae074e7",
+    "name": "C&A Power House Gym",
+    "address": "C&A Power House Gym, 1080 Crown Ridge Blvd, Eagle Pass, TX 78852-3489, United States",
+    "lat": 28.73286,
+    "lon": -100.47886,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0e0-2ed2a6cfeb5a4ef0829fe7f871b91894",
+    "name": "Orba Fitness",
+    "address": "Orba Fitness, Calle Corpus 1519, Buenavista Sur, 26040 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.69139,
+    "lon": -100.53202,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528787891177",
+      "email": "ORBA.FITNESS@HOTMAIL.COM",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484httek-0c88e23806aa02d756212dadb16a7ac1",
+    "name": "Colibr\u00ed - Pole Fitness Studio",
+    "address": "Colibr\u00ed - Pole Fitness Studio, Avenida Adolfo L\u00f3pez Mateos 2007, Fraccionamiento Buenavista Norte, 26010 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.6986,
+    "lon": -100.53674,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Actividades deportivas"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528781164566",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0e2-dcbd2d88a57f43d18259f4d6e4e71f78",
+    "name": "Gym Tae Piedras Negras",
+    "address": "Gym Tae Piedras Negras, Calle R\u00edo Salado 714, 28 de Junio, 26040 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.69775,
+    "lon": -100.53939,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Atracci\u00f3n tur\u00edstica"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "300-3000-0023"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528616171433",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4841r4ve-1c7984312f3f00d2b0e98c08f0f834f0",
+    "name": "Gym Kabertud",
+    "address": "Gym Kabertud, Calle Doctor Bress 108A, Benito Juarez, 26060 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.68999,
+    "lon": -100.54057,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "lun.-vie.: 07:00 - 22:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T070000",
+              "duration": "PT15H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+528781337625",
+      "email": "GYMKABERTUD90@GMAIL.COM",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484httek-38e3a09e90320493b37c70a51521b571",
+    "name": "Olympus Gym",
+    "address": "Olympus Gym, Fstse, 26068 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.70195,
+    "lon": -100.54717,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528781233290",
+      "email": "OLYMPUS.GYMH@GMAIL.COM",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v07p-ae97ce6705bf41b3989afb789dbc4526",
+    "name": "One Cycle Piedras Negras",
+    "address": "One Cycle Piedras Negras, Lib General Manuel P\u00e9rez Trevi\u00f1o, Tecnol\u00f3gico, 26080 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.6864,
+    "lon": -100.55826,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Tienda de d\u00f3nuts",
+        "Muebles y art\u00edculos para el hogar"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "600-6300-0246",
+        "600-6600-0080"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+529621078095",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v07p-5055fab537d145eba3d3d4c3383e94df",
+    "name": "Club Campestre",
+    "address": "Club Campestre, Calle Emilio Carranza 310, Villa de Fuente, 26090 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.66676,
+    "lon": -100.54963,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Centro de exposiciones o eventos"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8400-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528787830044",
+      "email": "CLUB_CAMPESTRE17@HOTMAIL.COM",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484jx7ps-73b374b996990d2426685af6267925e6",
+    "name": "Capo's Gym",
+    "address": "Capo's Gym, Calle Juan de la Barrera 1113, Guillen, 26080 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.68239,
+    "lon": -100.56602,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Club deportivo o de fitness",
+        "Polideportivo o centro deportivo",
+        "Estadio o complejo deportivo"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0000",
+        "800-8600-0180"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528787836384",
+      "email": "MAR_FASHION65@HOTMAIL.COM",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v0df-8fc3aa59b53c4cae95deb29784667cd8",
+    "name": "Kickapoo Gym",
+    "address": "Kickapoo Gym, 2192 Rosita Valley Rd, Eagle Pass, TX 78852-2542, United States",
+    "lat": 28.61815,
+    "lon": -100.43456,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-18108d345d7b0e0b6e60dac2902f6e25",
+    "name": "KTTT Fitness Center",
+    "address": "KTTT Fitness Center, 2212 Rosita Valley Rd, Eagle Pass, TX 78852-2503, United States",
+    "lat": 28.61543,
+    "lon": -100.43334,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18304215437",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:484httek-a96efa4021510d2a68eda082473d6bf5",
+    "name": "Transformate Boot Camp & Gym (Crossfit Sparta &Transformate)",
+    "address": "Transformate Boot Camp & Gym, Calle Ni\u00f1os H\u00e9roes 106, L\u00e1zaro C\u00e1rdenas Sector Dos, 26017 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.7115,
+    "lon": -100.53097,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528781096810",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0e2-34ef55fe556243403c9842bd8f018d03",
+    "name": "No Rep Crossfit",
+    "address": "No Rep Crossfit, Calle Alejo Gonz\u00e1lez 602A, Fraccionamiento Buenavista Norte, 26010 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.69849,
+    "lon": -100.53596,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528781119995",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:4849v0e2-c8ca2a0ffbc34509a0957c6d18b7ac92",
+    "name": "No Rep Crossfit",
+    "address": "No Rep Crossfit, Calle Abraham Gonz\u00e1lez, Ejido Villa de Fuente, 26092 Piedras Negras, Coah, M\u00e9xico",
+    "lat": 28.6618,
+    "lon": -100.55619,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Club deportivo o de fitness"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+528781119995",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

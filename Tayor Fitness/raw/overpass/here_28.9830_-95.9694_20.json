@@ -1,0 +1,189 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5ub-aaf6fc7ba18b48869937a421cb39137b",
+    "name": "Ashcraft Aviation",
+    "address": "Ashcraft Aviation, 2145 Avenue G, Bay City, TX 77414-5023, United States",
+    "lat": 28.98209,
+    "lon": -95.96838,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19794792618",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5ub-e7be342d1493488899290fd78efb4d78",
+    "name": "Fit for Life",
+    "address": "Fit for Life, 2200 Avenue F, Bay City, TX 77414-5017, United States",
+    "lat": 28.98167,
+    "lon": -95.97023,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 20:00",
+            "Sat: 09:00 - 15:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT06H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19792455535",
+      "email": "customerservice@greensfitforlife.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-01e3058a3efc0fc9ccc56f843efa412e",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 4310 7th St, Bay City, TX 77414-4506, United States",
+    "lat": 28.9839,
+    "lon": -95.9375,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19792442348",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5s7-f0f3fc27537d400cabbf9a2c781f3ce3",
+    "name": "Matagorda Blue Water Challenge Offshore Tournament Series",
+    "address": "Matagorda Blue Water Challenge Offshore Tournament Series, 250 Byrd Salyer Rd, Bay City, TX 77414-5170, United States",
+    "lat": 28.8921,
+    "lon": -96.1885,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v5vq-47d98dac02784fdca2b198770ac0fd63",
+    "name": "Absolute Fitness",
+    "address": "Absolute Fitness, 206 N McKinney St, Sweeny, TX 77480-3404, United States",
+    "lat": 29.04809,
+    "lon": -95.69061,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19795483770",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409ve2s-7e572c1b991c4726ae2e604ecb3eb274",
+    "name": "The Gym",
+    "address": "The Gym, 209 N Center St, Franklin, TX 77856-6037, United States",
+    "lat": 31.02594,
+    "lon": -96.4868,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 12:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T120000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19792137636",
+      "email": "info@thegymftx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840bb713-0ecf7bb657096da3abedd801ce790893",
+    "name": "Jazzercise",
+    "address": "Jazzercise, 401 S Parker Ave, Bryan, TX 77803, United States",
+    "lat": 30.67047,
+    "lon": -96.37487,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Jazzercise"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19792554434",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

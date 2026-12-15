@@ -1,0 +1,595 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu1e-c3c640b7937c46e788fb6a94166d844a",
+    "name": "East Texas Twisters",
+    "address": "East Texas Twisters, 1507 S US Highway 69, Mineola, TX 75773, United States",
+    "lat": 32.64542,
+    "lon": -95.48933,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19035690021",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84066c59-5965e84458af0bffd7cbb568ce81b876",
+    "name": "Texas Box N Burn",
+    "address": "Texas Box N Burn, 118 County Road 2600, Mineola, TX 75773-4654, United States",
+    "lat": 32.65953,
+    "lon": -95.46289,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 08:00 - 12:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        },
+        {
+          "categories": [
+            {
+              "id": "800-8600-0197"
+            }
+          ],
+          "text": [
+            "Mon, Fri: 08:00 - 21:30",
+            "Tue-Thu: 08:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,FR"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,WE,TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036386105",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu1g-e35743a2bda9d3567fb124657050807f",
+    "name": "Boom Fitness",
+    "address": "Boom Fitness, 344 NW Loop 564, Mineola, TX 75773-1119, United States",
+    "lat": 32.68828,
+    "lon": -95.48708,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri, Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036386031",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu45-b114537c34334242b25427863a679c50",
+    "name": "G & J Fitness for Life Center",
+    "address": "G & J Fitness for Life Center, 5615 S State Highway 37, Mineola, TX 75773-7906, United States",
+    "lat": 32.70293,
+    "lon": -95.48307,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19035699400",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu4e-c25acd30f4da49b3acb5ed956cab8089",
+    "name": "Quitman Fitness Center",
+    "address": "Quitman Fitness Center, 620 McAllister St, Quitman, TX 75783-1736, United States",
+    "lat": 32.78987,
+    "lon": -95.45486,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 07:30 - 17:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T073000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037635748",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu4s-abf88fb905704abbaf4c92d2e1a67ef4",
+    "name": "Brandon's Gym",
+    "address": "Brandon's Gym, 606 E Goode St, Quitman, TX 75783-2541, United States",
+    "lat": 32.79333,
+    "lon": -95.44466,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19037632421",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-1c5a6843f3790705431a6c82676197ba",
+    "name": "Rock Solid Fitness",
+    "address": "Rock Solid Fitness, 1018 E Goode St, Quitman, TX 75783-1641, United States",
+    "lat": 32.79568,
+    "lon": -95.43318,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Fast Food"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "100-1000-0009"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon, Wed: 08:00 - 15:00",
+            "Fri: 08:00 - 11:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14155258100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu4s-a2730834e9f47226fa07eb92bbcb0180",
+    "name": "RSF",
+    "address": "RSF, 1018 E Goode St, Quitman, TX 75783-1641, United States",
+    "lat": 32.79568,
+    "lon": -95.43318,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037607625",
+      "email": "rocksolidfitnessquitman@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu1h-c2b51d5999554f8c976b1ef45a309a11",
+    "name": "Gymfed Crossfit Lindale",
+    "address": "Gymfed Crossfit Lindale, US-69, Lindale, TX 75771, United States",
+    "lat": 32.53651,
+    "lon": -95.4154,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19035742700",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu1q-16eb65912f5c422ba3e8b53f5024a0d7",
+    "name": "Old Sabine Bottom & Tawakoni Wmas - Texas Parks and Wildlife",
+    "address": "Old Sabine Bottom & Tawakoni Wmas - Texas Parks and Wildlife, 21187 County Road 4106, Lindale, TX 75771-5342, United States",
+    "lat": 32.57592,
+    "lon": -95.35364,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19038818233",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-9b037f1d785400e14c32562e242b1307",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, W Margaret St, Lindale, TX 75771, United States",
+    "lat": 32.5218,
+    "lon": -95.41198,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19038820202",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0u-517ce6cef3f160edf6d39c6c129df4ff",
+    "name": "Fusion Athletic Club",
+    "address": "Fusion Athletic Club, E Eagle Spirit Dr, Lindale, TX 75771, United States",
+    "lat": 32.50894,
+    "lon": -95.4061,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19032183122",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vu0u-3af14ab6c3aab5481470cf6efb49b43d",
+    "name": "Crossfit",
+    "address": "Crossfit, 17160 CR-4100, Lindale, TX 75771-6526, United States",
+    "lat": 32.51527,
+    "lon": -95.3778,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19033544653",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vgcy-577baf728885bf51a71e6ed54b086806",
+    "name": "Calhoun's Gym",
+    "address": "Calhoun's Gym, 507 E Garland St, Grand Saline, TX 75140-1984, United States",
+    "lat": 32.67452,
+    "lon": -95.70422,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19034743289",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-c33349dee486014b7adb21ca0cc12bd0",
+    "name": "Ultimate Fitness & Tanning",
+    "address": "Ultimate Fitness & Tanning, 488 W Main St, Van, TX 75790-2605, United States",
+    "lat": 32.52432,
+    "lon": -95.64363,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Tanning Salon",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0343",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00",
+            "Sat: 09:00 - 14:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT05H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19039635292",
+      "email": "ultimatefitnessandtanning@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8401r4ve-55dc3ab270d40d4c7ac8c2cde25cc079",
+    "name": "Hard Bodies Gym",
+    "address": "Hard Bodies Gym, 92 S Main St, Yantis, TX 75497, United States",
+    "lat": 32.92867,
+    "lon": -95.57423,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19033351109",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

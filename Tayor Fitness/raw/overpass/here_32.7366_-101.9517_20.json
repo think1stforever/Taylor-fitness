@@ -1,0 +1,111 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tzd2-c8f089e94f154e93bab8ca8c581cf3f1",
+    "name": "Jae Fitness",
+    "address": "Jae Fitness, 805 N Dallas Ave, Lamesa, TX 79331-3809, United States",
+    "lat": 32.74037,
+    "lon": -101.95204,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18063040310",
+      "email": "staff@jaefitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tz6p-ef7f858a876640d787e0c2628c75f5a9",
+    "name": "Uptick Fit",
+    "address": "Uptick Fit, 708 N 1st St, Lamesa, TX 79331-5410, United States",
+    "lat": 32.73258,
+    "lon": -101.95628,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18068707377",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-9f9a38018b620351e9d77d0b6543da98",
+    "name": "Crossfit dal Paso",
+    "address": "Crossfit dal Paso, 805 N Dallas Ave, Lamesa, TX 79331-3809, United States",
+    "lat": 32.74037,
+    "lon": -101.95204,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:30 - 07:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT01H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18068723488",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

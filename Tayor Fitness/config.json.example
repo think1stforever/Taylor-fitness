@@ -1,0 +1,20 @@
+{
+  "CENSUS_API_KEY": "",
+  "ORS_API_KEY": "",
+  "FOURSQUARE_API_KEY": "",
+  "HERE_API_KEY": "",
+  "min_population": 3000,
+  "max_population": 250000,
+  "gym_radius_miles": 20,
+  "min_miles_from_coast": 60,
+  "min_drive_minutes_to_coast": 60,
+  "max_towns": 10000,
+  "cache_dir": "raw/",
+  "overpass_url": "https://overpass-api.de/api/interpreter",
+  "ors_url": "https://api.openrouteservice.org/v2/directions/driving-car",
+  "census_url": "https://api.census.gov/data/2020/dec/pl",
+  "coastline_file": "ne_coastline.shp",
+  "foursquare_min_osm_gyms": 10,
+  "use_foursquare_fallback": true,
+  "api_signup_date": "2025-10-29"
+}

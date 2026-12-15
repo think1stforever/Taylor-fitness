@@ -1,0 +1,125 @@
+================================================================================
+PROJECTION & ANALYSIS CAPABILITIES BY DATA TIER
+================================================================================
+
+================================================================================
+TIER 1: FULL DATA - 45 cities (9.7%)
+================================================================================
+
+Available Data Points:
+  - 2010 Census (official)
+  - 2020 Census (official)
+  - 2021 ACS 1-Year
+  - 2022 ACS 1-Year
+
+Possible Projections:
+  [1] 1-YEAR PROJECTION (2023, 2024)
+      Method: Linear regression on 2020-2021-2022 trend
+      Confidence: HIGH (?2-3%)
+      Use Case: Immediate investment decisions
+
+  [2] 3-YEAR PROJECTION (2023-2025)
+      Method: Compound annual growth rate (CAGR) from 2020-2022
+      Confidence: MEDIUM-HIGH (?5-7%)
+      Use Case: Short-term market planning
+
+  [3] 5-YEAR PROJECTION (2023-2027)
+      Method: Exponential smoothing with 2020-2022 acceleration
+      Confidence: MEDIUM (?10-15%)
+      Use Case: Lease term planning
+
+  [4] 10-YEAR PROJECTION (2023-2032)
+      Method: Combined long-term (2010-2020) + short-term (2020-2022) trends
+      Confidence: LOW-MEDIUM (?20-30%)
+      Use Case: Long-term market opportunity sizing
+
+  [5] HISTORICAL ANALYSIS (2010-2022)
+      - Growth acceleration/deceleration
+      - Volatility (standard deviation of annual growth)
+      - Trend inflection points
+      - Recession impact (2020 vs trend)
+
+================================================================================
+TIER 2: PARTIAL DATA - 1 cities (0.2%)
+================================================================================
+
+Available Data Points:
+  - 2010 Census (official)
+  - 2020 Census (official)
+  - 2021 OR 2022 ACS 1-Year (one only)
+
+Possible Projections:
+  [1] 1-YEAR PROJECTION (limited)
+      Method: Assume 2021->2022 growth = 2020->2021 growth
+      Confidence: MEDIUM (?5%)
+
+  [2] 3-YEAR PROJECTION
+      Method: Extrapolate single post-2020 data point
+      Confidence: MEDIUM (?8-10%)
+
+  [3] 5-YEAR & 10-YEAR PROJECTION
+      Method: Blend long-term (2010-2020) with single recent point
+      Confidence: MEDIUM-LOW (?15-25%)
+
+================================================================================
+TIER 3: NO RECENT DATA - 419 cities (90.1%)
+================================================================================
+
+Available Data Points:
+  - 2010 Census (official)
+  - 2020 Census (official)
+  - 10-year growth rate (2010-2020)
+
+Possible Projections:
+  [1] BASELINE PROJECTION (Assuming Continued Trend)
+      Method: Extrapolate 2010-2020 CAGR forward
+      Formula: Pop_t = Pop_2020 * (1 + CAGR)^(t-2020)
+      Confidence: MEDIUM (?10-15%) for 1-3 years
+      Confidence: LOW (?20-30%) for 5-10 years
+
+  [2] STATISTICAL CONFIDENCE BANDS (YOUR IDEA!)
+      Method A: Peer City Comparison
+        - Group cities by size, region, growth rate
+        - Calculate std dev of growth for peer group
+        - Create 68% (?1 sigma), 95% (?2 sigma) confidence bands
+
+      Method B: Historical Volatility
+        - Calculate state-wide growth volatility
+        - Apply to individual city projections
+        - Wider bands for smaller cities (higher volatility)
+
+      Method C: Economic Factor Analysis
+        - Correlate with regional GDP, employment data
+        - Use macro trends to adjust micro projections
+        - Confidence bands based on economic stability
+
+  [3] SCENARIO ANALYSIS (Best/Base/Worst Case)
+      Best Case:  Growth accelerates by 1.5x historical rate
+      Base Case:  Growth continues at historical rate
+      Worst Case: Growth decelerates by 0.5x historical rate
+      Confidence: N/A (scenarios, not predictions)
+
+  [4] COHORT ANALYSIS
+      - Compare to similar cities WITH recent data
+      - If peer cities accelerated 2020-2022, assume same
+      - Confidence: MEDIUM (?15%) if good peer match
+
+================================================================================
+CONFIDENCE BAND METHODOLOGY DETAILS
+================================================================================
+python : Traceback (most recent call last):
+At C:\Users\alpradhan\AppData\Local\Temp\ps-script-44c0c192-42bf-46da-9d77-5c93601c0669.ps1:97 char:21
++ cd "Tayor Fitness"; python projection_analysis_plan.py 2>&1 | Out-Fil ...
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\alpradhan\Desktop\Coding\Tayor Fitness\projection_analysis_plan.py", line 263, in <module>
+    analyze_projection_capabilities()
+  File "C:\Users\alpradhan\Desktop\Coding\Tayor Fitness\projection_analysis_plan.py", line 130, in 
+analyze_projection_capabilities
+    print("""
+  File "C:\Users\alpradhan\AppData\Local\anaconda3\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 133-177: character maps to <undefined>

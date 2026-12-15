@@ -1,0 +1,480 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vup3-321a6869f87043e58ec0a3efddde3b01",
+    "name": "Paris Yoga Project",
+    "address": "Paris Yoga Project, 111 Lamar Ave, Paris, TX 75460-4218, United States",
+    "lat": 33.66158,
+    "lon": -95.55506,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon: 08:30 - 09:30, 17:30 - 19:30",
+            "Tue, Thu: 18:00 - 19:00",
+            "Wed, Fri, Sat: 08:30 - 09:30"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T083000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,WE,FR,SA"
+            },
+            {
+              "start": "T173000",
+              "duration": "PT02H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO"
+            },
+            {
+              "start": "T180000",
+              "duration": "PT01H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:TU,TH"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037852397",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vup3-c7fc42e68cc06ed49af2fde1de86cb4a",
+    "name": "RT Fitness/Aerofit Health Club",
+    "address": "RT Fitness/Aerofit Health Club, 950 E Austin St, Paris, TX 75460-7356, United States",
+    "lat": 33.6582,
+    "lon": -95.54623,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 04:30 - 22:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T043000",
+              "duration": "PT17H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19036693412",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840d408k-97d03a3a21a301958bab51357d4fece7",
+    "name": "Paris Aquatic Center",
+    "address": "Paris Aquatic Center, 1625 Clement Rd, Paris, TX 75460-2209, United States",
+    "lat": 33.67981,
+    "lon": -95.53978,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Swimming Pool"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0182"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19037374334",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vup6-f794b886c88d45119686e849eb29be87",
+    "name": "Nautilus Family Fitness Paris",
+    "address": "Nautilus Family Fitness Paris, 110 S Collegiate Dr, Paris, TX 75460-6319, United States",
+    "lat": 33.66066,
+    "lon": -95.52706,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037843483",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vup9-4f6e449eea7a4a5bb747babe8917349e",
+    "name": "Paris Fitness and Aquatics",
+    "address": "Paris Fitness and Aquatics, 1025 Deshong Dr, Paris, TX 75460-9330, United States",
+    "lat": 33.68672,
+    "lon": -95.54548,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Goods Store"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "600-6900-0094"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037854348",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84083a59-63c0738e2e7259c7815d3dfb895e9cc4",
+    "name": "North Lamar Softball Field",
+    "address": "North Lamar Softball Field, 3201 Lewis Ln, Paris, TX 75460, United States",
+    "lat": 33.69148,
+    "lon": -95.54683,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19037372031",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-ce2de08f8c0b0fa7c20b9344aa95683f",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 3380 NE Loop 286, Paris, TX 75460-3440, United States",
+    "lat": 33.6692,
+    "lon": -95.51363,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19037848824",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-077016036842091f47f0407d6862c160",
+    "name": "Paris Nail Bar",
+    "address": "Paris Nail Bar, 4025 Lamar Ave, Paris, TX 75462-5212, United States",
+    "lat": 33.66303,
+    "lon": -95.50419,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Nail Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "600-6950-0400"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+12143107576",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vupd-bdd89ce3f06ab1cebbe600afed1af015",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 4045 Lamar Ave, Paris, TX 75462-5212, United States",
+    "lat": 33.66313,
+    "lon": -95.50337,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 04:00 - 22:00",
+            "Sat, Sun: 06:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T040000",
+              "duration": "PT18H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT14H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19032180500",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vupd-af96cdb1b1a84a7ac9afae4207945625",
+    "name": "The Gym Paris TX",
+    "address": "The Gym Paris TX, 4625 Lamar Ave, Paris, TX 75462, United States",
+    "lat": 33.66243,
+    "lon": -95.49718,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19036095703",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vupd-ab3cf4301d42420c82b96a0a3e99746f",
+    "name": "Crossfit Paris",
+    "address": "Crossfit Paris, 4625 Lamar Ave, Paris, TX 75462, United States",
+    "lat": 33.66243,
+    "lon": -95.49718,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Hair & Beauty",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "600-6950-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 05:00 - 21:00",
+            "Sat: 06:00 - 16:00",
+            "Sun: 12:00 - 16:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T050000",
+              "duration": "PT16H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T060000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19032727013",
+      "email": "info@crossfitparistx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8408lxx5-cda78f138bad096d8355f2657b172acf",
+    "name": "Paris ATA MARTIAL ARTS",
+    "address": "Paris ATA MARTIAL ARTS, 6055 Lamar Ave, Reno, TX 75462-7314, United States",
+    "lat": 33.66374,
+    "lon": -95.4721,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ATA MARTIAL ARTS"
+      ],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19037858966",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

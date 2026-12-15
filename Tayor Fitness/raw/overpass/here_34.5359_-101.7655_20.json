@@ -1,0 +1,120 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409wpsk-8d2565411e547a221ff102d8f84d5a6b",
+    "name": "Body Tech Fitclub",
+    "address": "Body Tech Fitclub, 143 E Broadway Ave, Tulia, TX 79088-2305, United States",
+    "lat": 34.53737,
+    "lon": -101.76337,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 09:00 - 12:00, 13:00 - 17:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            },
+            {
+              "start": "T130000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18069944304",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-0662e22d55c008bc2cfbacab94b7872d",
+    "name": "YMCA",
+    "address": "YMCA, 143 E Broadway Ave, Tulia, TX 79088-2305, United States",
+    "lat": 34.53737,
+    "lon": -101.76337,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Social Services",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0147",
+        "800-8600-0191"
+      ],
+      "chains": [
+        "YMCA"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 08:00 - 17:00"
+          ],
+          "isOpen": false,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18069949017",
+      "email": "tuliaymca@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-72d3f0b47daa0f01c0a7f0452cecf507",
+    "name": "Tule Creek Outfitters",
+    "address": "Tule Creek Outfitters, 1335 County Road 16, Tulia, TX 79088-6016, United States",
+    "lat": 34.49078,
+    "lon": -101.72358,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18064414868",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

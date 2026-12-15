@@ -1,0 +1,339 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9ss-0621d2e524a9e34e42ace7328c3b8eb1",
+    "name": "Planet Fitness",
+    "address": "Planet Fitness, 300 Early Blvd, Early, TX 76802-2120, United States",
+    "lat": 31.73801,
+    "lon": -98.96147,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Planet Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 00:00 - 24:00",
+            "Fri: 12:00 - 22:00",
+            "Sat, Sun: 07:00 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T120000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T070000",
+              "duration": "PT12H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13255136040",
+      "email": "fitnessevolution7@gmail.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-8c54d6e4edad0896029008c6502a5ca4",
+    "name": "ANYTIME FITNESS",
+    "address": "ANYTIME FITNESS, 1101 Clements, Brownwood, TX 76801-1827, United States",
+    "lat": 31.72868,
+    "lon": -98.98037,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "ANYTIME FITNESS"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13256461909",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9s7-3f0f559134b7b86906f33c9fbc05c901",
+    "name": "Brownwood Fitness Center",
+    "address": "Brownwood Fitness Center, 104 Center Ave, Brownwood, TX 76801-3112, United States",
+    "lat": 31.72164,
+    "lon": -98.98077,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Thu: 08:00 - 15:00, 16:00 - 19:30",
+            "Fri: 08:00 - 12:00, 16:00 - 18:30",
+            "Sat: 09:00 - 12:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T080000",
+              "duration": "PT07H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT03H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T080000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T160000",
+              "duration": "PT02H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            },
+            {
+              "start": "T090000",
+              "duration": "PT03H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:SA"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13256413488",
+      "email": "brownwoodfitness@live.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9s5-b58351ec22ae8af84af5350a42d5e93a",
+    "name": "Crossfit Brownwood",
+    "address": "Crossfit Brownwood, 213 W Baker St, Brownwood, TX 76801-2913, United States",
+    "lat": 31.72202,
+    "lon": -98.98259,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13254303990",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9s7-65a82ac5e1674239b29add2bba226422",
+    "name": "Scope Fitness: Private Personal Training",
+    "address": "Scope Fitness: Private Personal Training, 412 Center Ave, Brownwood, TX 76801-2924, United States",
+    "lat": 31.71979,
+    "lon": -98.98269,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9s7-835e33c1112e472789fcdd1b196230e0",
+    "name": "T'Day's Health & Fitness",
+    "address": "T'Day's Health & Fitness, 1415 Main St, Brownwood, TX 76801-2760, United States",
+    "lat": 31.71477,
+    "lon": -98.99093,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Tanning Salon",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "700-7400-0343",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0343"
+            }
+          ],
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13256468983",
+      "email": "BrownwoodTX@anytimefitness.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840jx7ps-4410ff1249800f74bb7d9689002c381e",
+    "name": "Bert V Massey II Sports Complex",
+    "address": "Bert V Massey II Sports Complex, 2301 Dickman Dr, Brownwood, TX 76801, United States",
+    "lat": 31.6627,
+    "lon": -98.97949,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Complex/Stadium",
+        "Park-Recreation Area",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0180",
+        "550-5510-0202",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+13256460146",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v9s7-5b620d022fbf218a235ea42d79ab6946",
+    "name": "Crossfit Longma",
+    "address": "Crossfit Longma, 800 S Greenleaf St, Brownwood, TX 76801-7050, United States",
+    "lat": 31.71614,
+    "lon": -98.98148,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Consumer Services"
+      ],
+      "category_ids": [
+        "700-7400-0000"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Fri: 05:30 - 19:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T053000",
+              "duration": "PT13H30M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+13258801636",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

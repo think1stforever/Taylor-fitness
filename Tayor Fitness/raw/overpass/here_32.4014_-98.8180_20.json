@@ -1,0 +1,86 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409vc8r-f70bc64a14ce01d53f99c6a428defd11",
+    "name": "Zilla Brazilian Jiu Jitsu",
+    "address": "Zilla Brazilian Jiu Jitsu, 957 E Main St, Eastland, TX 76448, United States",
+    "lat": 32.40127,
+    "lon": -98.8041,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 16:30 - 20:30"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T163000",
+              "duration": "PT04H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14322885169",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-692989cd5e580dd8aeba480a937985a4",
+    "name": "Fitness Today",
+    "address": "Fitness Today, 1498 W Interstate 20, Cisco, TX 76437, United States",
+    "lat": 32.3758,
+    "lon": -98.99753,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+12546317768",
+      "email": "garrett@fittoday.co",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

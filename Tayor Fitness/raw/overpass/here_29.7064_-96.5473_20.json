@@ -1,0 +1,99 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v72f-d4af68cb5200464c8396e2eb645d0ee6",
+    "name": "Extreme Gym",
+    "address": "Extreme Gym, 1348 Walnut St, Columbus, TX 78934-2129, United States",
+    "lat": 29.7067,
+    "lon": -96.55258,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Sports Facility/Venue",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0000",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19794842100",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v72g-22a89dce1d144f12b06f7d2ce092d5ff",
+    "name": "Texas Gulf Star Wellness Center",
+    "address": "Texas Gulf Star Wellness Center, 1024 Milam St, Columbus, TX 78934-2403, United States",
+    "lat": 29.70694,
+    "lon": -96.54087,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19797328023",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-49f4238f72430da5c5ef4403428bf8da",
+    "name": "Extreme Gym",
+    "address": "Extreme Gym, 2540 Highway 71 S, Columbus, TX 78934-9201, United States",
+    "lat": 29.68953,
+    "lon": -96.53874,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+19797322826",
+      "email": "mike@theextremegym.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

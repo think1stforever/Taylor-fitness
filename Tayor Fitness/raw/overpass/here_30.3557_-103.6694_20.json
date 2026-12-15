@@ -1,0 +1,135 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:84053a12-48633b7b66f51b4431aeeb0f4a09f163",
+    "name": "Crossroads Fitness",
+    "address": "Crossroads Fitness, 225 N 5th St, Alpine, TX 79830, United States",
+    "lat": 30.35873,
+    "lon": -103.66195,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+19702417800",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tqk9-cf4cee5fac28704dfc2608aaaf9b5dce",
+    "name": "La Sala Studio",
+    "address": "La Sala Studio, 207 E Holland Ave, Alpine, TX 79830-4733, United States",
+    "lat": 30.35815,
+    "lon": -103.66005,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sports Activities"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0197"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14322945720",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tqkc-4d432280c443de3cfe0c963167bdb038",
+    "name": "Alpine Fitness LLC",
+    "address": "Alpine Fitness LLC, 903 N Walker St, Alpine, TX 79830-3207, United States",
+    "lat": 30.36688,
+    "lon": -103.65659,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Tanning Salon"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "700-7400-0343"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "700-7400-0343"
+            }
+          ],
+          "text": [
+            "Mon-Fri: 09:00 - 18:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T090000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+14328379575",
+      "email": "alpinefitness@yahoo.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409tqk9-a92bb3ef059848e79a8bc09f5131c8fc",
+    "name": "Pete P Gallego Center",
+    "address": "Pete P Gallego Center, 1110 E Holland Ave, Alpine, TX 79830-5107, United States",
+    "lat": 30.36047,
+    "lon": -103.65088,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Park-Recreation Area"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "550-5510-0202"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+14328375547",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]

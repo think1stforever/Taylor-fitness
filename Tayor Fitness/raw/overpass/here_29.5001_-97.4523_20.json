@@ -1,0 +1,182 @@
+[
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v4xy-055b45fd91a05970759e37859004bb32",
+    "name": "Diamond Gym",
+    "address": "Diamond Gym, 612 Saint James St, Gonzales, TX 78629-3920, United States",
+    "lat": 29.50242,
+    "lon": -97.4543,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18774174551",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8403fv6k-359b126598970fd67424db50250d48a6",
+    "name": "Revival Fitness",
+    "address": "Revival Fitness, 931 St Lawrence St, Gonzales, TX 78629-4150, United States",
+    "lat": 29.5041,
+    "lon": -97.44572,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Specialty Food Store",
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "600-6300-0067",
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [
+        {
+          "categories": [
+            {
+              "id": "800-8600-0191"
+            }
+          ],
+          "text": [
+            "Mon-Thu: 11:00 - 21:00",
+            "Fri: 11:00 - 20:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T110000",
+              "duration": "PT10H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH"
+            },
+            {
+              "start": "T110000",
+              "duration": "PT09H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:FR"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18302035076",
+      "email": "help@revivalfitnesstx.com",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v68n-29fe29adb74e487daa545a0b9381ea62",
+    "name": "Diamond Gymnastics",
+    "address": "Diamond Gymnastics, 801 Oil Patch Ln, Gonzales, TX 78629-8006, United States",
+    "lat": 29.53191,
+    "lon": -97.46197,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club",
+        "Sporting Instruction/Camp"
+      ],
+      "category_ids": [
+        "800-8600-0191",
+        "800-8600-0196"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18308571442",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:8409v68c-d6e205bd662843eeb29e180e8a6fed99",
+    "name": "Snap Fitness",
+    "address": "Snap Fitness, 417 E Davis St, Luling, TX 78648-2316, United States",
+    "lat": 29.68194,
+    "lon": -97.65081,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "gym",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [
+        "Snap Fitness"
+      ],
+      "description": "",
+      "opening_hours": [
+        {
+          "text": [
+            "Mon-Sun: 00:00 - 24:00"
+          ],
+          "isOpen": true,
+          "structured": [
+            {
+              "start": "T000000",
+              "duration": "PT24H00M",
+              "recurrence": "FREQ:DAILY;BYDAY:MO,TU,WE,TH,FR,SA,SU"
+            }
+          ]
+        }
+      ],
+      "website": "",
+      "phone": "+18303515030",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  },
+  {
+    "osm_type": "here",
+    "osm_id": "here:pds:place:840httek-24d2cc4253900a8ef0cf9a9ae71f2f0c",
+    "name": "Polemistis Crossfit",
+    "address": "Polemistis Crossfit, 931 St Lawrence St, Gonzales, TX 78629-4150, United States",
+    "lat": 29.5041,
+    "lon": -97.44572,
+    "tags": {
+      "source": "here",
+      "amenity": "gym",
+      "search_term": "crossfit",
+      "categories": [
+        "Fitness/Health Club"
+      ],
+      "category_ids": [
+        "800-8600-0191"
+      ],
+      "chains": [],
+      "description": "",
+      "opening_hours": [],
+      "website": "",
+      "phone": "+18302035076",
+      "email": "",
+      "food_types": [],
+      "supplier": ""
+    }
+  }
+]
